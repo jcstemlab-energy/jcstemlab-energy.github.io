@@ -23,10 +23,9 @@ test('unlabelled profiles retain compact icon links', () => {
     assert.doesNotMatch(html, /<span>/);
 });
 
-test('Shelley Liu has the supplied work contacts and portrait, with biography still unpublished', () => {
+test('Shelley Liu has the supplied work contacts and portrait', () => {
     const members = roster.categories.flatMap(group => group.subcategories.flatMap(section => section.members));
     const member = members.find(entry => entry.id === 'lab-manager-shelley-liu');
-    assert.equal(member.biography, '');
     assert.equal(member.avatarPending, undefined);
     assert.equal(member.avatar, 'data/people/shelleyliu.jpg');
     assert.ok(fs.existsSync(path.resolve(__dirname, '..', member.avatar)));

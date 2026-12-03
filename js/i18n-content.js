@@ -354,7 +354,11 @@
             ['Error', '错误', '錯誤']
         ],
         biographies: {
-            'lab-manager-shelley-liu': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
+            'lab-manager-shelley-liu': {
+                fingerprint: '4df78a8b',
+                'zh-Hans': ['刘梦舒现任香港城市大学赛马会「未来能源系统」创科实验室的实验室管理员。'],
+                'zh-Hant': ['劉夢舒現任香港城市大學賽馬會「未來能源系統」創科實驗室的實驗室管理員。']
+            },
             'phd25-luochenxiang': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
             'phd26-liuyuheng': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
             'phd27-leijiale': {
