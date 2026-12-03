@@ -395,6 +395,18 @@
           ]
         },
         {
+          "name": "Lab Manager",
+          "members": [
+            {
+              "id": "lab-manager-shelley-liu",
+              "title": "Shelley Liu",
+              "avatar": "data/people/shelleyliu.jpg",
+              "avatarPending": true,
+              "biography": ""
+            }
+          ]
+        },
+        {
           "name": "Postdoctoral Researchers",
           "members": [
             {

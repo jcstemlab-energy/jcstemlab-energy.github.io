@@ -148,13 +148,15 @@ function createMemberCard(member) {
     memberCard.className = 'team-member';
     
     // 头像
-    const avatar = document.createElement('img');
-    avatar.src = `../${member.avatar}`;
-    avatar.alt = member.title;
-    if (member.avatarPosition) {
-        avatar.style.objectPosition = member.avatarPosition;
+    if (member.avatar && !member.avatarPending) {
+        const avatar = document.createElement('img');
+        avatar.src = `../${member.avatar}`;
+        avatar.alt = member.title;
+        if (member.avatarPosition) {
+            avatar.style.objectPosition = member.avatarPosition;
+        }
+        memberCard.appendChild(avatar);
     }
-    memberCard.appendChild(avatar);
     
     // 创建内容容器
     const contentContainer = document.createElement('div');

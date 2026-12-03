@@ -29,14 +29,17 @@ test('cohorts, qualifications, date ranges and profile titles switch in both Chi
 test('all confirmed member names switch in Chinese while English and WONG remain unchanged', () => {
     const { translate } = createTranslator(content);
     const members = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members));
-    assert.equal(members.length, 31);
+    assert.equal(members.length, 32);
     for (const member of members) {
         assert.equal(translate(member.title, 'en'), member.title);
         for (const language of ['zh-Hans', 'zh-Hant']) {
             if (member.id === 'postdoc-yuk-sum-wong') {
                 assert.equal(translate(member.title, language), member.title);
             } else {
-                assert.match(translate(member.title, language), /^[\p{Script=Han}]+(教授|博士|先生|女士)$/u, member.id);
+                const namePattern = /^(?:Prof|Dr|Mr|Ms)\. /.test(member.title)
+                    ? /^[\p{Script=Han}]+(教授|博士|先生|女士)$/u
+                    : /^[\p{Script=Han}]+$/u;
+                assert.match(translate(member.title, language), namePattern, member.id);
                 assert.equal(translate(`${member.title} | JC STEM Lab of Future Energy Systems`, language),
                     `${translate(member.title, language)} | ${translate('JC STEM Lab of Future Energy Systems', language)}`);
             }
@@ -48,6 +51,7 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
     const { translate } = createTranslator(content);
     for (const [english, simplified, traditional] of [
         ['Dr. JIA, Yubin', '贾玉斌博士', '賈玉斌博士'],
+        ['Shelley Liu', '刘梦舒', '劉夢舒'],
         ['Dr. WANG, Tianjing', '王甜婧博士', '王甜婧博士'],
         ['Ms. TAO, Yiying', '陶怡颖女士', '陶怡穎女士'],
         ['Dr. ZHANG, Zhijun', '张智俊博士', '張智俊博士'],
@@ -59,6 +63,12 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
         assert.equal(translate(english, 'zh-Hans'), simplified);
         assert.equal(translate(english, 'zh-Hant'), traditional);
     }
+});
+
+test('the Lab Manager section uses the requested heading in all three languages', () => {
+    const { translate } = createTranslator(content);
+    assert.deepEqual(['en', 'zh-Hans', 'zh-Hant'].map(lang => translate('Lab Manager', lang)),
+        ['Lab Manager', '实验室管理员', '實驗室管理員']);
 });
 
 test('every current member has complete simplified and traditional profile translations', () => {

@@ -3,7 +3,7 @@
     'use strict';
     const content = {
         strings: [
-            // Names checked against institutional profiles and confirmed by the site owner (2026-10-30).
+            // Confirmed spellings for member names; preserve the supplied form of address.
             // WONG, Yuk Sum remains in English pending confirmation.
             ['Prof. DONG, Zhao Yang', '董朝阳教授', '董朝陽教授'],
             ['Prof. JIANG, Chaoqiang', '江朝强教授', '江朝強教授'],
@@ -11,6 +11,7 @@
             ['Prof. SONG, Qun', '宋群教授', '宋群教授'],
             ['Prof. ZHU, Yue', '朱越教授', '朱越教授'],
             ['Prof. TAO, Yuechuan', '陶悦川教授', '陶悅川教授'],
+            ['Shelley Liu', '刘梦舒', '劉夢舒'],
             ['Dr. JIA, Yubin', '贾玉斌博士', '賈玉斌博士'],
             ['Dr. ZHANG, Zhijun', '张智俊博士', '張智俊博士'],
             ['Dr. CHENG, Yuheng', '程裕恒博士', '程裕恒博士'],
@@ -162,6 +163,7 @@
             ['Department of Electrical Engineering, City University of Hong Kong', '香港城市大学电机工程学系', '香港城市大學電機工程學系'],
             ['Department of Electrical Engineering', '电机工程学系', '電機工程學系'],
             ['Faculty', '教研人员', '教研人員'],
+            ['Lab Manager', '实验室管理员', '實驗室管理員'],
             ['Associate Professor', '副教授', '副教授'],
             ['Assistant Professor', '助理教授', '助理教授'],
             ['Research Assistant Professor', '研究助理教授', '研究助理教授'],
@@ -352,6 +354,7 @@
             ['Error', '错误', '錯誤']
         ],
         biographies: {
+            'lab-manager-shelley-liu': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
             'phd25-luochenxiang': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
             'phd26-liuyuheng': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
             'phd27-leijiale': {

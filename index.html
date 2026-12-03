@@ -197,18 +197,20 @@
                 const profileHref = `data/people/profile.html?id=${encodeURIComponent(member.id)}`;
 
                 // Avatar
-                const avatarLink = document.createElement('a');
-                avatarLink.href = profileHref;
-                avatarLink.setAttribute('aria-label', `View profile: ${member.title}`);
-                const avatar = document.createElement('img');
-                avatar.src = member.avatar;
-                avatar.alt = member.title;
-                avatar.loading = 'lazy';
-                if (member.avatarPosition) {
-                    avatar.style.objectPosition = member.avatarPosition;
+                if (member.avatar && !member.avatarPending) {
+                    const avatarLink = document.createElement('a');
+                    avatarLink.href = profileHref;
+                    avatarLink.setAttribute('aria-label', `View profile: ${member.title}`);
+                    const avatar = document.createElement('img');
+                    avatar.src = member.avatar;
+                    avatar.alt = member.title;
+                    avatar.loading = 'lazy';
+                    if (member.avatarPosition) {
+                        avatar.style.objectPosition = member.avatarPosition;
+                    }
+                    avatarLink.appendChild(avatar);
+                    memberCard.appendChild(avatarLink);
                 }
-                avatarLink.appendChild(avatar);
-                memberCard.appendChild(avatarLink);
 
                 // Content container
                 const contentContainer = document.createElement('div');
@@ -291,21 +293,8 @@
                         container.innerHTML = '';
 
                         const meetOurTeam = (data.categories || []).find(c => c && c.name === 'Meet Our Team');
-                        let subcategories = (meetOurTeam && meetOurTeam.subcategories) ? meetOurTeam.subcategories : [];
-
-                        // Sort subcategories to put "Lab Director" first
-                        subcategories.sort((a, b) => {
-                            const order = {
-                                'Lab Director': 1,  // First position
-                                'Faculty': 2,
-                                'Postdoctoral Researchers': 3,
-                                'Current PhD Students': 4,
-                                'Research Assistant': 5
-                            };
-                            const orderA = order[a.name] || 999;
-                            const orderB = order[b.name] || 999;
-                            return orderA - orderB;
-                        });
+                        // Use the same editorial order as the full team page.
+                        const subcategories = (meetOurTeam && meetOurTeam.subcategories) ? meetOurTeam.subcategories : [];
 
                         subcategories.forEach(subcategory => {
                             if (!subcategory) return;

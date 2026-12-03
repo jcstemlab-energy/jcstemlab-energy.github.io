@@ -82,19 +82,19 @@ function renderMemberProfile(member) {
     const avatarPositionStyle = member.avatarPosition
         ? ` style="object-position: ${member.avatarPosition};"`
         : '';
+    const portrait = member.avatar && !member.avatarPending
+        ? `<img src="../../${member.avatar}" alt="${member.title}" class="profile-avatar"${avatarPositionStyle}>`
+        : '';
+    const links = renderSocialLinks(member.socialLinks);
+    const roles = renderRoles(member.role);
     
     // 创建档案内容
     let html = `
         <div class="profile-header">
-            <div class="profile-avatar-container">
-                <img src="../../${member.avatar}" alt="${member.title}" class="profile-avatar"${avatarPositionStyle}>
-                ${renderSocialLinks(member.socialLinks)}
-            </div>
+            ${portrait || links ? `<div class="profile-avatar-container">${portrait}${links}</div>` : ''}
             <div class="profile-main-info">
                 <h1>${processChinese(member.title)}</h1>
-                <div class="profile-role">
-                    ${renderRoles(member.role)}
-                </div>
+                ${roles ? `<div class="profile-role">${roles}</div>` : ''}
             </div>
         </div>
     `;

@@ -14,6 +14,18 @@ function membersIn(subcategoryName) {
     return subcategory ? subcategory.members : [];
 }
 
+test('Shelley Liu is listed once under Lab Manager immediately after Faculty', () => {
+    const groups = meetOurTeam.subcategories;
+    const faculty = groups.findIndex(group => group.name === 'Faculty');
+    assert.ok(faculty >= 0);
+    assert.deepEqual(groups.slice(faculty, faculty + 3).map(group => group.name),
+        ['Faculty', 'Lab Manager', 'Postdoctoral Researchers']);
+    const entries = groups.flatMap(group => group.members
+        .filter(member => member.title === 'Shelley Liu' || member.id === 'lab-manager-shelley-liu')
+        .map(member => [group.name, member.id, member.title]));
+    assert.deepEqual(entries, [['Lab Manager', 'lab-manager-shelley-liu', 'Shelley Liu']]);
+});
+
 test('postdoctoral researchers follow the approved order', () => {
     assert.deepEqual(
         membersIn('Postdoctoral Researchers').map(member => member.title),
@@ -70,6 +82,6 @@ test('current PhD students are ordered by entry cohort and then surname', () => 
     );
 });
 
-test('homepage preserves the approved member order from team data', () => {
-    assert.doesNotMatch(indexHtml, /members\.sort\s*\(/);
+test('homepage preserves the approved category and member order from team data', () => {
+    assert.doesNotMatch(indexHtml, /(?:members|subcategories)\.sort\s*\(/);
 });
