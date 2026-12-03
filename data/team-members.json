@@ -401,7 +401,23 @@
               "id": "lab-manager-shelley-liu",
               "title": "Shelley Liu",
               "avatar": "data/people/shelleyliu.jpg",
-              "avatarPending": true,
+              "avatarPosition": "center top",
+              "socialLinks": [
+                {
+                  "type": "envelope",
+                  "url": "mailto:shelley.liu@cityu.edu.hk",
+                  "icon": "fas fa-envelope",
+                  "title": "Email",
+                  "label": "shelley.liu@cityu.edu.hk"
+                },
+                {
+                  "type": "phone",
+                  "url": "tel:+85234427718",
+                  "icon": "fas fa-phone",
+                  "title": "Tel:",
+                  "label": "3442 7718"
+                }
+              ],
               "biography": ""
             }
           ]

@@ -173,7 +173,9 @@ function renderSocialLinks(links) {
     
     const linksHtml = links.map(link => {
         const target = link.url.startsWith('http') ? ' target="_blank" rel="noopener noreferrer"' : '';
-        return `<a href="${link.url}" title="${link.title}"${target}><i class="${link.icon}"></i></a>`;
+        const label = link.label ? `<span>${link.label}</span>` : '';
+        const style = label ? ' class="profile-contact-link"' : '';
+        return `<a href="${link.url}" title="${link.title}"${style}${target}><i class="${link.icon}" aria-hidden="true"></i>${label}</a>`;
     }).join('');
     
     return `<div class="profile-social-links">${linksHtml}</div>`;
