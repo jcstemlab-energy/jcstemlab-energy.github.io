@@ -1130,6 +1130,105 @@
               "last_name": "hu"
             },
             {
+              "id": "phd26-baijiayi",
+              "title": "Ms. BAI, Jiayi",
+              "role": [
+                {
+                  "text": "PhD Student @ 26 Summer",
+                  "highlighted": true
+                },
+                {
+                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "highlighted": false
+                }
+              ],
+              "avatar": "data/people/baijiayi.jpg",
+              "socialLinks": [
+                {
+                  "type": "envelope",
+                  "url": "mailto:jiayibai3-c@my.cityu.edu.hk",
+                  "icon": "fas fa-envelope",
+                  "title": "Email"
+                }
+              ],
+              "interests": [
+                "Smart Grid",
+                "Condition Monitoring"
+              ],
+              "biography": "Ms. BAI Jiayi is currently pursuing the Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong. She received her Bachelor of Engineering in Digital Media Technology from Anhui University in 2024, and her Master of Science in Multimedia Information Technology from City University of Hong Kong in 2025.",
+              "education": [
+                {
+                  "degree": "PhD in Electrical Engineering",
+                  "institution": "City University of Hong Kong",
+                  "year": "2026 - Now"
+                },
+                {
+                  "degree": "MEng in Multimedia Information Technology",
+                  "institution": "City University of Hong Kong",
+                  "year": "2024 - 2025"
+                },
+                {
+                  "degree": "BEng in Digital Media Technology",
+                  "institution": "Anhui University",
+                  "year": "2020 - 2024"
+                }
+              ],
+              "last_name": "baijiayi"
+            },
+            {
+              "id": "phd26-heyuzhe",
+              "title": "Mr. HE, Yuzhe",
+              "role": [
+                {
+                  "text": "PhD Student @ 26 Summer",
+                  "highlighted": true
+                },
+                {
+                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "highlighted": false
+                }
+              ],
+              "avatar": "data/people/heyuzhe.jpg",
+              "socialLinks": [
+                {
+                  "type": "envelope",
+                  "url": "mailto:yuzhehe2-c@my.cityu.edu.hk",
+                  "icon": "fas fa-envelope",
+                  "title": "Email"
+                },
+                {
+                  "type": "github",
+                  "url": "https://github.com/hrzzdhyz",
+                  "icon": "fab fa-github",
+                  "title": "GitHub"
+                }
+              ],
+              "interests": [
+                "AI for industry",
+                "AI Infra",
+                "Embodied Intelligence"
+              ],
+              "biography": "Yuzhe He received the Bachelor of Computing degree from Queen’s University, Kingston, Canada, and the Master of Data Science and Artificial Intelligence degree from the University of Waterloo, Waterloo, Canada. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering at the City University of Hong Kong.\n\nHis research interests include AI for Industry, power system control, AI infra and multimodal machine learning.",
+              "education": [
+                {
+                  "degree": "PhD in Electrical Engineering",
+                  "institution": "City University of Hong Kong",
+                  "year": "2026 - Now"
+                },
+                {
+                  "degree": "Master of Data Science and Artificial Intelligence",
+                  "institution": "University of Waterloo",
+                  "year": "2023-2025"
+                },
+                {
+                  "degree": "Bachelor of Computing",
+                  "institution": "Queen’s University",
+                  "year": "2019-2023"
+                }
+              ],
+              "last_name": "heyuzhe"
+            },
+            {
               "id": "phd26-wangbo",
               "title": "Mr. WANG, Bo",
               "role": [
@@ -1182,105 +1281,6 @@
                 }
               ],
               "last_name": "wangbo"
-            },
-            {
-              "id": "phd26-baijiayi",
-              "title": "Ms. BAI, Jiayi",
-              "role": [
-                {
-                  "text": "PhD Student @ 26 Fall",
-                  "highlighted": true
-                },
-                {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
-                  "highlighted": false
-                }
-              ],
-              "avatar": "data/people/baijiayi.jpg",
-              "socialLinks": [
-                {
-                  "type": "envelope",
-                  "url": "mailto:jiayibai3-c@my.cityu.edu.hk",
-                  "icon": "fas fa-envelope",
-                  "title": "Email"
-                }
-              ],
-              "interests": [
-                "Smart Grid",
-                "Condition Monitoring"
-              ],
-              "biography": "Ms. BAI Jiayi is currently pursuing the Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong. She received her Bachelor of Engineering in Digital Media Technology from Anhui University in 2024, and her Master of Science in Multimedia Information Technology from City University of Hong Kong in 2025.",
-              "education": [
-                {
-                  "degree": "PhD in Electrical Engineering",
-                  "institution": "City University of Hong Kong",
-                  "year": "2026 - Now"
-                },
-                {
-                  "degree": "MEng in Multimedia Information Technology",
-                  "institution": "City University of Hong Kong",
-                  "year": "2024 - 2025"
-                },
-                {
-                  "degree": "BEng in Digital Media Technology",
-                  "institution": "Anhui University",
-                  "year": "2020 - 2024"
-                }
-              ],
-              "last_name": "baijiayi"
-            },
-            {
-              "id": "phd26-heyuzhe",
-              "title": "Mr. HE, Yuzhe",
-              "role": [
-                {
-                  "text": "PhD Student @ 26 Fall",
-                  "highlighted": true
-                },
-                {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
-                  "highlighted": false
-                }
-              ],
-              "avatar": "data/people/heyuzhe.jpg",
-              "socialLinks": [
-                {
-                  "type": "envelope",
-                  "url": "mailto:yuzhehe2-c@my.cityu.edu.hk",
-                  "icon": "fas fa-envelope",
-                  "title": "Email"
-                },
-                {
-                  "type": "github",
-                  "url": "https://github.com/hrzzdhyz",
-                  "icon": "fab fa-github",
-                  "title": "GitHub"
-                }
-              ],
-              "interests": [
-                "AI for industry",
-                "AI Infra",
-                "Embodied Intelligence"
-              ],
-              "biography": "Yuzhe He received the Bachelor of Computing degree from Queen’s University, Kingston, Canada, and the Master of Data Science and Artificial Intelligence degree from the University of Waterloo, Waterloo, Canada. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering at the City University of Hong Kong.\n\nHis research interests include AI for Industry, power system control, AI infra and multimodal machine learning.",
-              "education": [
-                {
-                  "degree": "PhD in Electrical Engineering",
-                  "institution": "City University of Hong Kong",
-                  "year": "2026 - Now"
-                },
-                {
-                  "degree": "Master of Data Science and Artificial Intelligence",
-                  "institution": "University of Waterloo",
-                  "year": "2023-2025"
-                },
-                {
-                  "degree": "Bachelor of Computing",
-                  "institution": "Queen’s University",
-                  "year": "2019-2023"
-                }
-              ],
-              "last_name": "heyuzhe"
             },
             {
               "id": "phd26-liuyuheng",

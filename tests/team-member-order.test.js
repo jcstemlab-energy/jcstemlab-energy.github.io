@@ -60,12 +60,12 @@ test('Mr. HUANG, Zuliang belongs to the 25 Spring cohort', () => {
     });
 });
 
-test('Mr. HE, Yuzhe and Ms. BAI, Jiayi belong to the 26 Fall cohort', () => {
+test('Mr. HE, Yuzhe and Ms. BAI, Jiayi belong to the 26 Summer cohort', () => {
     for (const id of ['phd26-heyuzhe', 'phd26-baijiayi']) {
         const member = membersIn('Current PhD Students').find(item => item.id === id);
         assert.ok(member, id);
         assert.deepEqual(member.role[0], {
-            text: 'PhD Student @ 26 Fall',
+            text: 'PhD Student @ 26 Summer',
             highlighted: true
         }, id);
     }
@@ -83,9 +83,9 @@ test('current PhD students are ordered by entry cohort and then surname', () => 
             'Mr. ZHOU, Yujie',
             'Mr. DUAN, Juntao',
             'Mr. HU, Jiaxiang',
-            'Mr. WANG, Bo',
             'Ms. BAI, Jiayi',
             'Mr. HE, Yuzhe',
+            'Mr. WANG, Bo',
             'Mr. LIU, Yuheng',
             'Ms. TAO, Yiying',
             'Mr. LEI, Jiale'
