@@ -27,7 +27,7 @@ test('Shelley Liu has the supplied work contacts and portrait', () => {
     const members = roster.categories.flatMap(group => group.subcategories.flatMap(section => section.members));
     const member = members.find(entry => entry.id === 'lab-manager-shelley-liu');
     assert.equal(member.avatarPending, undefined);
-    assert.equal(member.avatar, 'data/people/shelleyliu-portrait-2.jpg');
+    assert.equal(member.avatar, 'data/people/shelleyliu-portrait-2-hd.jpg');
     assert.ok(fs.existsSync(path.resolve(__dirname, '..', member.avatar)));
     assert.deepEqual(member.socialLinks.map(({url, label}) => [url, label]), [
         ['mailto:shelley.liu@cityu.edu.hk', 'shelley.liu@cityu.edu.hk'],
