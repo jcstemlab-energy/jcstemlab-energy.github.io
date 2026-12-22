@@ -29,8 +29,11 @@ test('cohorts, qualifications, date ranges and profile titles switch in both Chi
 test('confirmed member names switch in Chinese and pending names stay in English', () => {
     const { translate } = createTranslator(content);
     const members = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members));
-    assert.equal(members.length, 34);
-    const pendingNames = new Set(['postdoc-yuk-sum-wong']);
+    assert.equal(members.length, 43);
+    const pendingNames = new Set([
+        'postdoc-yuk-sum-wong', 'postdoc-qianlin-zhao', 'postdoc-boxin-liu', 'postdoc-zhongjie-mi',
+        'mphil-wanghaozhe', 'faculty-wangjian', 'phd25-zhaoyue', 'phd25-wangjialiang'
+    ]);
     for (const member of members) {
         assert.equal(translate(member.title, 'en'), member.title);
         for (const language of ['zh-Hans', 'zh-Hant']) {
@@ -53,6 +56,8 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
     for (const [english, simplified, traditional] of [
         ['Dr. JIA, Yubin', '贾玉斌博士', '賈玉斌博士'],
         ['Dr. DAI, Peipei', '代培培博士', '代培培博士'],
+        ['Prof. YUAN, Liang', '袁亮教授', '袁亮教授'],
+        ['Dr. MENG, Xiangyu', '孟祥宇博士', '孟祥宇博士'],
         ['Mr. ZHANG, Tao', '张涛先生', '張濤先生'],
         ['Shelley Liu', '刘梦舒', '劉夢舒'],
         ['Dr. WANG, Tianjing', '王甜婧博士', '王甜婧博士'],

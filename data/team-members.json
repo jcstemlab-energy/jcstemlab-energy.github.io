@@ -176,6 +176,47 @@
               "last_name": "jiang"
             },
             {
+              "id": "faculty-yuanliang",
+              "title": "Prof. YUAN, Liang",
+              "role": [
+                { "text": "Associate Professor", "highlighted": true },
+                { "text": "School of Electrical Engineering, Central South University", "highlighted": false }
+              ],
+              "avatar": "data/people/yuanliang.png",
+              "avatarPosition": "center 15%",
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:liang.yuan@csu.edu.cn", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.com/citations?hl=en&user=Nr-EkTIAAAAJ&view_op=list_works&sortby=pubdate", "icon": "fas fa-graduation-cap", "title": "Google Scholar" },
+                { "type": "home", "url": "https://faculty.csu.edu.cn/yuanliang/zh_CN/index.htm", "icon": "fas fa-home", "title": "Homepage" }
+              ],
+              "interests": [
+                "Stability and control for renewable power integration",
+                "Load and renewable forecasting",
+                "Optimal scheduling of integrated energy systems"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "University of New South Wales", "year": "2016-2020" },
+                { "degree": "B.Eng in Electrical Engineering and Automation", "institution": "Nanjing University of Science and Technology", "year": "2012-2016" }
+              ],
+              "biography": "Liang Yuan received his B.Eng. degree in Electrical Engineering and Automation from Nanjing University of Science and Technology, China, in 2016, and his Ph.D. degree in Electrical Engineering from the University of New South Wales, Australia, in 2020. He is currently with the School of Electrical Engineering, Central South University. His research focuses on stability and control for renewable power integration, load and renewable forecasting, and optimal scheduling of integrated energy systems. He is a recipient of the Young Talent Program under the Hunan Provincial Furong Talent Program.",
+              "last_name": "yuanliang"
+            },
+            {
+              "id": "faculty-wangjian",
+              "title": "Prof. WANG, Jian",
+              "role": [
+                { "text": "Associate Professor", "highlighted": true },
+                { "text": "School of Energy and Environment, City University of Hong Kong", "highlighted": false }
+              ],
+              "avatar": "data/people/wangjian.jpg",
+              "avatarPending": true,
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:jian.wang@cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" }
+              ],
+              "biography": "",
+              "last_name": "wangjian"
+            },
+            {
               "id": "faculty-hlli",
               "title": "Prof. LI, Haoliang",
               "role": [
@@ -622,6 +663,79 @@
               "last_name": "linzhihao"
             },
             {
+              "id": "postdoc-boxin-liu",
+              "title": "Dr. LIU, Boxin",
+              "role": [
+                { "text": "Postdoctoral Research Fellow", "highlighted": true },
+                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+              ],
+              "avatar": "data/people/liuboxin.jpg",
+              "avatarPosition": "center 15%",
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:boxinliu@cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.com/citations?user=Mni2bfYAAAAJ", "icon": "fas fa-graduation-cap", "title": "Google Scholar" }
+              ],
+              "interests": [
+                "Transient analysis and control design of power electronic converters",
+                "Grid forming technology",
+                "AI data center stability analysis"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "Zhejiang University", "year": "2020-2026" },
+                { "degree": "Bachelor in Electrical Engineering", "institution": "Hefei University of Technology", "year": "2016-2020" }
+              ],
+              "biography": "Boxin Liu received the B.Sc. degree in electrical engineering and automation from Hefei University of Technology, Hefei, China, in 2020, and the Ph.D. degree in electrical engineering from Zhejiang University, Hangzhou, China, in 2026. Since July 2026, Boxin Liu has been a Postdoctoral Research Fellow in the Department of Electrical Engineering, City University of Hong Kong, under the supervision of Prof. Yue Zhu. His research interests include transient analysis and control of grid-connected power electronic converters.",
+              "last_name": "liuboxin"
+            },
+            {
+              "id": "postdoc-xiangyu-meng",
+              "title": "Dr. MENG, Xiangyu",
+              "role": [
+                { "text": "Postdoctoral Research Fellow", "highlighted": true },
+                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+              ],
+              "avatar": "data/people/mengxiangyu.jpg",
+              "avatarPending": true,
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:xmeng76@cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.com.hk/citations?hl=zh-CN&pli=1&user=dpZjdEgAAAAJ", "icon": "fas fa-graduation-cap", "title": "Google Scholar" }
+              ],
+              "interests": [
+                "Converter-dominated power system stability",
+                "Railway–power-grid interactions",
+                "Solid-state transformer modelling and control",
+                "Resilient DC microgrids",
+                "Data-driven identification and stability assessment"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2019 - 2025" },
+                { "degree": "BSc in Electrical Engineering", "institution": "Lanzhou Jiaotong University", "year": "2015 - 2019" }
+              ],
+              "biography": "Dr. MENG Xiangyu received the Ph.D. degree in Electrical Engineering from Southwest Jiaotong University, China, in 2025. From January 2024 to January 2025, Dr. Meng was a visiting Ph.D. student at The University of Manchester, U.K. Since August 2025, Dr. Meng has been a Postdoctoral Research Fellow with the Department of Electrical Engineering, City University of Hong Kong, supervised by Prof. Yue Zhu. Research interests include converter-dominated power system stability, railway–power-grid interactions, solid-state transformer modelling and control, resilient DC microgrids, and data-driven identification and stability assessment.",
+              "last_name": "mengxiangyu"
+            },
+            {
+              "id": "postdoc-zhongjie-mi",
+              "title": "Dr. MI, Zhongjie",
+              "role": [
+                { "text": "Postdoctoral Research Fellow", "highlighted": true },
+                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+              ],
+              "avatar": "data/people/mizhongjie.jpg",
+              "avatarPending": true,
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:zhongjmi@cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.com/citations?user=wACf548AAAAJ", "icon": "fas fa-graduation-cap", "title": "Google Scholar" }
+              ],
+              "interests": [
+                "Multimedia Forensics",
+                "Generative Models",
+                "Proactive Defense against Identity Misuse"
+              ],
+              "biography": "",
+              "last_name": "mizhongjie"
+            },
+            {
               "id": "postdoc-chunyang-pan",
               "title": "Dr. PAN, Chunyang",
               "role": [
@@ -674,6 +788,30 @@
                 }
               ],
               "last_name": "panchunyang"
+            },
+            {
+              "id": "postdoc-qianlin-zhao",
+              "title": "Dr. ZHAO, Qianlin",
+              "role": [
+                { "text": "Postdoctoral Research Fellow", "highlighted": true },
+                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+              ],
+              "avatar": "data/people/zhaoqianlin.jpg",
+              "avatarPosition": "center 15%",
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:qianzhao@um.cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" }
+              ],
+              "interests": [
+                "Frequency Response Control of New Energy Sources",
+                "Frequency Response Control and Stability of Variable Speed Pumped Storage",
+                "Converter-dominated power system stability"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2020-2026" },
+                { "degree": "Bachelor in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2016-2020" }
+              ],
+              "biography": "Qianlin Zhao received the B.S. and Ph.D. degrees from Southwest Jiaotong University, Chengdu, China, in 2020 and 2026, respectively. From July 2025 to January 2026, she was a visiting Ph.D. student at Nanyang Technological University. Since September 2026, Qianlin Zhao has been a Postdoctoral Research Fellow in the Department of Electrical Engineering, City University of Hong Kong, under the supervision of Prof. Yue Zhu. Her research interests include frequency response control of variable speed pumped storage, and the stability of converter-dominated power systems.",
+              "last_name": "zhaoqianlin"
             },
             {
               "id": "ra24-zhengzuqing",
@@ -918,6 +1056,33 @@
               "last_name": "wanghaosheng"
             },
             {
+              "id": "phd25-wangjialiang",
+              "title": "Mr. WANG, Jialiang",
+              "role": [
+                { "text": "PhD Student @ 25 Fall", "highlighted": true },
+                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+              ],
+              "avatar": "data/people/wangjialiang.jpg",
+              "avatarPending": true,
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:jwang3467-c@my.cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" }
+              ],
+              "interests": [
+                "Trustworthy Machine Learning",
+                "Learning with Imperfect Data",
+                "Learning with Noisy Labels",
+                "Self-Supervised Learning",
+                "LLM Post-Training"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "City University of Hong Kong", "year": "2025 - Now" },
+                { "degree": "PhD in Computer Science and Technology", "institution": "Harbin Institute of Technology", "year": "2023 - Now" },
+                { "degree": "BEng in Software Engineering", "institution": "Dalian University of Technology", "year": "2019 - 2023" }
+              ],
+              "biography": "Jialiang Wang is a joint Ph.D. student in the Department of Electrical Engineering at City University of Hong Kong and the Faculty of Computing at Harbin Institute of Technology, advised by Prof. Haoliang Li and Prof. Xianming Liu. He received his B.Eng. degree in Software Engineering from Dalian University of Technology in 2023. His research interests focus on trustworthy machine learning, particularly learning with imperfect data, learning with noisy labels, self-supervised learning, and LLM post-training.",
+              "last_name": "wangjialiang"
+            },
+            {
               "id": "phd25-zhangyuchi",
               "title": "Mr. ZHANG, Yuchi",
               "role": [
@@ -977,6 +1142,29 @@
               ],
               "detailPage": "data/people/PhD25_ZhangYuchi/index.html",
               "last_name": "zhangyuchi"
+            },
+            {
+              "id": "phd25-zhaoyue",
+              "title": "Ms. ZHAO, Yue",
+              "role": [
+                { "text": "PhD Student @ 25 Fall", "highlighted": true },
+                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+              ],
+              "avatar": "data/people/zhaoyue.jpg",
+              "avatarPosition": "center 15%",
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:yzhao695-c@my.cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" }
+              ],
+              "interests": [
+                "Renewable energy-dominated power system stability"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "City University of Hong Kong", "year": "2025 - Now" },
+                { "degree": "MSc in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2017-2020" },
+                { "degree": "B.Eng in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2013-2017" }
+              ],
+              "biography": "Yue Zhao received the B.S. and M.S. degrees in electrical engineering from Southwest Jiaotong University, Chengdu, China, in 2017 and 2020, respectively. From 2020 to 2025, she was an engineer with the Inner Mongolia Electric Power Research Institute Co., LTD. Currently, she is pursuing the Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong, Hong Kong SAR, China. Her research interest includes the stability of renewable energy-dominated power system.",
+              "last_name": "zhaoyue"
             },
             {
               "id": "phd25-zhouyujie",
@@ -1390,6 +1578,32 @@
               ],
               "biography": "Mr. LEI Jiale is currently pursuing the Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong, Hong Kong, China. He received his Bachelor of Science with a major in Electrical Engineering from the University of California, Davis, USA, in 2026.",
               "last_name": "lei"
+            }
+          ]
+        },
+        {
+          "name": "Current MPhil Students",
+          "members": [
+            {
+              "id": "mphil-wanghaozhe",
+              "title": "Mr. WANG, Haozhe",
+              "role": [
+                { "text": "MPhil Student", "highlighted": true },
+                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+              ],
+              "avatar": "data/people/wanghaozhe.jpg",
+              "avatarPosition": "center 15%",
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:hwang2293-c@my.cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" }
+              ],
+              "interests": [
+                "GPU Dynamics"
+              ],
+              "education": [
+                { "degree": "Bachelor in Electrical Engineering", "institution": "Harbin Institute of Technology", "year": "2021-2025" }
+              ],
+              "biography": "",
+              "last_name": "wanghaozhe"
             }
           ]
         },

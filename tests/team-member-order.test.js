@@ -34,7 +34,11 @@ test('postdoctoral researchers follow the approved order', () => {
             'Dr. ZHANG, Zhijun',
             'Dr. CHENG, Yuheng',
             'Dr. LIN, Zhihao',
+            'Dr. LIU, Boxin',
+            'Dr. MENG, Xiangyu',
+            'Dr. MI, Zhongjie',
             'Dr. PAN, Chunyang',
+            'Dr. ZHAO, Qianlin',
             'Dr. ZHENG, Zuqing'
         ]
     );
@@ -79,7 +83,9 @@ test('current PhD students are ordered by entry cohort and then surname', () => 
             'Mr. HUANG, Zuliang',
             'Mr. LUO, Chenxiang',
             'Mr. WANG, Haosheng',
+            'Mr. WANG, Jialiang',
             'Mr. ZHANG, Yuchi',
+            'Ms. ZHAO, Yue',
             'Mr. ZHOU, Yujie',
             'Mr. DUAN, Juntao',
             'Mr. HU, Jiaxiang',
@@ -94,9 +100,18 @@ test('current PhD students are ordered by entry cohort and then surname', () => 
     );
 });
 
-test('new profiles use their listed appointments and have portraits', () => {
+test('new profiles use their listed appointments and show only supplied portraits', () => {
     const all = meetOurTeam.subcategories.flatMap(group => group.members);
-    for (const [id, group, position] of [
+    for (const [id, group, position, pending = false] of [
+        ['faculty-yuanliang', 'Faculty', 'Associate Professor'],
+        ['faculty-wangjian', 'Faculty', 'Associate Professor', true],
+        ['postdoc-qianlin-zhao', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
+        ['postdoc-xiangyu-meng', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow', true],
+        ['postdoc-boxin-liu', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
+        ['postdoc-zhongjie-mi', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow', true],
+        ['mphil-wanghaozhe', 'Current MPhil Students', 'MPhil Student'],
+        ['phd25-zhaoyue', 'Current PhD Students', 'PhD Student @ 25 Fall'],
+        ['phd25-wangjialiang', 'Current PhD Students', 'PhD Student @ 25 Fall', true],
         ['phd26-zhangtao', 'Current PhD Students', 'PhD Student @ 26 Fall'],
         ['visitor-daipeipei', 'Visitors', 'Visiting Fellow']
     ]) {
@@ -105,7 +120,8 @@ test('new profiles use their listed appointments and have portraits', () => {
         const [member] = matches;
         assert.ok(membersIn(group).includes(member), id);
         assert.deepEqual(member.role[0], { text: position, highlighted: true });
-        assert.ok(fs.existsSync(path.resolve(__dirname, '..', member.avatar)), id);
+        assert.equal(Boolean(member.avatarPending), pending, id);
+        if (!pending) assert.ok(fs.existsSync(path.resolve(__dirname, '..', member.avatar)), id);
         assert.ok(member.socialLinks.every(link => /^(mailto:|https:\/\/)/.test(link.url)), id);
     }
 });

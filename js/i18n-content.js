@@ -4,7 +4,9 @@
     const content = {
         strings: [
             // Confirmed spellings for member names; preserve the supplied form of address.
-            // WONG, Yuk Sum remains in English pending confirmation.
+            // Names without a confirmed translation remain in English.
+            ['Prof. YUAN, Liang', '袁亮教授', '袁亮教授'],
+            ['Dr. MENG, Xiangyu', '孟祥宇博士', '孟祥宇博士'],
             ['Prof. DONG, Zhao Yang', '董朝阳教授', '董朝陽教授'],
             ['Prof. JIANG, Chaoqiang', '江朝强教授', '江朝強教授'],
             ['Prof. LI, Haoliang', '李皓亮教授', '李皓亮教授'],
@@ -266,6 +268,43 @@
             ['Former Postdoctoral Researchers', '已离职博士后', '已離職博士後'],
             ['Postdoctoral Fellow', '博士后研究员', '博士後研究員'],
             ['Current PhD Students', '在读博士生', '在讀博士生'],
+            ['Current MPhil Students', '在读研究型硕士生', '在讀研究型碩士生'],
+            ['MPhil Student', '研究型硕士生', '研究型碩士生'],
+            ['Postdoctoral Research Fellow', '博士后研究员', '博士後研究員'],
+            ['Multimedia Forensics', '多媒体取证', '多媒體取證'],
+            ['Generative Models', '生成式模型', '生成式模型'],
+            ['Proactive Defense against Identity Misuse', '身份冒用的主动防御', '身份冒用的主動防禦'],
+            ['MSc in Electrical Engineering', '电气工程理学硕士', '電氣工程理學碩士'],
+            ['Southwest Jiaotong University', '西南交通大学', '西南交通大學'],
+            ['Lanzhou Jiaotong University', '兰州交通大学', '蘭州交通大學'],
+            ['School of Electrical Engineering, Central South University', '中南大学电气工程学院', '中南大學電氣工程學院'],
+            ['University of New South Wales', '新南威尔士大学', '新南威爾士大學'],
+            ['Nanjing University of Science and Technology', '南京理工大学', '南京理工大學'],
+            ['Hefei University of Technology', '合肥工业大学', '合肥工業大學'],
+            ['School of Energy and Environment, City University of Hong Kong', '香港城市大学能源及环境学院', '香港城市大學能源及環境學院'],
+            ['Dalian University of Technology', '大连理工大学', '大連理工大學'],
+            ['Bachelor in Electrical Engineering', '电气工程学士', '電氣工程學士'],
+            ['PhD in Computer Science and Technology', '计算机科学与技术博士', '計算機科學與技術博士'],
+            ['Frequency Response Control of New Energy Sources', '新能源频率响应控制', '新能源頻率響應控制'],
+            ['Frequency Response Control and Stability of Variable Speed Pumped Storage', '变速抽水蓄能频率响应控制与稳定性', '變速抽水蓄能頻率響應控制與穩定性'],
+            ['Converter-dominated power system stability', '变流器主导的电力系统稳定性', '變流器主導的電力系統穩定性'],
+            ['Railway–power-grid interactions', '轨道交通与电网的相互作用', '軌道交通與電網的相互作用'],
+            ['Solid-state transformer modelling and control', '固态变压器建模与控制', '固態變壓器建模與控制'],
+            ['Resilient DC microgrids', '韧性直流微电网', '韌性直流微電網'],
+            ['Data-driven identification and stability assessment', '数据驱动的系统辨识与稳定性评估', '數據驅動的系統辨識與穩定性評估'],
+            ['GPU Dynamics', '图形处理器（GPU）动态特性', '圖形處理器（GPU）動態特性'],
+            ['Stability and control for renewable power integration', '新能源并网稳定性与控制', '新能源併網穩定性與控制'],
+            ['Load and renewable forecasting', '负荷与新能源发电预测', '負荷與新能源發電預測'],
+            ['Optimal scheduling of integrated energy systems', '综合能源系统优化调度', '綜合能源系統優化調度'],
+            ['Transient analysis and control design of power electronic converters', '电力电子变流器暂态分析与控制设计', '電力電子變流器暫態分析與控制設計'],
+            ['Grid forming technology', '构网型技术', '構網型技術'],
+            ['AI data center stability analysis', '人工智能数据中心稳定性分析', '人工智能數據中心穩定性分析'],
+            ['Renewable energy-dominated power system stability', '新能源主导的电力系统稳定性', '新能源主導的電力系統穩定性'],
+            ['Trustworthy Machine Learning', '可信机器学习', '可信機器學習'],
+            ['Learning with Imperfect Data', '不完备数据学习', '不完備數據學習'],
+            ['Learning with Noisy Labels', '噪声标签学习', '噪聲標籤學習'],
+            ['Self-Supervised Learning', '自监督学习', '自監督學習'],
+            ['LLM Post-Training', '大语言模型后训练', '大語言模型後訓練'],
             ['Research Assistant', '研究助理', '研究助理'],
             ['Spring', '春季', '春季'], ['Summer', '夏季', '夏季'], ['Fall', '秋季', '秋季'], ['Winter', '冬季', '冬季'],
             ['PhD', '博士', '博士'], ['MEng', '工学硕士', '工學碩士'], ['BEng', '工学学士', '工學學士'],
@@ -452,6 +491,39 @@
             ['Error', '错误', '錯誤']
         ],
         biographies: {
+            'postdoc-qianlin-zhao': {
+                fingerprint: 'efc5768d',
+                'zh-Hans': ['Qianlin Zhao 于2020年和2026年在西南交通大学取得学士和博士学位。2025年7月至2026年1月，她在南洋理工大学访学。自2026年9月起，她在香港城市大学电机工程学系担任博士后研究员，师从朱越教授。她主要研究变速抽水蓄能的频率响应控制，以及变流器主导的电力系统稳定性。'],
+                'zh-Hant': ['Qianlin Zhao 於2020年和2026年在西南交通大學取得學士和博士學位。2025年7月至2026年1月，她在南洋理工大學訪學。自2026年9月起，她在香港城市大學電機工程學系擔任博士後研究員，師從朱越教授。她主要研究變速抽水蓄能的頻率響應控制，以及變流器主導的電力系統穩定性。']
+            },
+            'postdoc-xiangyu-meng': {
+                fingerprint: 'a5c7767d',
+                'zh-Hans': ['孟祥宇博士于2025年获西南交通大学电气工程博士学位，曾于2024年1月至2025年1月在英国曼彻斯特大学访学。自2025年8月起，在香港城市大学电机工程学系担任博士后研究员，师从朱越教授。研究方向包括变流器主导的电力系统稳定性、轨道交通与电网的相互作用、固态变压器建模与控制、韧性直流微电网，以及数据驱动的系统辨识与稳定性评估。'],
+                'zh-Hant': ['孟祥宇博士於2025年獲西南交通大學電氣工程博士學位，曾於2024年1月至2025年1月在英國曼徹斯特大學訪學。自2025年8月起，在香港城市大學電機工程學系擔任博士後研究員，師從朱越教授。研究方向包括變流器主導的電力系統穩定性、軌道交通與電網的相互作用、固態變壓器建模與控制、韌性直流微電網，以及數據驅動的系統辨識與穩定性評估。']
+            },
+            'mphil-wanghaozhe': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
+            'faculty-yuanliang': {
+                fingerprint: 'a34a3bd7',
+                'zh-Hans': ['袁亮于2016年获南京理工大学电气工程及其自动化学士学位，2020年获澳大利亚新南威尔士大学电气工程博士学位，现任职于中南大学电气工程学院。他主要研究新能源并网稳定性与控制、负荷与新能源发电预测，以及综合能源系统优化调度，入选湖南省芙蓉计划青年人才项目。'],
+                'zh-Hant': ['袁亮於2016年獲南京理工大學電氣工程及其自動化學士學位，2020年獲澳洲新南威爾士大學電氣工程博士學位，現任職於中南大學電氣工程學院。他主要研究新能源併網穩定性與控制、負荷與新能源發電預測，以及綜合能源系統優化調度，入選湖南省芙蓉計劃青年人才項目。']
+            },
+            'postdoc-boxin-liu': {
+                fingerprint: '9d3ece7f',
+                'zh-Hans': ['Boxin Liu 于2020年获合肥工业大学电气工程及其自动化学士学位，2026年获浙江大学电气工程博士学位。自2026年7月起，他在香港城市大学电机工程学系担任博士后研究员，师从朱越教授。他主要研究并网电力电子变流器的暂态分析与控制。'],
+                'zh-Hant': ['Boxin Liu 於2020年獲合肥工業大學電氣工程及其自動化學士學位，2026年獲浙江大學電氣工程博士學位。自2026年7月起，他在香港城市大學電機工程學系擔任博士後研究員，師從朱越教授。他主要研究併網電力電子變流器的暫態分析與控制。']
+            },
+            'phd25-zhaoyue': {
+                fingerprint: '4d3c389d',
+                'zh-Hans': ['Yue Zhao 于2017年和2020年在西南交通大学取得电气工程学士和硕士学位。2020年至2025年，她在内蒙古电力科学研究院有限责任公司担任工程师。她现于香港城市大学电机工程学系攻读博士学位，主要研究新能源主导的电力系统稳定性。'],
+                'zh-Hant': ['Yue Zhao 於2017年和2020年在西南交通大學取得電氣工程學士和碩士學位。2020年至2025年，她在內蒙古電力科學研究院有限責任公司擔任工程師。她現於香港城市大學電機工程學系攻讀博士學位，主要研究新能源主導的電力系統穩定性。']
+            },
+            'faculty-wangjian': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
+            'phd25-wangjialiang': {
+                fingerprint: 'd7261ecc',
+                'zh-Hans': ['Jialiang Wang 是香港城市大学电机工程学系与哈尔滨工业大学计算学部联合培养的博士生，由李皓亮教授和刘贤明教授共同指导。他于2023年获大连理工大学软件工程学士学位。研究方向为可信机器学习，尤其关注不完备数据学习、噪声标签学习、自监督学习及大语言模型后训练。'],
+                'zh-Hant': ['Jialiang Wang 是香港城市大學電機工程學系與哈爾濱工業大學計算學部聯合培養的博士生，由李皓亮教授和劉賢明教授共同指導。他於2023年獲大連理工大學軟件工程學士學位。研究方向為可信機器學習，尤其關注不完備數據學習、噪聲標籤學習、自監督學習及大語言模型後訓練。']
+            },
+            'postdoc-zhongjie-mi': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
             'lab-manager-shelley-liu': {
                 fingerprint: 'b06c5987',
                 'zh-Hans': ['刘梦舒现任香港城市大学赛马会「未来能源系统」创科实验室的实验室主管、产学研经理。', '刘梦舒在英国纽卡斯尔大学及香港中文大学取得学士学位及经济学与社会学硕士学位。她拥有超过10年的政府及企业工作经验，以及超过10年的科研项目管理经验，参与科研项目逾百项，累计管理资金超亿元人民币。', '她主要承担投资者与利益相关方关系协调、实验室经费管理、采购事务、项目报告撰写、知识产权管理与转化，以及博士生招生与博士后招聘相关行政流程的统筹与办理等职务。'],
