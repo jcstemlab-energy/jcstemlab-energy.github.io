@@ -10,8 +10,7 @@ const research = JSON.parse(
 const indexHtml = fs.readFileSync(path.join(projectRoot, 'index.html'), 'utf8');
 const { createTranslator } = require('../js/i18n.js');
 const { translate } = createTranslator(require('../js/i18n-content.js'));
-const topicDeclaration = indexHtml.match(/const topics = (\{[\s\S]*?\});/);
-const topics = topicDeclaration ? JSON.parse(topicDeclaration[1]) : null;
+const detailsHtml = fs.readFileSync(path.join(projectRoot, 'pages', 'research-details.html'), 'utf8');
 const aboutSection = indexHtml.match(/<section id="about"[^>]*>([\s\S]*?)<\/section>/)[1];
 const researchSection = indexHtml.match(/<section id="research"[^>]*>([\s\S]*?)<\/section>/)[1];
 
@@ -25,25 +24,30 @@ test('smart grid and smart cities are separate research thrusts', () => {
     assert.equal(Object.hasOwn(research, 'Smart grid and smart cities'), false);
 });
 
-test('the four research thrusts retain their icons and have substantive, distinct topic lists', () => {
-    assert.match(indexHtml, /"Smart grid": "fas fa-bolt"/);
-    assert.match(indexHtml, /"Smart cities": "fas fa-city"/);
-    assert.ok(topics, 'research cards need concise topic lists');
-    assert.deepEqual(Object.keys(topics), Object.keys(research));
-    for (const items of Object.values(topics)) {
-        assert.ok(Array.isArray(items) && items.length >= 3 && items.length <= 4);
-        assert.equal(new Set(items).size, items.length);
-        assert.ok(items.every(item => item.trim().length > 0));
-    }
-    assert.match(topics['Renewable energy systems grid connection'].join(' '), /voltage and frequency stability/i);
-    assert.match(topics['Smart grid'].join(' '), /topology-aware state estimation/i);
-    assert.match(topics['Smart cities'].join(' '), /data-centre energy systems/i);
-    assert.match(topics['Computational methods for power system operations and planning'].join(' '), /carbon markets/i);
-    assert.match(indexHtml, /createElement\('ul'\)/);
-    assert.match(indexHtml, /className = 'research-topics'/);
-    assert.match(indexHtml, /createElement\('li'\)/);
-    assert.doesNotMatch(indexHtml, /const descriptions =/);
-    assert.doesNotMatch(indexHtml, /"Smart grid and smart cities":/);
+test('research cards have four distinct destinations and four matching topic explanations each', () => {
+    assert.match(researchSection, /<a class="research-card" href="pages\/research-details\.html" target="_self">/);
+    assert.doesNotMatch(researchSection, /research-programme|Key Research Programmes|section-subtitle/);
+    assert.equal(new Set(Object.values(research).map(area => area.slug)).size, 4);
+    const required = [/voltage and frequency stability/i, /topology-aware state estimation/i, /data-centre energy systems/i, /carbon markets/i];
+    Object.values(research).forEach((area, i) => {
+        assert.match(area.slug, /^[a-z]+(?:-[a-z]+)*$/);
+        assert.match(area.icon, /^fas fa-/);
+        assert.ok(area.summary.trim());
+        const titles = Object.keys(area.topics);
+        assert.equal(titles.length, 4);
+        assert.match(titles.join(' '), required[i]);
+        for (const [title, description] of Object.entries(area.topics)) {
+            assert.ok(title.trim() && description.trim() && title !== description);
+        }
+    });
+});
+
+test('the detail template links back to the research section and uses the energy lab identity', () => {
+    assert.match(detailsHtml, /href="\.\.\/index\.html#research" class="back-to-research"/);
+    assert.match(detailsHtml, /JC STEM Lab of Future Energy Systems/);
+    assert.doesNotMatch(detailsHtml, /JC STEM Lab of Smart City|#seminar/);
+    assert.match(detailsHtml, /src="\.\.\/js\/research\.js"/);
+    assert.match(indexHtml, /src="js\/research\.js"/);
 });
 
 test('about section lists the same four research thrusts in order', () => {
@@ -52,7 +56,7 @@ test('about section lists the same four research thrusts in order', () => {
     assert.match(aboutSection, /academic and industry collaboration/);
 });
 
-test('About presents the host institution and funder separately with local official logos', () => {
+test('About displays CityU and the lab, with the funding logo only in its own section', () => {
     assert.match(aboutSection, /<h2 class="section-title">About<\/h2>\s*<div class="about-grid">/);
     assert.match(aboutSection, /<aside class="about-affiliations"/);
     const affiliations = [...aboutSection.matchAll(/<div class="about-affiliation">([\s\S]*?)<\/div>/g)].map(match => match[1]);
@@ -60,39 +64,42 @@ test('About presents the host institution and funder separately with local offic
     assert.match(affiliations[0], /<p class="about-affiliation-label">Host Institution<\/p>/);
     assert.match(affiliations[0], /src="assets\/sponsor\/cityu-logo\.svg"/);
     assert.match(affiliations[0], /alt="City University of Hong Kong"/);
-    assert.match(affiliations[1], /<p class="about-affiliation-label">Funded by<\/p>/);
-    assert.match(affiliations[1], /src="assets\/sponsor\/JC\.png"/);
-    assert.match(affiliations[1], /alt="Hong Kong Jockey Club Charities Trust"/);
+    assert.match(affiliations[1], /<p class="about-affiliation-label">Laboratory<\/p>/);
+    assert.match(affiliations[1], /src="assets\/logo\.png"/);
+    assert.match(affiliations[1], /alt="JC STEM Lab of Future Energy Systems"/);
+    assert.doesNotMatch(aboutSection, /Funded by|sponsor\/JC\.png/);
     assert.ok(fs.existsSync(path.join(projectRoot, 'assets/sponsor/cityu-logo.svg')));
-    assert.ok(fs.existsSync(path.join(projectRoot, 'assets/sponsor/JC.png')));
+    assert.ok(fs.existsSync(path.join(projectRoot, 'assets/logo.png')));
     assert.doesNotMatch(aboutSection, /style="font-family:/);
     assert.match(indexHtml.slice(indexHtml.indexOf('</section>', indexHtml.indexOf('<section id="about"'))), /src="assets\/sponsor\/JC\.png"[^>]*class="funding-logo"/);
 });
 
-test('research programmes present the four technical workstreams separately from the research thrusts', () => {
-    const titles = Array.from(researchSection.matchAll(/<dt>([^<]+)<\/dt>/g), match => match[1]);
-    assert.deepEqual(titles, [
+test('each direction has its agreed programme and the original technical coverage', () => {
+    const programmes = Object.values(research).map(area => area.programme);
+    assert.ok(programmes.every(Boolean), 'each detail must have a related programme');
+    assert.deepEqual(programmes.map(item => item.title), [
+        'Heterogeneous Energy Storage for Generalised Battery Resources',
         'Intelligent and Resilient Future Grid Infrastructure',
         'Zero-Carbon Electrified Transport Technologies',
-        'Heterogeneous Energy Storage for Generalised Battery Resources',
         'Prosumer-Centred Electricity Market Mechanisms and Applications'
     ]);
-    const details = Array.from(researchSection.matchAll(/<dd>([^<]+)<\/dd>/g), match => match[1].replace(/\s+/g, ' ').trim());
-    assert.equal([...researchSection.matchAll(/<div class="research-programme">\s*<dt>[^<]+<\/dt>\s*<dd>[^<]+<\/dd>\s*<\/div>/g)].length, 4);
-    assert.equal(details.length, 4);
-    assert.match(details[0], /cascading-failure risk analysis/);
-    assert.match(details[1], /federated learning/);
-    assert.match(details[2], /solid-state transformers/);
-    assert.match(details[3], /green hydrogen credits/);
+    assert.match(programmes[0].description, /solid-state transformers/);
+    assert.match(programmes[1].description, /cascading-failure risk analysis/);
+    assert.match(programmes[2].description, /federated learning/);
+    assert.match(programmes[3].description, /green hydrogen credits/);
+    for (const programme of programmes) assert.ok(!indexHtml.includes(programme.description));
 });
 
 test('expanded About, research cards and programme content have complete translations in both Chinese variants', () => {
     const plainText = section => Array.from(section.matchAll(/<(p|h3|dt|dd)(?:\s[^>]*)?>([^<]+)<\/\1>/g),
         ([, , text]) => text.replace(/\s+/g, ' ').trim());
-    assert.ok(topics);
-    const text = [...plainText(aboutSection), ...plainText(researchSection), ...Object.values(topics).flat(),
-        ...Array.from(aboutSection.matchAll(/(?:alt|aria-label)="([^"]+)"/g), match => match[1])];
-    assert.ok(text.length >= 30);
+    const text = [...plainText(aboutSection), ...plainText(researchSection), ...plainText(detailsHtml),
+        ...Array.from(aboutSection.matchAll(/(?:alt|aria-label)="([^"]+)"/g), match => match[1]),
+        'Back to Research Thrusts', 'Related Research Programme', 'Research Thrusts'];
+    for (const [title, area] of Object.entries(research)) {
+        assert.ok(area.topics && area.programme, title);
+        text.push(title, area.summary, ...Object.entries(area.topics).flat(), area.programme.title, area.programme.description);
+    }
     for (const source of text) {
         for (const language of ['zh-Hans', 'zh-Hant']) {
             assert.notEqual(translate(source, language), source, language + ': ' + source);

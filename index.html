@@ -101,14 +101,14 @@
                         <p>Across these areas, the Lab investigates intelligent and resilient grid infrastructure, zero-carbon electrified transport, heterogeneous energy storage and prosumer-centred electricity markets. Explainable AI, physics-informed learning, optimisation and data analytics connect forecasting, state estimation, system control and decision-making, addressing the challenges of renewable energy integration and the low-carbon energy transition.</p>
                         <p>The Lab has delivered research outputs for multiple government departments and enterprises. Through academic and industry collaboration, it seeks to translate research into practical solutions for energy system planning, operation and market design, contributing to urban energy conservation, cost reduction, reliability and efficiency.</p>
                     </div>
-                    <aside class="about-affiliations" aria-label="Institutional affiliations">
+                    <aside class="about-affiliations" aria-label="University and laboratory">
                         <div class="about-affiliation">
                             <p class="about-affiliation-label">Host Institution</p>
                             <img class="about-affiliation-logo" src="assets/sponsor/cityu-logo.svg" alt="City University of Hong Kong">
                         </div>
                         <div class="about-affiliation">
-                            <p class="about-affiliation-label">Funded by</p>
-                            <img class="about-affiliation-logo" src="assets/sponsor/JC.png" alt="Hong Kong Jockey Club Charities Trust">
+                            <p class="about-affiliation-label">Laboratory</p>
+                            <img class="about-affiliation-logo about-lab-logo" src="assets/logo.png" alt="JC STEM Lab of Future Energy Systems">
                         </div>
                     </aside>
                 </div>
@@ -117,110 +117,20 @@
 
         <section id="research" class="section bg-light">
             <div class="container">
-                <div class="section-header text-center">
-                    <h2 class="section-title">Research Thrusts</h2>
-                    <p class="section-subtitle">Our interdisciplinary research advances efficient, resilient and sustainable urban energy systems, addressing the technical and economic challenges of the low-carbon energy transition.</p>
-                </div>
-                <div class="research-grid" id="research-areas-container">
-                    <!-- Research areas will be dynamically loaded from research.json -->
-                </div>
-                <div class="research-programmes">
-                    <h3>Key Research Programmes</h3>
-                    <p>Across the four research thrusts, our programmes address the future grid through next-generation explainable AI and data analytics.</p>
-                    <dl>
-                        <div class="research-programme">
-                            <dt>Intelligent and Resilient Future Grid Infrastructure</dt>
-                            <dd>Research spans robust and distributed state estimation, reinforcement learning for voltage and frequency control, microgrid energy management, and cable condition diagnostics. It also investigates extreme-weather forecasting, large language model (LLM)-assisted outage prediction, cascading-failure risk analysis, and coordinated pre-event preparation and post-event restoration across power and communication networks.</dd>
-                        </div>
-                        <div class="research-programme">
-                            <dt>Zero-Carbon Electrified Transport Technologies</dt>
-                            <dd>Research integrates spatiotemporal charging-demand forecasting, federated learning across distributed data holders, coordinated planning of charging stations and electricity networks, and multi-objective charging scheduling. We investigate vehicle-to-grid interaction, mobile charging resources and flexible charging strategies that can follow renewable output and support distribution grids.</dd>
-                        </div>
-                        <div class="research-programme">
-                            <dt>Heterogeneous Energy Storage for Generalised Battery Resources</dt>
-                            <dd>Research explores batteries, thermal and hydrogen storage, electric vehicles, flexible demand and AI data centres as complementary flexibility resources. Topics include battery state-of-health estimation, multi-timescale flexibility aggregation, storage and demand-response coordination, robust data-centre scheduling, and solid-state transformers and hybrid AC/DC distribution for high-density loads.</dd>
-                        </div>
-                        <div class="research-programme">
-                            <dt>Prosumer-Centred Electricity Market Mechanisms and Applications</dt>
-                            <dd>Research investigates distributed energy resource aggregation, peer-to-peer energy trading, energy sharing, secure ledger design, credit-based incentives and virtual power plant bidding. It further explores carbon trading and green hydrogen credits, alongside integrated dynamic multi-region modelling of electricity, carbon and macroeconomic systems to support market and policy analysis.</dd>
-                        </div>
-                    </dl>
-                </div>
+                <h2 class="section-title">Research Thrusts</h2>
+                <div class="research-grid" id="research-areas-container"></div>
+                <template id="research-card-template">
+                    <a class="research-card" href="pages/research-details.html" target="_self">
+                        <div class="card-icon-circle" aria-hidden="true"><i></i></div>
+                        <h3 class="card-title"></h3>
+                        <ul class="research-topics"></ul>
+                        <span class="research-arrow" aria-hidden="true">→</span>
+                    </a>
+                </template>
             </div>
         </section>
 
-        <script>
-            // Load research data from JSON with modern card design
-            document.addEventListener('DOMContentLoaded', function () {
-                fetch('data/research.json')
-                    .then(response => response.json())
-                    .then(data => {
-                        const container = document.getElementById('research-areas-container');
-
-                        const iconMap = {
-                            "Renewable energy systems grid connection": "fas fa-solar-panel",
-                            "Smart grid": "fas fa-bolt",
-                            "Smart cities": "fas fa-city",
-                            "Computational methods for power system operations and planning": "fas fa-calculator"
-                        };
-
-                        const topics = {
-                            "Renewable energy systems grid connection": [
-                                "Wind and solar power integration",
-                                "Uncertainty-aware renewable energy forecasting",
-                                "Voltage and frequency stability",
-                                "Battery and hydrogen storage coordination"
-                            ],
-                            "Smart grid": [
-                                "Topology-aware state estimation",
-                                "Distributed monitoring and control",
-                                "Microgrid coordination and asset condition monitoring",
-                                "Extreme-weather resilience and service restoration"
-                            ],
-                            "Smart cities": [
-                                "Electrified transport and charging networks",
-                                "Flexible building demand",
-                                "Data-centre energy systems",
-                                "Community energy sharing and grid coordination"
-                            ],
-                            "Computational methods for power system operations and planning": [
-                                "Physics-informed models and explainable AI",
-                                "Forecasting, state estimation and control",
-                                "Robust scheduling and long-term planning",
-                                "Electricity markets, carbon markets and energy economics"
-                            ]
-                        };
-
-                        Object.keys(data).forEach(category => {
-                            const card = document.createElement('div');
-                            card.className = 'research-card';
-
-                            const iconCircle = document.createElement('div');
-                            iconCircle.className = 'card-icon-circle';
-                            iconCircle.setAttribute('aria-hidden', 'true');
-                            const icon = document.createElement('i');
-                            icon.className = iconMap[category] || 'fas fa-flask';
-                            iconCircle.appendChild(icon);
-
-                            const title = document.createElement('h3');
-                            title.className = 'card-title';
-                            title.textContent = category;
-
-                            const list = document.createElement('ul');
-                            list.className = 'research-topics';
-                            (topics[category] || []).forEach(topic => {
-                                const item = document.createElement('li');
-                                item.textContent = topic;
-                                list.appendChild(item);
-                            });
-
-                            card.append(iconCircle, title, list);
-                            container.appendChild(card);
-                        });
-                    })
-                    .catch(err => console.error('Error loading research:', err));
-            });
-        </script>
+        <script defer src="js/research.js"></script>
 
         <section id="publications" class="section">
             <div class="container publication-summary text-center">
@@ -586,7 +496,7 @@
                 // Skip navigation links that are meant for scrolling within the page
                 // Also skip the "View All News" link
                 const href = link.getAttribute('href');
-                if (href && (href.startsWith('#') || href === 'pages/all-news.html' || link.textContent.trim() === 'View All News')) {
+                if (link.matches('.research-card') || (href && (href.startsWith('#') || href === 'pages/all-news.html' || link.textContent.trim() === 'View All News'))) {
                     // For these specific links, ensure they open in the same tab
                     link.setAttribute('target', '_self');
                 } else {

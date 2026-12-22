@@ -1,6 +1,62 @@
 {
-  "Renewable energy systems grid connection": {},
-  "Smart grid": {},
-  "Smart cities": {},
-  "Computational methods for power system operations and planning": {}
+  "Renewable energy systems grid connection": {
+    "slug": "renewable-integration",
+    "icon": "fas fa-solar-panel",
+    "summary": "Wind and solar output can change faster than demand. We study how grids can accommodate these changes while maintaining a reliable supply.",
+    "topics": {
+      "Wind and solar power integration": "We examine when local demand can absorb wind and solar generation and when charging batteries or shifting flexible loads can reduce curtailment.",
+      "Uncertainty-aware renewable energy forecasting": "We use weather and generation data to estimate the range of possible power outputs and study how forecast errors affect scheduling decisions.",
+      "Voltage and frequency stability": "We study how voltage and frequency respond to changes in renewable output and how coordinated control can limit deviations.",
+      "Battery and hydrogen storage coordination": "We compare battery charging and hydrogen production as ways to use surplus electricity, accounting for storage capacity and the duration of the surplus."
+    },
+    "programme": {
+      "title": "Heterogeneous Energy Storage for Generalised Battery Resources",
+      "description": "Research explores batteries, thermal and hydrogen storage, electric vehicles, flexible demand and AI data centres as complementary flexibility resources. Topics include battery state-of-health estimation, multi-timescale flexibility aggregation, storage and demand-response coordination, robust data-centre scheduling, and solid-state transformers and hybrid AC/DC distribution for high-density loads."
+    }
+  },
+  "Smart grid": {
+    "slug": "smart-grid",
+    "icon": "fas fa-bolt",
+    "summary": "How can grid operators detect a developing fault and decide which services to restore first? We study the measurements and control decisions needed before, during and after a disruption.",
+    "topics": {
+      "Topology-aware state estimation": "We combine measurements with the network’s current configuration to estimate voltages and power flows, even when some measurements are missing or unreliable.",
+      "Distributed monitoring and control": "We investigate how local controllers can share information with neighbouring areas to coordinate voltage and frequency regulation.",
+      "Microgrid coordination and asset condition monitoring": "We study how microgrids balance generation, demand and storage. We also use cable monitoring data to identify signs of deterioration.",
+      "Extreme-weather resilience and service restoration": "We use severe weather forecasts to assess outage risk and plan restoration when power and communication networks depend on each other."
+    },
+    "programme": {
+      "title": "Intelligent and Resilient Future Grid Infrastructure",
+      "description": "Research spans robust and distributed state estimation, reinforcement learning for voltage and frequency control, microgrid energy management, and cable condition diagnostics. It also investigates extreme-weather forecasting, large language model (LLM)-assisted outage prediction, cascading-failure risk analysis, and coordinated pre-event preparation and post-event restoration across power and communication networks."
+    }
+  },
+  "Smart cities": {
+    "slug": "smart-cities",
+    "icon": "fas fa-city",
+    "summary": "A charging station, an office building and a data centre draw power on different schedules. We study when these loads can shift their electricity use without disrupting the services they provide.",
+    "topics": {
+      "Electrified transport and charging networks": "We forecast where and when drivers will need to charge, then examine how station locations, charging schedules and distribution grid capacity affect one another.",
+      "Flexible building demand": "We quantify how much electricity use buildings can shift away from peak hours by adjusting cooling schedules and using thermal storage.",
+      "Data-centre energy systems": "We examine how the timing of computing tasks and the design of power distribution systems affect peak demand in AI data centres.",
+      "Community energy sharing and grid coordination": "We explore how households and businesses can share locally generated electricity while respecting the capacity limits of the distribution network."
+    },
+    "programme": {
+      "title": "Zero-Carbon Electrified Transport Technologies",
+      "description": "Research integrates spatiotemporal charging-demand forecasting, federated learning across distributed data holders, coordinated planning of charging stations and electricity networks, and multi-objective charging scheduling. We investigate vehicle-to-grid interaction, mobile charging resources and flexible charging strategies that can follow renewable output and support distribution grids."
+    }
+  },
+  "Computational methods for power system operations and planning": {
+    "slug": "power-system-methods",
+    "icon": "fas fa-calculator",
+    "summary": "Grid operators make decisions over minutes, while planners invest for decades. We develop models that connect day-to-day operating constraints with the long-term costs of those choices.",
+    "topics": {
+      "Physics-informed models and explainable AI": "We incorporate power flow equations into learning models and examine which measurements most influence a prediction.",
+      "Forecasting, state estimation and control": "We investigate how errors in forecasts and grid state estimates propagate into control decisions, including voltage and frequency regulation.",
+      "Robust scheduling and long-term planning": "We compare schedules and investment plans across different demand and generation scenarios to identify decisions that remain feasible under uncertainty.",
+      "Electricity markets, carbon markets and energy economics": "We model how carbon prices affect electricity trading and how the decisions of consumers who also generate power influence market outcomes."
+    },
+    "programme": {
+      "title": "Prosumer-Centred Electricity Market Mechanisms and Applications",
+      "description": "Research investigates distributed energy resource aggregation, peer-to-peer energy trading, energy sharing, secure ledger design, credit-based incentives and virtual power plant bidding. It further explores carbon trading and green hydrogen credits, alongside integrated dynamic multi-region modelling of electricity, carbon and macroeconomic systems to support market and policy analysis."
+    }
+  }
 }
