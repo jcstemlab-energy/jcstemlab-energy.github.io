@@ -123,7 +123,7 @@
             ['Research Assistant (RA)', '研究助理（RA）', '研究助理（RA）'],
             ['Interested? Please contact', '有意申请请联系', '有意申請請聯絡'],
             ['Recruitment contact:', '招生与招聘联系人：', '招生與招聘聯絡人：'],
-            ['For enquiries about research funding, project investment, or recruitment of PhD students, MPhil students, postdoctoral researchers, and research assistants, please contact our Lab Manager, Shelley Liu.', '科研经费、项目投资对接及博士生、研究型硕士生招生和博士后、研究助理招聘事宜，请联系实验室管理员刘梦舒。', '科研經費、項目投資對接及博士生、研究型碩士生招生和博士後、研究助理招聘事宜，請聯絡實驗室管理員劉夢舒。'],
+            ['For enquiries about research funding, project investment, or recruitment of PhD students, MPhil students, postdoctoral researchers, and research assistants, please contact Shelley Liu.', '科研经费、项目投资对接及博士生、研究型硕士生招生和博士后、研究助理招聘事宜，请联系刘梦舒。', '科研經費、項目投資對接及博士生、研究型碩士生招生和博士後、研究助理招聘事宜，請聯絡劉夢舒。'],
             ['Contact', '联系我们', '聯絡我們'],
             ['Home', '首页', '首頁'],
             ['Seminars', '学术讲座', '學術講座'],
