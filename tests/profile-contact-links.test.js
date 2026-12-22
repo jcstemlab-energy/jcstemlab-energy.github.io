@@ -8,6 +8,21 @@ const loader = fs.readFileSync(path.resolve(__dirname, '../js/profile-loader.js'
 const renderSocialLinks = vm.runInNewContext(loader.slice(loader.indexOf('function getMemberIdFromUrl')) + '\nrenderSocialLinks');
 const roster = require('../data/team-members.json');
 
+test('the team directory loads and labels the icons used by member profiles', () => {
+    const team = fs.readFileSync(path.resolve(__dirname, '../pages/team.html'), 'utf8');
+    const directory = fs.readFileSync(path.resolve(__dirname, '../js/team-loader.js'), 'utf8');
+    assert.ok(team.includes('font-awesome/'), 'the directory must load the contact icon font');
+    assert.match(directory, /node\('i', item\.icon/);
+    assert.match(directory, /setAttribute\('aria-label', contact\.title\)/);
+    for (const group of roster.categories.flatMap(c => c.subcategories)) {
+        for (const member of group.members) {
+            for (const item of member.socialLinks || []) {
+                assert.ok(item.icon && item.title, member.id);
+            }
+        }
+    }
+});
+
 test('profile links can display the contact value as clickable text', () => {
     const html = renderSocialLinks([
         { url: 'mailto:example@cityu.edu.hk', title: 'Email', icon: 'fas fa-envelope', label: 'example@cityu.edu.hk' },

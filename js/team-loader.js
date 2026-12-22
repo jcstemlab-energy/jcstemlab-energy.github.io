@@ -64,7 +64,13 @@
         const addresses = node('div', 'addresses');
         for (const item of member.socialLinks || []) {
             if (!/^(https?:\/\/|mailto:|tel:)/i.test(item.url)) continue;
-            addresses.append(link(item.url, item.label || item.title || item.type));
+            const contact = link(item.url);
+            contact.title = item.title || item.type;
+            contact.setAttribute('aria-label', contact.title);
+            const icon = node('i', item.icon || 'fas fa-link');
+            icon.setAttribute('aria-hidden', 'true');
+            contact.append(icon);
+            addresses.append(contact);
         }
         if (addresses.childElementCount) bio.append(addresses);
         article.append(bio);
