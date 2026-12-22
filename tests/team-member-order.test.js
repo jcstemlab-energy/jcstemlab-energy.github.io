@@ -35,7 +35,8 @@ test('postdoctoral researchers follow the approved order', () => {
             'Dr. CHENG, Yuheng',
             'Dr. LIN, Zhihao',
             'Dr. PAN, Chunyang',
-            'Dr. ZHENG, Zuqing'
+            'Dr. ZHENG, Zuqing',
+            'Dr. LAI, Shuying'
         ]
     );
 });
@@ -88,9 +89,29 @@ test('current PhD students are ordered by entry cohort and then surname', () => 
             'Mr. WANG, Bo',
             'Mr. LIU, Yuheng',
             'Ms. TAO, Yiying',
+            'Mr. ZHANG, Tao',
+            'Mr. ZUO, Chuanyi',
             'Mr. LEI, Jiale'
         ]
     );
+});
+
+test('new profiles use their listed appointments and have portraits', () => {
+    const all = meetOurTeam.subcategories.flatMap(group => group.members);
+    for (const [id, group, position] of [
+        ['phd26-zuochuanyi', 'Current PhD Students', 'EngDC Student @ 26 Fall'],
+        ['phd26-zhangtao', 'Current PhD Students', 'PhD Student @ 26 Fall'],
+        ['visitor-daipeipei', 'Visitors', 'Visiting Fellow'],
+        ['postdoc-shuying-lai', 'Postdoctoral Researchers', 'Part-time Postdoctoral Fellow']
+    ]) {
+        const matches = all.filter(member => member.id === id);
+        assert.equal(matches.length, 1, id);
+        const [member] = matches;
+        assert.ok(membersIn(group).includes(member), id);
+        assert.deepEqual(member.role[0], { text: position, highlighted: true });
+        assert.ok(fs.existsSync(path.resolve(__dirname, '..', member.avatar)), id);
+        assert.ok(member.socialLinks.every(link => /^(mailto:|https:\/\/)/.test(link.url)), id);
+    }
 });
 
 test('homepage preserves the approved category and member order from team data', () => {

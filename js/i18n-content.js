@@ -4,7 +4,7 @@
     const content = {
         strings: [
             // Confirmed spellings for member names; preserve the supplied form of address.
-            // WONG, Yuk Sum remains in English pending confirmation.
+            // WONG, Yuk Sum; ZUO, Chuanyi; and ZHANG, Tao remain in English pending confirmation.
             ['Prof. DONG, Zhao Yang', '董朝阳教授', '董朝陽教授'],
             ['Prof. JIANG, Chaoqiang', '江朝强教授', '江朝強教授'],
             ['Prof. LI, Haoliang', '李皓亮教授', '李皓亮教授'],
@@ -34,9 +34,43 @@
             ['Mr. LUO, Chenxiang', '罗沉香先生', '羅沉香先生'],
             ['Mr. LIU, Yuheng', '刘予桁先生', '劉予桁先生'],
             ['Dr. ZHANG, Zhenyu', '张振宇博士', '張振宇博士'],
+            ['Dr. DAI, Peipei', '代培培博士', '代培培博士'],
+            ['Dr. LAI, Shuying', '赖姝颖博士', '賴姝穎博士'],
             ['Prof. XU, Zhao', '许昭教授', '許昭教授'],
             ['Visitors', '访问学者', '訪問學者'],
             ['Visiting Fellow', '访问研究员', '訪問研究員'],
+            ['Part-time Postdoctoral Fellow', '兼职博士后研究员', '兼職博士後研究員'],
+            ['EngDC Student @ 26 Fall', '工程博士生（中文课程） · 2026年秋季', '工程博士生（中文課程） · 2026年秋季'],
+            ['Department of Systems Engineering, City University of Hong Kong', '香港城市大学系统工程学系', '香港城市大學系統工程學系'],
+            ['Faculty of Data Science, City University of Macau', '澳门城市大学数据科学学院', '澳門城市大學數據科學學院'],
+            ["Xi'an Jiaotong University", '西安交通大学', '西安交通大學'],
+            ['Shandong University of Technology', '山东理工大学', '山東理工大學'],
+            ['Shandong University', '山东大学', '山東大學'],
+            ['University of Chinese Academy of Sciences', '中国科学院大学', '中國科學院大學'],
+            ['University of Nottingham Ningbo China', '宁波诺丁汉大学', '寧波諾丁漢大學'],
+            ['Peking University', '北京大学', '北京大學'],
+            ['Changsha University of Science and Technology', '长沙理工大学', '長沙理工大學'],
+            ['Doctor of Engineering (Chinese programme)', '工程博士（中文课程）', '工程博士（中文課程）'],
+            ['Master’s in Executive Business Administration', '高级管理人员工商管理硕士', '高級管理人員工商管理碩士'],
+            ['BEng in Civil Engineering', '土木工程工学学士', '土木工程工學學士'],
+            ['PhD in Energy Storage Science and Technology', '储能科学与技术博士', '儲能科學與技術博士'],
+            ['BEng in Energy and Power Engineering', '能源与动力工程工学学士', '能源與動力工程工學學士'],
+            ['PhD in Circuits and Systems', '电路与系统博士', '電路與系統博士'],
+            ['MEng in Communication and Information Systems', '通信与信息系统工学硕士', '通信與資訊系統工學碩士'],
+            ['BEng in Communication Engineering', '通信工程工学学士', '通信工程工學學士'],
+            ['Master of Commerce', '商学硕士', '商學碩士'],
+            ['Bachelor’s in Finance, Accounting and Management', '金融、会计与管理学士', '金融、會計與管理學士'],
+            ['Compute–electricity coordination and AI data centre energy optimisation', '算电协同与人工智能数据中心能耗优化', '算電協同與人工智能數據中心能耗優化'],
+            ['Electricity markets, virtual power plants and energy storage', '电力市场、虚拟电厂与储能', '電力市場、虛擬電廠與儲能'],
+            ['Cyber-physical energy systems and multi-agent coordination', '能源信息物理系统与多智能体协同', '能源資訊物理系統與多智能體協同'],
+            ['Battery Management Systems', '电池管理系统', '電池管理系統'],
+            ['Computing–Electricity Synergy in Data Centres', '数据中心算电协同', '數據中心算電協同'],
+            ['Energy Management and Optimisation', '能源管理与优化', '能源管理與優化'],
+            ['GNSS precise positioning and timing', '全球导航卫星系统（GNSS）精密定位与授时', '全球導航衛星系統（GNSS）精密定位與授時'],
+            ['Multi-source fusion positioning', '多源融合定位', '多源融合定位'],
+            ['Resilient fusion and intelligent adaptive filtering', '弹性融合与智能自适应滤波', '彈性融合與智能自適應濾波'],
+            ['Smart energy system dispatch', '智慧能源系统调度', '智慧能源系統調度'],
+            ['Low- and zero-carbon energy management', '低碳与零碳能源管理', '低碳與零碳能源管理'],
             ['Professor', '教授', '教授'],
             ['Department of Electrical and Electronic Engineering, The Hong Kong Polytechnic University', '香港理工大学电机及电子工程学系', '香港理工大學電機及電子工程學系'],
             ['Beijing Institute of Technology, Zhuhai', '北京理工大学（珠海）', '北京理工大學（珠海）'],
@@ -373,6 +407,26 @@
                 fingerprint: '332f32d3',
                 'zh-Hans': ['雷嘉乐先生 目前在中国香港的香港城市大学电机工程学系攻读博士学位。他于2026年取得美国加利福尼亚大学戴维斯分校电气工程理学学士学位。'],
                 'zh-Hant': ['雷嘉樂先生 目前在中國香港的香港城市大學電機工程學系攻讀博士學位。他於2026年取得美國加利福尼亞大學戴維斯分校電氣工程理學學士學位。']
+            },
+            'phd26-zuochuanyi': {
+                fingerprint: '9950b38f',
+                'zh-Hans': ['Chuanyi ZUO 现于香港城市大学系统工程学系全日制攻读工程博士学位（中文课程，EngDC），师从电机工程学系董朝阳教授。他在合同能源管理行业拥有逾二十年经验，在深圳创办的公司专注于人工智能数据中心及高耗能制造业的能源优化、投资与节能改造。他的研究涵盖算电协同与人工智能数据中心能耗优化、有限计量条件下的负荷辨识与核验，以及能源信息物理系统与多智能体协同。他将工程实践与学术研究相结合，利用实际项目数据开发可验证的方法，并推动工程试点和标准制定。'],
+                'zh-Hant': ['Chuanyi ZUO 現於香港城市大學系統工程學系全日制攻讀工程博士學位（中文課程，EngDC），師從電機工程學系董朝陽教授。他在合同能源管理行業擁有逾二十年經驗，在深圳創辦的公司專注於人工智能數據中心及高耗能製造業的能源優化、投資與節能改造。他的研究涵蓋算電協同與人工智能數據中心能耗優化、有限計量條件下的負荷辨識與核驗，以及能源資訊物理系統與多智能體協同。他將工程實踐與學術研究相結合，利用實際項目數據開發可驗證的方法，並推動工程試點和標準制定。']
+            },
+            'phd26-zhangtao': {
+                fingerprint: 'a8a90978',
+                'zh-Hans': ['Tao ZHANG 是西安交通大学储能科学与技术专业博士生，现于香港城市大学电机工程学系接受联合培养。他于2023年在华北电力大学获得能源与动力工程专业工学学士学位。研究方向包括电池管理系统、数据中心算电协同以及能源管理与优化。'],
+                'zh-Hant': ['Tao ZHANG 是西安交通大學儲能科學與技術專業博士生，現於香港城市大學電機工程學系接受聯合培養。他於2023年在華北電力大學獲得能源與動力工程專業工學學士學位。研究方向包括電池管理系統、數據中心算電協同以及能源管理與優化。']
+            },
+            'visitor-daipeipei': {
+                fingerprint: '2b7070b8',
+                'zh-Hans': ['代培培博士现任山东理工大学电气与电子工程学院副教授。她于2024年在山东大学获得电路与系统专业博士学位，2020年在中国科学院大学获得通信与信息系统专业工学硕士学位，2017年在山东理工大学获得通信工程专业工学学士学位。她的研究方向包括全球导航卫星系统（GNSS）精密定位与授时、多源融合定位，以及复杂环境下低空飞行器的抗干扰与智能导航。'],
+                'zh-Hant': ['代培培博士現任山東理工大學電氣與電子工程學院副教授。她於2024年在山東大學獲得電路與系統專業博士學位，2020年在中國科學院大學獲得通信與資訊系統專業工學碩士學位，2017年在山東理工大學獲得通信工程專業工學學士學位。她的研究方向包括全球導航衛星系統（GNSS）精密定位與授時、多源融合定位，以及複雜環境下低空飛行器的抗干擾與智能導航。']
+            },
+            'postdoc-shuying-lai': {
+                fingerprint: '64314d72',
+                'zh-Hans': ['赖姝颖博士于2017年在宁波诺丁汉大学获得金融、会计与管理学士学位，随后于2019年和2022年分别在澳大利亚悉尼大学获得商学硕士学位（金融与会计方向）和电气工程博士学位。她的研究方向包括人工智能在智慧能源系统中的应用、数据驱动的电力市场分析、需求响应、分布式能源协调、微电网优化与韧性，以及低碳与零碳能源管理。'],
+                'zh-Hant': ['賴姝穎博士於2017年在寧波諾丁漢大學獲得金融、會計與管理學士學位，隨後於2019年和2022年分別在澳洲悉尼大學獲得商學碩士學位（金融與會計方向）和電氣工程博士學位。她的研究方向包括人工智能在智慧能源系統中的應用、數據驅動的電力市場分析、需求響應、分佈式能源協調、微電網優化與韌性，以及低碳與零碳能源管理。']
             },
             'visitor-zhangzhenyu': {
                 fingerprint: '1760a381',
