@@ -92,10 +92,21 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
     }
 });
 
-test('the Industry-Academia-Research Manager and Laboratory Supervisor section uses the requested heading in all three languages', () => {
-    const { translate } = createTranslator(content);
-    assert.deepEqual(['en', 'zh-Hans', 'zh-Hant'].map(lang => translate('Industry-Academia-Research Manager and Laboratory Supervisor', lang)),
-        ['Industry-Academia-Research Manager and Laboratory Supervisor', '实验室产学研经理及主管', '實驗室產學研經理及主管']);
+test('the section after Faculty matches Shelley Liu’s role in each language', () => {
+    const { translate, registerProfiles } = createTranslator(content);
+    registerProfiles(team);
+    const groups = team.categories.find(category => category.name === 'Meet Our Team').subcategories;
+    const group = groups[groups.findIndex(g => g.name === 'Faculty') + 1];
+    const shelley = group.members.find(m => m.id === 'lab-manager-shelley-liu');
+    const intro = shelley.biography.split('\n\n')[0];
+    for (const [lang, heading] of [
+        ['en', 'Laboratory Supervisor and Industry-Academia-Research Manager'],
+        ['zh-Hans', '实验室主管、产学研经理'],
+        ['zh-Hant', '實驗室主管、產學研經理']
+    ]) {
+        assert.equal(translate(group.name, lang), heading);
+        assert.ok(translate(intro, lang).includes(heading));
+    }
 });
 
 test('Shelley Liu biography uses the updated funding and intellectual property wording in all three languages', () => {
