@@ -739,33 +739,6 @@
               ],
               "detailPage": "data/people/RA24_ZhengZuqing/index.html",
               "last_name": "zhengzuqing"
-            },
-            {
-              "id": "postdoc-shuying-lai",
-              "title": "Dr. LAI, Shuying",
-              "role": [
-                { "text": "Part-time Postdoctoral Fellow", "highlighted": true },
-                { "text": "Faculty of Data Science, City University of Macau", "highlighted": false },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
-              ],
-              "avatar": "data/people/laishuying.jpg",
-              "avatarPosition": "center 20%",
-              "socialLinks": [
-                { "type": "envelope", "url": "mailto:shuyilai@um.cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
-                { "type": "google-scholar", "url": "https://scholar.google.com/citations?user=MyIJceIAAAAJ&hl=zh-TW&oi=ao", "icon": "fas fa-graduation-cap", "title": "Google Scholar" },
-                { "type": "home", "url": "https://fds.cityu.edu.mo/members/498", "icon": "fas fa-home", "title": "Homepage" }
-              ],
-              "interests": [
-                "Smart energy system dispatch",
-                "Low- and zero-carbon energy management"
-              ],
-              "education": [
-                { "degree": "PhD in Electrical Engineering", "institution": "The University of Sydney", "year": "2019 - 2022" },
-                { "degree": "Master of Commerce", "institution": "The University of Sydney", "year": "2017 - 2019" },
-                { "degree": "Bachelor’s in Finance, Accounting and Management", "institution": "University of Nottingham Ningbo China", "year": "2013 - 2017" }
-              ],
-              "biography": "Dr. Shuying Lai received her bachelor’s degree in Finance, Accounting and Management from the University of Nottingham Ningbo China in 2017, and her Master of Commerce in Finance and Accounting and Ph.D. in Electrical Engineering from the University of Sydney, Australia, in 2019 and 2022, respectively. Her research interests include AI-enabled smart energy systems, data-driven electricity market analysis, demand response, distributed energy resource coordination, microgrid optimization and resilience, and low- and zero-carbon energy management.",
-              "last_name": "laishuying"
             }
           ]
         },
@@ -1400,32 +1373,6 @@
               ],
               "biography": "Mr. Tao Zhang is currently a joint Ph.D. student in the Department of Electrical Engineering at City University of Hong Kong, Hong Kong, China, and a Ph.D. student in Energy Storage Science and Technology at Xi'an Jiaotong University, China. He received his B.Eng. degree in Energy and Power Engineering from North China Electric Power University, China, in 2023. His research interests include battery management systems, computing–electricity synergy in data centres, and energy management and optimisation.",
               "last_name": "zhangtao"
-            },
-            {
-              "id": "phd26-zuochuanyi",
-              "title": "Mr. ZUO, Chuanyi",
-              "role": [
-                { "text": "EngDC Student @ 26 Fall", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false },
-                { "text": "Department of Systems Engineering, City University of Hong Kong", "highlighted": false }
-              ],
-              "avatar": "data/people/zuochuanyi.jpg",
-              "avatarPosition": "center 15%",
-              "socialLinks": [
-                { "type": "envelope", "url": "mailto:cyzuo3-c@my.cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" }
-              ],
-              "interests": [
-                "Compute–electricity coordination and AI data centre energy optimisation",
-                "Electricity markets, virtual power plants and energy storage",
-                "Cyber-physical energy systems and multi-agent coordination"
-              ],
-              "education": [
-                { "degree": "Doctor of Engineering (Chinese programme)", "institution": "City University of Hong Kong", "year": "2026 - Now" },
-                { "degree": "Master’s in Executive Business Administration", "institution": "Peking University", "year": "2022 - 2024" },
-                { "degree": "BEng in Civil Engineering", "institution": "Changsha University of Science and Technology", "year": "1997 - 2001" }
-              ],
-              "biography": "Chuanyi ZUO is a full-time Doctor of Engineering (EngD, Chinese programme; ENGDC) student in the Department of Systems Engineering at City University of Hong Kong, supervised by Professor Zhao Yang Dong in the Department of Electrical Engineering. He has over 20 years of experience in the contract energy management (EMC) industry and is the founder of a Shenzhen-based company specializing in energy optimization, investment and retrofit for AI data centres and high-energy manufacturing. His research focuses on compute–electricity coordination and AIDC energy optimization, load identification and verification under limited metering, and cyber-physical energy systems with multi-agent coordination. He also works at the interface between industry scenarios, engineering delivery and academic research, with a focus on translating real project data into verifiable methods, engineering pilots and standards.",
-              "last_name": "zuochuanyi"
             },
             {
               "id": "phd27-leijiale",

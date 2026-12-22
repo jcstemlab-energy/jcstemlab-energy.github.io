@@ -35,8 +35,7 @@ test('postdoctoral researchers follow the approved order', () => {
             'Dr. CHENG, Yuheng',
             'Dr. LIN, Zhihao',
             'Dr. PAN, Chunyang',
-            'Dr. ZHENG, Zuqing',
-            'Dr. LAI, Shuying'
+            'Dr. ZHENG, Zuqing'
         ]
     );
 });
@@ -90,7 +89,6 @@ test('current PhD students are ordered by entry cohort and then surname', () => 
             'Mr. LIU, Yuheng',
             'Ms. TAO, Yiying',
             'Mr. ZHANG, Tao',
-            'Mr. ZUO, Chuanyi',
             'Mr. LEI, Jiale'
         ]
     );
@@ -99,10 +97,8 @@ test('current PhD students are ordered by entry cohort and then surname', () => 
 test('new profiles use their listed appointments and have portraits', () => {
     const all = meetOurTeam.subcategories.flatMap(group => group.members);
     for (const [id, group, position] of [
-        ['phd26-zuochuanyi', 'Current PhD Students', 'EngDC Student @ 26 Fall'],
         ['phd26-zhangtao', 'Current PhD Students', 'PhD Student @ 26 Fall'],
-        ['visitor-daipeipei', 'Visitors', 'Visiting Fellow'],
-        ['postdoc-shuying-lai', 'Postdoctoral Researchers', 'Part-time Postdoctoral Fellow']
+        ['visitor-daipeipei', 'Visitors', 'Visiting Fellow']
     ]) {
         const matches = all.filter(member => member.id === id);
         assert.equal(matches.length, 1, id);
