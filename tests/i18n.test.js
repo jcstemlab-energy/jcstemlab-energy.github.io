@@ -65,10 +65,10 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
     }
 });
 
-test('the Lab Manager section uses the requested heading in all three languages', () => {
+test('the Industry-Academia-Research Manager and Laboratory Supervisor section uses the requested heading in all three languages', () => {
     const { translate } = createTranslator(content);
-    assert.deepEqual(['en', 'zh-Hans', 'zh-Hant'].map(lang => translate('Lab Manager', lang)),
-        ['Lab Manager', '实验室管理员', '實驗室管理員']);
+    assert.deepEqual(['en', 'zh-Hans', 'zh-Hant'].map(lang => translate('Industry-Academia-Research Manager and Laboratory Supervisor', lang)),
+        ['Industry-Academia-Research Manager and Laboratory Supervisor', '实验室产学研经理及主管', '實驗室產學研經理及主管']);
 });
 
 test('every current member has complete simplified and traditional profile translations', () => {
