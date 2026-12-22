@@ -1,6 +1,9 @@
 [
   {
     "date": "Dec. 9, 2026",
+    "eventDate": "9 Dec 2026",
+    "shortTitle": "Lab members visit Shenzhen’s Electric Power Research Institute",
+    "summary": "The teams discussed hydrogen storage and how electric vehicles can participate in electricity markets.",
     "title": "CityUHK’s JC STEM Lab of Future Energy Systems visits Shenzhen’s Electric Power Research Institute",
     "content": "Members of the JC STEM Lab of Future Energy Systems in the Department of Electrical Engineering at City University of Hong Kong visited the Electric Power Research Institute of the Shenzhen Power Supply Bureau. During the meeting, participants exchanged ideas on interactions between generation, the grid and demand, hydrogen energy storage, and bidding strategies for virtual power plants that integrate electric vehicles.",
     "galleryLayout": "spaced",
@@ -12,6 +15,8 @@
   },
   {
     "date": "Nov. 19, 2026",
+    "eventDate": "18 Nov 2026",
+    "shortTitle": "Professor Dong inducted into the Hong Kong Academy of Engineering",
     "title": "Professor Zhao Yang Dong inducted as a Fellow of the Hong Kong Academy of Engineering",
     "content": "Professor Zhao Yang Dong, Director of the JC STEM Lab of Future Energy Systems at City University of Hong Kong, signed the Hong Kong Academy of Engineering’s Roll of Fellows on 18 November 2026. He has received his Fellowship certificate from the Academy. Professor Dong’s research focuses on power system planning and stability, smart grids and renewable energy systems. The Lab warmly congratulates him on this honour.",
     "links": [
@@ -29,6 +34,7 @@
   },
   {
     "date": "Nov. 4, 2026",
+    "eventDate": "4 Nov 2026",
     "title": "CRRC Qingdao leaders visit the lab",
     "content": "On November 4, leaders from CRRC Qingdao visited the JC STEM Lab of Future Energy Systems. During the tour, lab members showed the visitors the energy router control cabinet.",
     "images": [

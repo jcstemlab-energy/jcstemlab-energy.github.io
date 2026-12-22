@@ -161,12 +161,16 @@
     }
 
     function initialize() {
+        const compact = document.querySelector('.bar.nav-container');
         const switcher = document.createElement('div');
-        switcher.className = 'language-switch';
+        switcher.className = compact ? 'languages' : 'language-switch';
         switcher.dataset.languageSwitch = '';
         switcher.setAttribute('role', 'group');
         switcher.setAttribute('aria-label', 'Language / 语言 / 語言');
-        for (const [code, label, description] of [['zh-Hans', '简体', '简体中文'], ['en', 'EN', 'English'], ['zh-Hant', '繁體', '繁體中文']]) {
+        const options = compact
+            ? [['en', 'EN', 'English'], ['zh-Hans', '简', '简体中文'], ['zh-Hant', '繁', '繁體中文']]
+            : [['zh-Hans', '简体', '简体中文'], ['en', 'EN', 'English'], ['zh-Hant', '繁體', '繁體中文']];
+        for (const [code, label, description] of options) {
             const button = document.createElement('button');
             button.type = 'button';
             button.textContent = label;
@@ -185,6 +189,8 @@
             childList: true, subtree: true, characterData: true,
             attributes: true, attributeFilter: ['title', 'alt', 'aria-label', 'placeholder']
         });
+        // Directory cards and the home roster do not display biographies.
+        if (compact) return;
         fetch(new URL('../data/team-members.json', scriptUrl)).then(response => {
             if (!response.ok) throw new Error('Translation source unavailable');
             return response.json();

@@ -72,7 +72,8 @@ test('all team-member renderers consume the optional avatarPosition field', () =
     const teamPage = fs.readFileSync(path.join(root, 'js', 'team-loader.js'), 'utf8');
     const profilePage = fs.readFileSync(path.join(root, 'js', 'profile-loader.js'), 'utf8');
 
-    assert.match(homepage, /avatar\.style\.objectPosition\s*=\s*member\.avatarPosition/);
+    assert.ok(homepage.includes('src="js/team-loader.js"'));
+    assert.ok(fs.readFileSync(path.join(root, 'pages', 'team.html'), 'utf8').includes('src="../js/team-loader.js"'));
     assert.match(teamPage, /avatar\.style\.objectPosition\s*=\s*member\.avatarPosition/);
     assert.match(profilePage, /member\.avatarPosition/);
     assert.match(profilePage, /object-position/);
