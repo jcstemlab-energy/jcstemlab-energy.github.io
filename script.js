@@ -196,8 +196,8 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // Scroll Reveal Animation
-    // The full roster can be many viewports tall; it must not wait for a reveal threshold.
-    const revealElements = document.querySelectorAll('.section:not(#team), .research-card, .news-item');
+    // The roster and primary homepage content must stay visible even without scroll events.
+    const revealElements = document.querySelectorAll('.section:not(#team):not(#about):not(#research), .news-item');
     revealElements.forEach(el => el.classList.add('reveal-on-scroll'));
 
     const revealObserver = new IntersectionObserver((entries) => {

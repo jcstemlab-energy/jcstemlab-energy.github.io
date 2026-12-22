@@ -28,8 +28,6 @@
 .language-switch-floating { position: fixed; top: 12px; right: 12px; z-index: 1100; }
 html:lang(zh-Hans) body { font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif; }
 html:lang(zh-Hant) body { font-family: Inter, "PingFang TC", "Microsoft JhengHei", sans-serif; }
-html:lang(zh-Hans) .about-lead b > span,
-html:lang(zh-Hant) .about-lead b > span { display: none; }
 
 /* Keep the language control on the toolbar, outside the mobile navigation drawer. */
 .nav-container { gap: 0.75rem; }

@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JC STEM Lab of Future Energy Systems</title>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20261222b">
     <link rel="stylesheet" href="js/i18n.css">
     <script defer src="js/i18n-content.js"></script>
     <script defer src="js/i18n.js"></script>
@@ -93,7 +93,7 @@
                 <div class="about-grid">
                     <div class="about-text">
                         <p class="about-lead">Led by <a href="https://www.cityu.edu.hk/stfprofile/zydong.htm">Prof. DONG,
-                                Zhao Yang</a>, the <b>JC STEM Lab of Future Energy Systems <span>賽馬會未來能源系統創科實驗室</span></b> was established
+                                Zhao Yang</a>, the <b>JC STEM Lab of Future Energy Systems</b> was established
                             in November 2024 with generous support from the Hong Kong Jockey Club Charities Trust. The Lab
                             serves as a dynamic hub for graduate students, postdoctoral researchers, and visiting scholars.
                         </p>
@@ -103,11 +103,9 @@
                     </div>
                     <aside class="about-affiliations" aria-label="University and laboratory">
                         <div class="about-affiliation">
-                            <p class="about-affiliation-label">Host Institution</p>
                             <img class="about-affiliation-logo" src="assets/sponsor/cityu-logo.svg" alt="City University of Hong Kong">
                         </div>
                         <div class="about-affiliation">
-                            <p class="about-affiliation-label">Laboratory</p>
                             <img class="about-affiliation-logo about-lab-logo" src="assets/logo.png" alt="JC STEM Lab of Future Energy Systems">
                         </div>
                     </aside>
@@ -118,19 +116,56 @@
         <section id="research" class="section bg-light">
             <div class="container">
                 <h2 class="section-title">Research Thrusts</h2>
-                <div class="research-grid" id="research-areas-container"></div>
-                <template id="research-card-template">
-                    <a class="research-card" href="pages/research-details.html" target="_self">
-                        <div class="card-icon-circle" aria-hidden="true"><i></i></div>
-                        <h3 class="card-title"></h3>
-                        <ul class="research-topics"></ul>
+                <div class="research-grid" id="research-areas-container">
+                    <a class="research-card" href="pages/research-details.html?category=renewable-integration" target="_self" aria-labelledby="research-renewable-integration">
+                        <div class="card-icon-circle" aria-hidden="true"><i class="fas fa-solar-panel"></i></div>
+                        <h3 class="card-title" id="research-renewable-integration">Renewable energy systems grid connection</h3>
+                        <ul class="research-topics">
+                            <li>Wind and solar power integration</li>
+                            <li>Uncertainty-aware renewable energy forecasting</li>
+                            <li>Voltage and frequency stability</li>
+                            <li>Battery and hydrogen storage coordination</li>
+                        </ul>
                         <span class="research-arrow" aria-hidden="true">→</span>
                     </a>
-                </template>
+                    <a class="research-card" href="pages/research-details.html?category=smart-grid" target="_self" aria-labelledby="research-smart-grid">
+                        <div class="card-icon-circle" aria-hidden="true"><i class="fas fa-bolt"></i></div>
+                        <h3 class="card-title" id="research-smart-grid">Smart grid</h3>
+                        <ul class="research-topics">
+                            <li>Topology-aware state estimation</li>
+                            <li>Distributed monitoring and control</li>
+                            <li>Microgrid coordination and asset condition monitoring</li>
+                            <li>Extreme-weather resilience and service restoration</li>
+                        </ul>
+                        <span class="research-arrow" aria-hidden="true">→</span>
+                    </a>
+                    <a class="research-card" href="pages/research-details.html?category=smart-cities" target="_self" aria-labelledby="research-smart-cities">
+                        <div class="card-icon-circle" aria-hidden="true"><i class="fas fa-city"></i></div>
+                        <h3 class="card-title" id="research-smart-cities">Smart cities</h3>
+                        <ul class="research-topics">
+                            <li>Electrified transport and charging networks</li>
+                            <li>Flexible building demand</li>
+                            <li>Data-centre energy systems</li>
+                            <li>Community energy sharing and grid coordination</li>
+                        </ul>
+                        <span class="research-arrow" aria-hidden="true">→</span>
+                    </a>
+                    <a class="research-card" href="pages/research-details.html?category=power-system-methods" target="_self" aria-labelledby="research-power-system-methods">
+                        <div class="card-icon-circle" aria-hidden="true"><i class="fas fa-calculator"></i></div>
+                        <h3 class="card-title" id="research-power-system-methods">Computational methods for power system operations and planning</h3>
+                        <ul class="research-topics">
+                            <li>Physics-informed models and explainable AI</li>
+                            <li>Forecasting, state estimation and control</li>
+                            <li>Robust scheduling and long-term planning</li>
+                            <li>Electricity markets, carbon markets and energy economics</li>
+                        </ul>
+                        <span class="research-arrow" aria-hidden="true">→</span>
+                    </a>
+                </div>
             </div>
         </section>
 
-        <script defer src="js/research.js"></script>
+        <script defer src="js/research.js?v=20261222b"></script>
 
         <section id="publications" class="section">
             <div class="container publication-summary text-center">
@@ -439,7 +474,7 @@
         <section id="visitors" class="section">
             <div class="container">
                 <div class="globe-container shadow rounded">
-                    <script type="text/javascript" id="clstr_globe"
+                    <script async id="clstr_globe"
                         src="//clustrmaps.com/globe.js?d=HpSbav9lXBG3sLnfRtwdw0R3n9GyHPV-KBoGVoMnwsE"></script>
                 </div>
             </div>
@@ -460,7 +495,7 @@
         // Set copyright year
         document.getElementById('copyright-year').textContent = new Date().getFullYear();
     </script>
-    <script src="script.js"></script>
+    <script src="script.js?v=20261222b"></script>
     <script>
         // 增强平滑滚动效果
         document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {

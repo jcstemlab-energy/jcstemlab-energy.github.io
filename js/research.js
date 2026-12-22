@@ -4,7 +4,7 @@
 
     const grid = document.getElementById('research-areas-container');
     const article = document.getElementById('research-content');
-    const source = new URL('../data/research.json', document.currentScript.src);
+    const source = new URL('../data/research.json?v=20261222b', document.currentScript.src);
 
     function syncLanguage() {
         const links = document.querySelectorAll('.research-card, .back-to-research, .research-detail .logo-link');
@@ -70,6 +70,8 @@
     // Direct links and the return link should work even when storage is disabled.
     new MutationObserver(syncLanguage).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     syncLanguage();
+    // New homepages already contain real links. Only older cached templates need renderCards.
+    if (grid && grid.querySelector('.research-card')) return;
     fetch(source)
         .then(response => {
             if (!response.ok) throw new Error('Research data: ' + response.status);

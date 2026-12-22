@@ -25,7 +25,16 @@ test('smart grid and smart cities are separate research thrusts', () => {
 });
 
 test('research cards have four distinct destinations and four matching topic explanations each', () => {
-    assert.match(researchSection, /<a class="research-card" href="pages\/research-details\.html" target="_self">/);
+    const cards = [...researchSection.matchAll(/<a class="research-card" href="pages\/research-details\.html\?category=([\w-]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+    assert.equal(cards.length, 4, 'all four links must be present without JavaScript');
+    assert.doesNotMatch(researchSection, /<template/);
+    Object.entries(research).forEach(([name, area], i) => {
+        const [, slug, body] = cards[i];
+        assert.equal(slug, area.slug);
+        assert.ok(body.includes('>' + name + '</h3>'));
+        assert.ok(body.includes(area.icon));
+        assert.deepEqual([...body.matchAll(/<li>([^<]+)<\/li>/g)].map(m => m[1]), Object.keys(area.topics));
+    });
     assert.doesNotMatch(researchSection, /research-programme|Key Research Programmes|section-subtitle/);
     assert.equal(new Set(Object.values(research).map(area => area.slug)).size, 4);
     const required = [/voltage and frequency stability/i, /topology-aware state estimation/i, /data-centre energy systems/i, /carbon markets/i];
@@ -46,8 +55,19 @@ test('the detail template links back to the research section and uses the energy
     assert.match(detailsHtml, /href="\.\.\/index\.html#research" class="back-to-research"/);
     assert.match(detailsHtml, /JC STEM Lab of Future Energy Systems/);
     assert.doesNotMatch(detailsHtml, /JC STEM Lab of Smart City|#seminar/);
-    assert.match(detailsHtml, /src="\.\.\/js\/research\.js"/);
-    assert.match(indexHtml, /src="js\/research\.js"/);
+    assert.ok(detailsHtml.includes('js/research.js'));
+});
+
+test('visitor statistics and reveal animations never gate the research cards', () => {
+    assert.match(indexHtml.match(/<script[^>]+id="clstr_globe"[^>]*>/)[0], /\basync\b/);
+    const script = fs.readFileSync(path.join(projectRoot, 'script.js'), 'utf8');
+    const reveal = script.match(/const revealElements = (.+);/)[1];
+    assert.ok(reveal.includes(':not(#research)') && !reveal.includes('.research-card'));
+});
+
+test('English About copy does not mix languages or duplicate the lab name', () => {
+    assert.doesNotMatch(aboutSection, /\p{Script=Han}/u);
+    assert.equal((aboutSection.match(/JC STEM Lab of Future Energy Systems<\/b>/g) || []).length, 1);
 });
 
 test('about section lists the same four research thrusts in order', () => {
@@ -61,10 +81,8 @@ test('About displays CityU and the lab, with the funding logo only in its own se
     assert.match(aboutSection, /<aside class="about-affiliations"/);
     const affiliations = [...aboutSection.matchAll(/<div class="about-affiliation">([\s\S]*?)<\/div>/g)].map(match => match[1]);
     assert.equal(affiliations.length, 2);
-    assert.match(affiliations[0], /<p class="about-affiliation-label">Host Institution<\/p>/);
     assert.match(affiliations[0], /src="assets\/sponsor\/cityu-logo\.svg"/);
     assert.match(affiliations[0], /alt="City University of Hong Kong"/);
-    assert.match(affiliations[1], /<p class="about-affiliation-label">Laboratory<\/p>/);
     assert.match(affiliations[1], /src="assets\/logo\.png"/);
     assert.match(affiliations[1], /alt="JC STEM Lab of Future Energy Systems"/);
     assert.doesNotMatch(aboutSection, /Funded by|sponsor\/JC\.png/);
