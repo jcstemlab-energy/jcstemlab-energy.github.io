@@ -27,6 +27,7 @@
             ['Mr. ZHANG, Yuchi', '张钰弛先生', '張鈺弛先生'],
             ['Mr. ZHOU, Yujie', '周宇杰先生', '周宇傑先生'],
             ['Mr. DUAN, Juntao', '段钧韬先生', '段鈞韜先生'],
+            ['Mr. DUAN, Zehao', '段泽浩先生', '段澤浩先生'],
             ['Mr. HU, Jiaxiang', '胡家祥先生', '胡家祥先生'],
             ['Mr. HE, Yuzhe', '何羽喆先生', '何羽喆先生'],
             ['Mr. WANG, Bo', '王礴先生', '王礴先生'],
@@ -250,6 +251,8 @@
             ['Email', '电子邮件', '電子郵件'],
             ['Google Scholar', '谷歌学术', 'Google 學術'],
             ['Homepage', '个人主页', '個人主頁'],
+            ['CityUHK Scholars', '香港城市大学学者主页', '香港城市大學學者主頁'],
+            ['Research Group', '研究团队', '研究團隊'],
             ['Toggle Navigation', '切换导航菜单', '切換導覽選單'],
             ['News Photo', '新闻图片', '新聞圖片'],
             ['Close photo', '关闭照片', '關閉照片'],
@@ -286,6 +289,17 @@
             ['Bachelor in Electrical Engineering', '电气工程学士', '電氣工程學士'],
             ['PhD in Computer Science and Technology', '计算机科学与技术博士', '計算機科學與技術博士'],
             ['PhD in Cyberspace Security', '网络空间安全博士', '網絡空間安全博士'],
+            ['PhD in Mechanical Engineering', '机械工程博士', '機械工程博士'],
+            ['BEng in Energy Power System and Automation Engineering', '能源动力系统及自动化工学学士', '能源動力系統及自動化工學學士'],
+            ['MSc in IC Design Engineering', '集成电路设计工程理学硕士', '集成電路設計工程理學碩士'],
+            ['Power System Stability', '电力系统稳定性', '電力系統穩定性'],
+            ['Small Signal Stability Analysis', '小信号稳定性分析', '小信號穩定性分析'],
+            ['Impedance Method', '阻抗法', '阻抗法'],
+            ['Electrochemical energy storage', '电化学储能', '電化學儲能'],
+            ['Dynamic Energy Process', '动态能源过程', '動態能源過程'],
+            ['Green Fuels', '绿色燃料', '綠色燃料'],
+            ['Advanced Power Sources', '先进电源', '先進電源'],
+            ['Multiscale modeling and control', '多尺度建模与控制', '多尺度建模與控制'],
             ['BSc in Information Security', '信息安全理学学士', '資訊安全理學學士'],
             ['Frequency Response Control of New Energy Sources', '新能源频率响应控制', '新能源頻率響應控制'],
             ['Frequency Response Control and Stability of Variable Speed Pumped Storage', '变速抽水蓄能频率响应控制与稳定性', '變速抽水蓄能頻率響應控制與穩定性'],
@@ -519,13 +533,26 @@
                 'zh-Hans': ['Yue Zhao 于2017年和2020年在西南交通大学取得电气工程学士和硕士学位。2020年至2025年，她在内蒙古电力科学研究院有限责任公司担任工程师。她现于香港城市大学电机工程学系攻读博士学位，主要研究新能源主导的电力系统稳定性。'],
                 'zh-Hant': ['Yue Zhao 於2017年和2020年在西南交通大學取得電氣工程學士和碩士學位。2020年至2025年，她在內蒙古電力科學研究院有限責任公司擔任工程師。她現於香港城市大學電機工程學系攻讀博士學位，主要研究新能源主導的電力系統穩定性。']
             },
-            'faculty-wangjian': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
+            'faculty-wangjian': {
+                fingerprint: 'e34ad0e8',
+                'zh-Hans': ["Jian Wang 教授现任香港城市大学能源及环境学院副教授，带领动态电化学能源过程（DEEP）研究团队。他主要研究可持续的电、热与化学能转换及储存技术，涵盖燃料电池、电解槽和电池。","他已发表 SCI 期刊论文逾 120 篇，总引用次数超过 10,000 次，h 指数为 51。他以通讯作者身份发表论文的期刊包括 Nature Catalysis、Nature Communications、Energy & Environmental Science、Chem、Advanced Materials、Advanced Energy Materials、ACS Energy Letters 和 Applied Energy。","他以项目协调人或负责人身份主持了 20 多项竞争性科研项目，包括国家自然科学基金青年科学基金项目（B 类）及香港研究资助局青年学者协作研究金项目。他曾获 2025 年 iCANX 青年科学家奖及 2026 年日内瓦国际发明展金奖。"],
+                'zh-Hant': ["Jian Wang 教授現任香港城市大學能源及環境學院副教授，帶領動態電化學能源過程（DEEP）研究團隊。他主要研究可持續的電、熱與化學能轉換及儲存技術，涵蓋燃料電池、電解槽和電池。","他已發表 SCI 期刊論文逾 120 篇，總引用次數超過 10,000 次，h 指數為 51。他以通訊作者身分發表論文的期刊包括 Nature Catalysis、Nature Communications、Energy & Environmental Science、Chem、Advanced Materials、Advanced Energy Materials、ACS Energy Letters 和 Applied Energy。","他以項目統籌人或負責人身分主持了 20 多項競爭性科研項目，包括國家自然科學基金青年科學基金項目（B 類）及香港研究資助局青年學者協作研究金項目。他曾獲 2025 年 iCANX 青年科學家獎及 2026 年日內瓦國際發明展金獎。"]
+            },
             'phd25-wangjialiang': {
                 fingerprint: 'd7261ecc',
                 'zh-Hans': ['Jialiang Wang 是香港城市大学电机工程学系与哈尔滨工业大学计算学部联合培养的博士生，由李皓亮教授和刘贤明教授共同指导。他于2023年获大连理工大学软件工程学士学位。研究方向为可信机器学习，尤其关注不完备数据学习、噪声标签学习、自监督学习及大语言模型后训练。'],
                 'zh-Hant': ['Jialiang Wang 是香港城市大學電機工程學系與哈爾濱工業大學計算學部聯合培養的博士生，由李皓亮教授和劉賢明教授共同指導。他於2023年獲大連理工大學軟件工程學士學位。研究方向為可信機器學習，尤其關注不完備數據學習、噪聲標籤學習、自監督學習及大語言模型後訓練。']
             },
-            'postdoc-zhongjie-mi': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
+            'postdoc-zhongjie-mi': {
+                fingerprint: 'b97aec88',
+                'zh-Hans': ["Zhongjie Mi 于 2025 年获上海交通大学网络空间安全博士学位，现为香港城市大学电机工程学系博士后研究员。研究方向包括多媒体取证、生成式模型及身份冒用的主动防御。"],
+                'zh-Hant': ["Zhongjie Mi 於 2025 年獲上海交通大學網絡空間安全博士學位，現為香港城市大學電機工程學系博士後研究員。研究方向包括多媒體取證、生成式模型及身份冒用的主動防禦。"]
+            },
+            'phd26-duanzehao': {
+                fingerprint: 'a9d8aea2',
+                'zh-Hans': ["段泽浩于 1997 年 10 月出生于山西临汾，曾就读于澳大利亚南澳州阿德莱德的 St John’s Grammar School。","2021 年 6 月，他在澳大利亚悉尼的新南威尔士大学获得电气工程一等荣誉学士学位，本科毕业论文由 Torsten Lehmann 教授指导。在校期间，他曾担任电气工程专业大一至大四多门课程的助教，并于 2020 年获得工程学院院长奖，以表彰他在本科前三个学年中的优异成绩。2021 年 6 月，他获澳大利亚政府研究培训计划（RTP）博士奖学金，原拟在 Lehmann 教授指导下于新南威尔士大学攻读博士学位，后因签证原因未能入学。","2024 年 7 月，他获香港科技大学集成电路设计工程理学硕士学位，在课程前半段的成绩位列同届第一。2024 年 11 月至 2026 年 5 月，他在位于山西太原的中国机械总院集团山西机电研究所有限公司从事永磁同步电机驱动领域的电力电子研究。","自 2026 年 9 月起，他在香港城市大学电机工程学系攻读博士学位，师从朱越教授，获 Top University Studentship Scheme 资助，主要研究电力系统。"],
+                'zh-Hant': ["段澤浩於 1997 年 10 月出生於山西臨汾，曾就讀於澳洲南澳州阿德萊德的 St John’s Grammar School。","2021 年 6 月，他在澳洲悉尼的新南威爾士大學獲得電氣工程一等榮譽學士學位，本科畢業論文由 Torsten Lehmann 教授指導。在校期間，他曾擔任電氣工程專業一年級至四年級多門課程的助教，並於 2020 年獲得工程學院院長獎，以表彰他在本科首三個學年中的優異成績。2021 年 6 月，他獲澳洲政府研究培訓計劃（RTP）博士獎學金，原擬在 Lehmann 教授指導下於新南威爾士大學攻讀博士學位，後因簽證原因未能入學。","2024 年 7 月，他獲香港科技大學集成電路設計工程理學碩士學位，在課程前半段的成績位列同屆第一。2024 年 11 月至 2026 年 5 月，他在位於山西太原的中國機械總院集團山西機電研究所有限公司從事永磁同步電機驅動領域的電力電子研究。","自 2026 年 9 月起，他在香港城市大學電機工程學系攻讀博士學位，師從朱越教授，獲 Top University Studentship Scheme 資助，主要研究電力系統。"]
+            },
             'lab-manager-shelley-liu': {
                 fingerprint: 'b06c5987',
                 'zh-Hans': ['刘梦舒现任香港城市大学赛马会「未来能源系统」创科实验室的实验室主管、产学研经理。', '刘梦舒在英国纽卡斯尔大学及香港中文大学取得学士学位及经济学与社会学硕士学位。她拥有超过10年的政府及企业工作经验，以及超过10年的科研项目管理经验，参与科研项目逾百项，累计管理资金超亿元人民币。', '她主要承担投资者与利益相关方关系协调、实验室经费管理、采购事务、项目报告撰写、知识产权管理与转化，以及博士生招生与博士后招聘相关行政流程的统筹与办理等职务。'],

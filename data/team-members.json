@@ -211,9 +211,23 @@
               "avatar": "data/people/wangjian.jpg",
               "avatarPending": true,
               "socialLinks": [
-                { "type": "envelope", "url": "mailto:jian.wang@cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" }
+                { "type": "envelope", "url": "mailto:jian.wang@cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.com.hk/citations?user=x5G8KKYAAAAJ&hl=en", "icon": "fas fa-graduation-cap", "title": "Google Scholar" },
+                { "type": "home", "url": "https://scholars.cityu.edu.hk/en/persons/jwang853/", "icon": "fas fa-home", "title": "CityUHK Scholars" },
+                { "type": "other", "url": "https://www.echem-energy.com/", "icon": "fas fa-link", "title": "Research Group" }
               ],
-              "biography": "",
+              "interests": [
+                "Electrochemical energy storage",
+                "Dynamic Energy Process",
+                "Green Fuels",
+                "Advanced Power Sources",
+                "Multiscale modeling and control"
+              ],
+              "education": [
+                { "degree": "PhD in Mechanical Engineering", "institution": "The Hong Kong University of Science and Technology", "year": "2014-2018" },
+                { "degree": "BEng in Energy Power System and Automation Engineering", "institution": "Xi'an Jiaotong University", "year": "2009-2013" }
+              ],
+              "biography": "Prof. Jian Wang currently serves as an associate professor in the School of Energy and Environment at City University of Hong Kong, leading the DEEP (Dynamic Electrochemical Energy Process) research group. His research focuses on sustainable electro-thermo-chemical energy conversion and storage technologies, spanning fuel cells, electrolyzers and batteries.\n\nTo date, he has authored more than 120 SCI journal papers with over 10,000 total citations and an h-index of 51. His corresponding author publications appear in high-impact journals including Nature Catalysis, Nature Communications, Energy & Environmental Science, Chem, Advanced Materials, Advanced Energy Materials, ACS Energy Letters, and Applied Energy.\n\nHe has led over 20 competitive research projects as the PC/PI, including the NSFC Young Scientists Fund (Category B) and Hong Kong RGC-Young Collaborative Research Grants. Prof. Wang is the recipient of the iCANX Young Scientist Award 2025 and the Gold Medal at the International Exhibition of Inventions of Geneva 2026.",
               "last_name": "wangjian"
             },
             {
@@ -722,7 +736,7 @@
                 { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
               ],
               "avatar": "data/people/mizhongjie.jpg",
-              "avatarPending": true,
+              "avatarPosition": "center 15%",
               "socialLinks": [
                 { "type": "envelope", "url": "mailto:zhongjmi@cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
                 { "type": "google-scholar", "url": "https://scholar.google.com/citations?user=wACf548AAAAJ", "icon": "fas fa-graduation-cap", "title": "Google Scholar" }
@@ -736,7 +750,7 @@
                 { "degree": "PhD in Cyberspace Security", "institution": "Shanghai Jiao Tong University", "year": "2018-2025" },
                 { "degree": "BSc in Information Security", "institution": "Shanghai Jiao Tong University", "year": "2014-2018" }
               ],
-              "biography": "",
+              "biography": "Zhongjie Mi received the Ph.D. degree in Cyberspace Security from Shanghai Jiao Tong University, Shanghai, China, in 2025. He is currently a Postdoctoral Fellow with the Department of Electrical Engineering, City University of Hong Kong, Hong Kong SAR, China. His research interests include multimedia forensics, generative models and proactive defense against identity misuse.",
               "last_name": "mizhongjie"
             },
             {
@@ -1477,6 +1491,34 @@
                 }
               ],
               "last_name": "wangbo"
+            },
+            {
+              "id": "phd26-duanzehao",
+              "title": "Mr. DUAN, Zehao",
+              "role": [
+                { "text": "PhD Student @ 26 Fall", "highlighted": true },
+                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+              ],
+              "avatar": "data/people/duanzehao.jpg",
+              "avatarPosition": "center 15%",
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:zehaoduan2-c@my.cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.com/citations?user=JAdSNEwAAAAJ&hl=en", "icon": "fas fa-graduation-cap", "title": "Google Scholar" },
+                { "type": "home", "url": "https://zehao-duan.com", "icon": "fas fa-home", "title": "Homepage" },
+                { "type": "github", "url": "https://github.com/zehaoduan", "icon": "fab fa-github", "title": "GitHub" }
+              ],
+              "interests": [
+                "Power System Stability",
+                "Small Signal Stability Analysis",
+                "Impedance Method"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "City University of Hong Kong", "year": "2026 - Now" },
+                { "degree": "MSc in IC Design Engineering", "institution": "The Hong Kong University of Science and Technology", "year": "2022 - 2024" },
+                { "degree": "BEng in Electrical Engineering", "institution": "University of New South Wales", "year": "2017 - 2021" }
+              ],
+              "biography": "Zehao Duan was born in October 1997 in Linfen, Shanxi, China. He attended St John’s Grammar School in Adelaide, South Australia, Australia.\n\nIn June 2021, he received a Bachelor of Engineering in Electrical Engineering with Honours Class 1 from the University of New South Wales (UNSW), Sydney, New South Wales, Australia. His undergraduate thesis was supervised by Professor Torsten Lehmann. During his undergraduate study, he also worked as a teaching assistant for several courses spanning years 1 to 4 of the electrical engineering undergraduate programme. In 2020, he received the Faculty of Engineering Dean’s Award for best performance in year 1, 2 or 3 of the Bachelor of Engineering programme at UNSW. In June 2021, he was awarded the highly competitive Australian Government Research Training Program (RTP) Scholarship for PhD study at UNSW, with Professor Lehmann as his supervisor. Owing to visa issues, he did not take up the UNSW PhD programme at that time.\n\nIn July 2024, he received a Master of Science in IC Design Engineering from the Hong Kong University of Science and Technology (HKUST), Hong Kong SAR, China. During the first half of the degree, he ranked first in grades among his cohort. From November 2024 to May 2026, he worked at China Academy of Machinery Science and Technology Group Shanxi Electromechanical Research Institute Company Limited in Taiyuan, Shanxi, China, on permanent magnet synchronous motor drives (power electronics).\n\nSince September 2026, he has been pursuing a Doctor of Philosophy in the Department of Electrical Engineering at City University of Hong Kong (CityUHK), Hong Kong SAR, China, supported by the Top University Studentship Scheme, under the supervision of Professor Yue Zhu. His research focuses on power systems.",
+              "last_name": "duanzehao"
             },
             {
               "id": "phd26-liuyuheng",
