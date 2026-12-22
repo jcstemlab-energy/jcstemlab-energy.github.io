@@ -285,6 +285,8 @@
             ['Dalian University of Technology', '大连理工大学', '大連理工大學'],
             ['Bachelor in Electrical Engineering', '电气工程学士', '電氣工程學士'],
             ['PhD in Computer Science and Technology', '计算机科学与技术博士', '計算機科學與技術博士'],
+            ['PhD in Cyberspace Security', '网络空间安全博士', '網絡空間安全博士'],
+            ['BSc in Information Security', '信息安全理学学士', '資訊安全理學學士'],
             ['Frequency Response Control of New Energy Sources', '新能源频率响应控制', '新能源頻率響應控制'],
             ['Frequency Response Control and Stability of Variable Speed Pumped Storage', '变速抽水蓄能频率响应控制与稳定性', '變速抽水蓄能頻率響應控制與穩定性'],
             ['Converter-dominated power system stability', '变流器主导的电力系统稳定性', '變流器主導的電力系統穩定性'],

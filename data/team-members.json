@@ -732,6 +732,10 @@
                 "Generative Models",
                 "Proactive Defense against Identity Misuse"
               ],
+              "education": [
+                { "degree": "PhD in Cyberspace Security", "institution": "Shanghai Jiao Tong University", "year": "2018-2025" },
+                { "degree": "BSc in Information Security", "institution": "Shanghai Jiao Tong University", "year": "2014-2018" }
+              ],
               "biography": "",
               "last_name": "mizhongjie"
             },
