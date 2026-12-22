@@ -30,7 +30,7 @@ test('confirmed member names switch in Chinese and pending names stay in English
     const { translate } = createTranslator(content);
     const members = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members));
     assert.equal(members.length, 36);
-    const pendingNames = new Set(['postdoc-yuk-sum-wong', 'phd26-zuochuanyi', 'phd26-zhangtao']);
+    const pendingNames = new Set(['postdoc-yuk-sum-wong']);
     for (const member of members) {
         assert.equal(translate(member.title, 'en'), member.title);
         for (const language of ['zh-Hans', 'zh-Hant']) {
@@ -54,6 +54,8 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
         ['Dr. JIA, Yubin', '贾玉斌博士', '賈玉斌博士'],
         ['Dr. DAI, Peipei', '代培培博士', '代培培博士'],
         ['Dr. LAI, Shuying', '赖姝颖博士', '賴姝穎博士'],
+        ['Mr. ZHANG, Tao', '张涛先生', '張濤先生'],
+        ['Mr. ZUO, Chuanyi', '左川宜先生', '左川宜先生'],
         ['Shelley Liu', '刘梦舒', '劉夢舒'],
         ['Dr. WANG, Tianjing', '王甜婧博士', '王甜婧博士'],
         ['Ms. TAO, Yiying', '陶怡颖女士', '陶怡穎女士'],
