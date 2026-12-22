@@ -35,13 +35,40 @@ for (const [name, { slug }] of Object.entries(areas)) {
         const refs = [...body.matchAll(/class="cite" href="#([\w-]+)"/g)].map(m => m[1]);
         assert.ok(refs.length >= 8 && ids.size >= 8);
         for (const id of refs) assert.ok(ids.has(id), id);
-        const dois = new Set([...body.matchAll(/href="https:\/\/doi\.org\/(10\.[^"]+)"/g)].map(m => m[1]));
+        const bibliography = body.slice(body.indexOf('class="paper"'));
+        const dois = new Set([...bibliography.matchAll(/href="https:\/\/doi\.org\/(10\.[^"]+)"/g)].map(m => m[1]));
         assert.equal(dois.size, ids.size, 'One unique DOI per paper');
         for (const row of body.split('class="paper"').slice(1)) {
             assert.match(row.split('</div></div>')[0], /<strong><a data-profile="/);
         }
         for (const [, id] of body.matchAll(/data-profile="([^"]+)"/g)) {
             assert.ok(members.has(id), id);
+        }
+    });
+}
+
+test('Research detail typography follows the home page in all three languages', () => {
+    const home = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
+    const css = fs.readFileSync(path.join(root, 'research-studies.css'), 'utf8');
+    assert.ok(html.includes('fonts.googleapis.com/css2?family=Inter:'));
+    for (const [, family] of home.matchAll(/font-family: (Inter, [^;]+);/g)) {
+        assert.ok(css.includes(family), family);
+    }
+    assert.doesNotMatch(css, /Georgia|Times New Roman|SimSun|Songti|--serif/i);
+});
+
+for (const [slug, {body}] of templates) {
+    test(slug + ': complete figures with linked paper credit and translated descriptions', () => {
+        for (const [, figure] of body.matchAll(/<figure>([\s\S]+?)<\/figure>/g)) {
+            const src = figure.match(/<img [^>]*src="([^"]+)"/)?.[1];
+            assert.ok(src && !src.endsWith('.svg'), src);
+            assert.ok(figure.includes('data-src="' + src + '"'));
+            const caption = figure.match(/<figcaption>([\s\S]+?)<\/figcaption>/)?.[1];
+            assert.ok(caption?.includes('https://doi.org/10.'));
+            assert.ok(/href="https:\/\/doi\.org\/[^"]+" title="[^"]+"/.test(caption), 'Missing full paper credit');
+            assert.ok(/href="https:\/\/[^"]+(?:\.pdf#page=\d+|\.html)"[^>]*>Fig\. \d+<\/a>/.test(caption), 'Missing figure source');
+            assert.ok(caption.includes('data-cn=') && caption.includes('data-hk='));
+            assert.ok(caption.includes('creativecommons.org/licenses/'));
         }
     });
 }
