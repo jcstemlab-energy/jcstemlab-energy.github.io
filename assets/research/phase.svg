@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" width="1728" height="389">
+<title>Volt/var control of a photovoltaic inverter on a three-phase feeder</title>
+<defs><linearGradient id="bg" x2="1" y2=".2"><stop stop-color="#e0ebea"/><stop offset=".54" stop-color="#f0f4f3"/><stop offset="1" stop-color="#e7edee"/></linearGradient>
+<pattern id="cells" width="28" height="25" patternUnits="userSpaceOnUse"><rect x=".5" y=".5" width="26" height="23" rx="2" fill="#244659"/><path d="M9 1V24M18 1V24" stroke="#87a6b4" stroke-width=".95"/></pattern>
+<pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M0 27V0H27" fill="none" stroke="#fff" stroke-width="2" opacity=".58"/></pattern>
+</defs>
+<rect width="960" height="216" fill="url(#bg)"/><rect width="960" height="216" fill="url(#grid)"/>
+<g fill="none" stroke="#294e5f" stroke-width="3.2" stroke-linejoin="round">
+<path d="M122 104v29m-44 3h88M173 78H307M173 94H307"/>
+<g transform="translate(66 47) skewX(-18)"><rect x="-4" y="-4" width="148" height="83" fill="white"/><rect width="140" height="75" fill="url(#cells)" stroke="none"/></g>
+<path d="M268 63h14m-7 -7v14m-7 38h14" stroke-width="2.5"/>
+<rect x="307" y="26" width="142" height="114" fill="#fcfdfc"/>
+<path d="M307 140L449 26M327 50h42m-42 11h42M389 105q10 -24 20 0t20 0" stroke-width="3.8"/>
+<path d="M449 49H856M449 84H856M449 119H856"/>
+<path d="M757 49V149M787 84V149M817 119V149" stroke="#338778" stroke-width="2.4"/>
+<g fill="#287667" stroke="#e6f1f0" stroke-width="2"><circle cx="757" cy="49" r="7"/><circle cx="787" cy="84" r="7"/><circle cx="817" cy="119" r="7"/></g>
+<path d="M735 149h104v51H735z" stroke="#338778"/>
+<path d="M735 175H626V181H378V145" stroke="#a04350" stroke-dasharray="10 7"/>
+<path d="M369 157l9 -13 9 13" stroke="#a04350"/>
+</g>
+<g fill="#17394a" font-size="30" font-family="Georgia,serif" font-style="italic">
+<text x="875" y="58">A</text><text x="875" y="93">B</text><text x="875" y="128">C</text>
+<text x="540" y="110" fill="#1b685f"></text>
+<text x="777" y="185" fill="#1b685f">V</text><text x="335" y="189" fill="#912d48">Q</text>
+</g>
+</svg>

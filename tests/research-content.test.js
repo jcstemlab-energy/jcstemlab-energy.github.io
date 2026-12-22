@@ -111,7 +111,20 @@ test('each direction has its agreed programme and the original technical coverag
 test('expanded About, research cards and programme content have complete translations in both Chinese variants', () => {
     const plainText = section => Array.from(section.matchAll(/<(p|h3|dt|dd)(?:\s[^>]*)?>([^<]+)<\/\1>/g),
         ([, , text]) => text.replace(/\s+/g, ' ').trim());
-    const text = [...plainText(aboutSection), ...plainText(researchSection), ...plainText(detailsHtml),
+    // Detail translations travel with each study. Check every prose block rather
+    // than duplicating the page in the shared homepage dictionary.
+    const localized = [...detailsHtml.matchAll(/<(\w+)\b([^>]*\bdata-cn="[^"]+"[^>]*)>/g)];
+    assert.ok(localized.length > 0, 'study translations are missing');
+    for (const [, , attrs] of localized) {
+        for (const attr of ['data-cn', 'data-hk']) {
+            const value = attrs.match(new RegExp(attr + '="([^"]+)"'))?.[1];
+            assert.match(value || '', /\p{Script=Han}/u, attr + ': ' + attrs);
+        }
+    }
+    for (const [, , attrs, source] of detailsHtml.matchAll(/<(p|h1|h2|h3|dt|dd|figcaption)([^>]*)>([^<]+)<\/\1>/g)) {
+        assert.match(attrs, /\bdata-cn=/, 'untranslated detail: ' + source);
+    }
+    const text = [...plainText(aboutSection), ...plainText(researchSection),
         ...Array.from(aboutSection.matchAll(/(?:alt|aria-label)="([^"]+)"/g), match => match[1]),
         'Back to Research Thrusts', 'Related Research Programme', 'Research Thrusts'];
     for (const [title, area] of Object.entries(research)) {

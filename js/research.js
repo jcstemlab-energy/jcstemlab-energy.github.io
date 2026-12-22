@@ -1,9 +1,109 @@
-// One source for the homepage previews and their shareable detail pages.
+// Keep static homepage links in sync and serve the selected study at its original URL.
 (() => {
     'use strict';
 
     const grid = document.getElementById('research-areas-container');
     const article = document.getElementById('research-content');
+    if (article && document.querySelector('template[data-category]')) {
+        mountStudy();
+        return;
+    }
+
+    // The template contains the copy, artwork references and bibliography together.
+    // Moving just the selected fragment into the DOM avoids requests for the other topics.
+    function mountStudy() {
+        const one = selector => document.querySelector(selector);
+        const nodes = selector => Array.from(document.querySelectorAll(selector));
+        const params = new URLSearchParams(location.search);
+        const key = params.get('category');
+        const template = nodes('template[data-category]').find(node =>
+            node.dataset.category === key || node.dataset.name === key);
+        if (template) {
+            document.body.dataset.study = template.dataset.category;
+            article.replaceChildren(template.content);
+            one('#credits').append(one('.study-credits'));
+        } else if (key) {
+            one('#research-error').hidden = false;
+        }
+
+        const menu = one('.menu');
+        const nav = one('#global');
+        const viewer = one('dialog');
+        const words = nodes('[data-cn]');
+        for (const node of words) {
+            node.dataset.en = node.tagName === 'IMG' ? node.alt : node.textContent;
+        }
+        function setLanguage(code, updateURL) {
+            if (!['zh-Hans', 'zh-Hant', 'en'].includes(code)) code = 'en';
+            document.documentElement.lang = code;
+            const field = code === 'en' ? 'en' : code === 'zh-Hans' ? 'cn' : 'hk';
+            for (const node of words) {
+                if (node.tagName === 'IMG') node.alt = node.dataset[field];
+                else node.textContent = node.dataset[field];
+            }
+            document.title = one('h1').textContent + ' | JC STEM Lab of Future Energy Systems';
+            nodes('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === code)));
+            nodes('[data-site]').forEach(a => a.href = '../index.html?lang=' + code + '#' + a.dataset.site);
+            nodes('[data-profile]').forEach(a => {
+                a.href = '../data/people/profile.html?id=' + a.dataset.profile + '&lang=' + code;
+            });
+            one('.endlinks a:last-child').href = '../data/people/profile.html?id=faculty-zydong&lang=' + code;
+            for (const a of nodes('.alternative')) {
+                const url = new URL(a.href);
+                url.searchParams.set('lang', code);
+                a.href = url.href;
+            }
+            one('.close').setAttribute('aria-label', {en:'Close', hk:'關閉', cn:'关闭'}[field]);
+            menu.setAttribute('aria-label', {en:'Menu', hk:'選單', cn:'菜单'}[field]);
+            viewer.setAttribute('aria-label', {en:'Research figure', cn:'研究配图', hk:'研究配圖'}[field]);
+            if (updateURL) {
+                const url = new URL(location.href);
+                url.searchParams.set('lang', code);
+                history.replaceState(null, '', url);
+            }
+            try { localStorage.setItem('jcstemlab-language', code); } catch { /* Private mode */ }
+        }
+        let language = params.get('lang');
+        if (!language) {
+            try { language = localStorage.getItem('jcstemlab-language'); } catch { /* Default to English */ }
+        }
+        setLanguage(language, false);
+        nodes('[data-lang]').forEach(b => b.onclick = () => setLanguage(b.dataset.lang, true));
+
+        function revealPaper(hash) {
+            const paper = hash && document.getElementById(hash.slice(1));
+            if (!paper || !paper.classList.contains('paper')) return;
+            paper.closest('details').open = true;
+            return paper;
+        }
+        nodes('.cite').forEach(a => a.addEventListener('click', () => revealPaper(a.hash)));
+        revealPaper(location.hash)?.scrollIntoView({behavior:'instant'});
+        window.addEventListener('hashchange', () => revealPaper(location.hash));
+        menu.onclick = () => menu.setAttribute('aria-expanded', String(nav.classList.toggle('open')));
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && nav.classList.contains('open')) {
+                menu.click();
+                menu.focus();
+            }
+        });
+        const preview = one('dialog img');
+        for (const link of nodes('figure button')) {
+            link.onclick = () => {
+                if (!viewer.showModal) {
+                    window.open(link.dataset.src, '_blank', 'noopener');
+                    return;
+                }
+                preview.alt = link.querySelector('img')?.alt || link.querySelector('.details').textContent;
+                preview.src = link.dataset.src;
+                one('dialog p').textContent = preview.alt;
+                viewer.showModal();
+            };
+        }
+        one('.close').onclick = () => viewer.close();
+        viewer.onclick = event => { if (event.target === viewer) viewer.close(); };
+    }
+
+    // Legacy pages may still point at the original JSON-backed markup.
     const source = new URL('../data/research.json?v=20261222b', document.currentScript.src);
 
     function syncLanguage() {
