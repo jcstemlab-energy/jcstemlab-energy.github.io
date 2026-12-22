@@ -71,6 +71,36 @@ test('the Industry-Academia-Research Manager and Laboratory Supervisor section u
         ['Industry-Academia-Research Manager and Laboratory Supervisor', '实验室产学研经理及主管', '實驗室產學研經理及主管']);
 });
 
+test('Shelley Liu biography uses the updated funding and intellectual property wording in all three languages', () => {
+    const { translate, registerProfiles } = createTranslator(content);
+    registerProfiles(team);
+    const member = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members))
+        .find(member => member.id === 'lab-manager-shelley-liu');
+    const [, experience, responsibilities] = member.biography.split('\n\n');
+    assert.match(experience, /funding of over a hundred million yuan/);
+    assert.doesNotMatch(experience, /100 million RMB/);
+    assert.match(responsibilities, /managing intellectual property and facilitating its commercialization/);
+    assert.match(responsibilities, /among other duties\.$/);
+    assert.match(translate(experience, 'zh-Hans'), /累计管理资金超亿元人民币。/);
+    assert.match(translate(experience, 'zh-Hant'), /累計管理資金超億元人民幣。/);
+    assert.match(translate(responsibilities, 'zh-Hans'), /知识产权管理与转化.*等职务。$/);
+    assert.match(translate(responsibilities, 'zh-Hant'), /知識產權管理與轉化.*等職務。$/);
+});
+
+test('Professor Dong has the Hong Kong Academy of Engineering fellowship title and biography in all three languages', () => {
+    const { translate, registerProfiles } = createTranslator(content);
+    registerProfiles(team);
+    const member = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members))
+        .find(member => member.id === 'faculty-zydong');
+    const role = 'Fellow of the Hong Kong Academy of Engineering';
+    assert.deepEqual(member.role.find(entry => entry.text === role), {text: role, highlighted: true});
+    assert.match(member.biography, /Fellow of the Hong Kong Academy of Engineering and IEEE/);
+    for (const language of ['zh-Hans', 'zh-Hant']) {
+        assert.equal(translate(role, language), '香港工程院院士');
+        assert.match(translate(member.biography, language), /香港工程院院士及 IEEE [会會]士/);
+    }
+});
+
 test('every current member has complete simplified and traditional profile translations', () => {
     const { translate, registerProfiles } = createTranslator(content);
     registerProfiles(team);

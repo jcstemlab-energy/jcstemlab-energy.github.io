@@ -21,6 +21,10 @@
                 {
                   "text": "Department of Electrical Engineering, City University of Hong Kong",
                   "highlighted": false
+                },
+                {
+                  "text": "Fellow of the Hong Kong Academy of Engineering",
+                  "highlighted": true
                 }
               ],
               "avatar": "data/people/dongzhaoyang.jpg",
@@ -50,7 +54,7 @@
                 "renewable energy systems and energy storage systems",
                 "smart cities"
               ],
-              "biography": "Prof Z.Y. Dong is a Chair Professor and Head of Department of Electrical Engineering at City University of Hong Kong. His previous roles include Singapore Power Group Endowed Professor and Co-Director of SPG-NTU Joint Lab at Nanyang Technological University, Singapore; SHARP Professor of Energy System and Inaugrial Director of UNSW Digital Grid Futures Institute, the University of NSW, Australia; Director of ARC Research Hub for Integrated Energy Storage Systems; Head of School of Electrical & Information Engineering, The University of Sydney; and Ausgrid Chair Professor and Director of Ausgrid Centre for Intelligent Electricity Networks provided R&D support for the Smart Grid, Smart City national demonstration project of Australia. He also worked with industry as manager for power system planning with the transmission network service provider of TAS in Australia. Prof Dong's research interests include power system planning and stability, smart grid/micro grid, smart cities, renewable energy systems, energy storage systems, and energy market. He is a Fellow of IEEE and has held editorial roles for several IEEE Transactions and IET Journals.",
+              "biography": "Prof Z.Y. Dong is a Chair Professor and Head of Department of Electrical Engineering at City University of Hong Kong. His previous roles include Singapore Power Group Endowed Professor and Co-Director of SPG-NTU Joint Lab at Nanyang Technological University, Singapore; SHARP Professor of Energy System and Inaugrial Director of UNSW Digital Grid Futures Institute, the University of NSW, Australia; Director of ARC Research Hub for Integrated Energy Storage Systems; Head of School of Electrical & Information Engineering, The University of Sydney; and Ausgrid Chair Professor and Director of Ausgrid Centre for Intelligent Electricity Networks provided R&D support for the Smart Grid, Smart City national demonstration project of Australia. He also worked with industry as manager for power system planning with the transmission network service provider of TAS in Australia. Prof Dong's research interests include power system planning and stability, smart grid/micro grid, smart cities, renewable energy systems, energy storage systems, and energy market. He is a Fellow of the Hong Kong Academy of Engineering and IEEE, and has held editorial roles for several IEEE Transactions and IET Journals.",
               "last_name": "dong"
             }
           ]
@@ -418,7 +422,7 @@
                   "label": "3442 7718"
                 }
               ],
-              "biography": "Shelley Liu serves as Laboratory Supervisor and Industry-Academia-Research Manager at the JC STEM Lab of Future Energy Systems at City University of Hong Kong.\n\nShelley LIU holds a bachelor's degree and master's degrees in economics and sociology from Newcastle University (UK) and The Chinese University of Hong Kong. She has over 10 years of working experience in government and corporate sectors, more than 10 years of research project management experience, has participated in over a hundred research projects, and has managed cumulative project funding exceeding 100 million RMB.\n\nHer primary responsibilities include managing investor and stakeholder relations, administering laboratory funds, coordinating procurement, preparing project reports, and overseeing the administrative procedures for PhD admissions and postdoctoral recruitment."
+              "biography": "Shelley Liu serves as Laboratory Supervisor and Industry-Academia-Research Manager at the JC STEM Lab of Future Energy Systems at City University of Hong Kong.\n\nShelley LIU holds a bachelor's degree and master's degrees in economics and sociology from Newcastle University (UK) and The Chinese University of Hong Kong. She has over 10 years of working experience in government and corporate sectors, more than 10 years of research project management experience, has participated in over a hundred research projects, and has managed cumulative project funding of over a hundred million yuan.\n\nHer primary responsibilities include managing investor and stakeholder relations, administering laboratory funds, coordinating procurement, preparing project reports, managing intellectual property and facilitating its commercialization, and overseeing the administrative procedures for PhD admissions and postdoctoral recruitment, among other duties."
             }
           ]
         },
