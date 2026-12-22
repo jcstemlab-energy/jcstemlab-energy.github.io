@@ -389,6 +389,10 @@ nav.scrolled {
     margin-bottom: 1.5rem;
 }
 
+.about-text p:not(.about-lead) + p {
+    margin-top: 1rem;
+}
+
 .about-highlights {
     display: flex;
     flex-direction: column;
@@ -421,7 +425,7 @@ nav.scrolled {
 /* Research Section */
 .research-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
     margin-top: 3rem;
     justify-content: center;
@@ -480,6 +484,27 @@ nav.scrolled {
     margin: 0;
     text-align: left;
     width: 100%;
+}
+
+.research-programmes {
+    max-width: 1100px;
+    margin: 3rem auto 0;
+}
+
+.research-programmes h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.research-programmes dt {
+    margin-top: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.research-programmes dd {
+    margin-top: 0.35rem;
+    color: var(--text-secondary);
 }
 
 /* Join Us */
@@ -1052,7 +1077,6 @@ html:has(.news-photo-viewer[open]) { overflow: hidden; }
     }
 
     .research-grid {
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
         gap: 1rem;
     }
 

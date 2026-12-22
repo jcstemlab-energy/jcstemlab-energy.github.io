@@ -97,11 +97,9 @@
                         in November 2024 with generous support from the Hong Kong Jockey Club Charities Trust. The Lab
                         serves as a dynamic hub for graduate students, postdoctoral researchers, and visiting scholars.
                     </p>
-                    <p>Its research is centered on Power Systems and Smart Grids, with key areas of focus including 1.
-                        Renewable energy systems grid connection, 2. Smart grid, 3. Smart cities, 4. Computational
-                        methods for power system operations and planning. The laboratory has delivered research outputs
-                        for multiple government departments and enterprises, and is dedicated to making significant
-                        contributions to urban energy conservation, cost reduction, and efficiency enhancement. </p>
+                    <p>Based in the Department of Electrical Engineering at City University of Hong Kong, the Lab brings together expertise in power engineering, artificial intelligence (AI), data science and energy economics. Its four core research thrusts are renewable energy systems grid connection, smart grid, smart cities, and computational methods for power system operations and planning.</p>
+                    <p>Across these areas, the Lab investigates intelligent and resilient grid infrastructure, zero-carbon electrified transport, heterogeneous energy storage and prosumer-centred electricity markets. Explainable AI, physics-informed learning, optimisation and data analytics connect forecasting, state estimation, system control and decision-making, addressing the challenges of renewable energy integration and the low-carbon energy transition.</p>
+                    <p>The Lab has delivered research outputs for multiple government departments and enterprises. Through academic and industry collaboration, it seeks to translate research into practical solutions for energy system planning, operation and market design, contributing to urban energy conservation, cost reduction, reliability and efficiency.</p>
                 </div>
             </div>
         </section>
@@ -110,11 +108,24 @@
             <div class="container">
                 <div class="section-header text-center">
                     <h2 class="section-title">Research Thrusts</h2>
-                    <p class="section-subtitle">Our interdisciplinary research focuses on the next generation of smart
-                        city energy solutions.</p>
+                    <p class="section-subtitle">Our interdisciplinary research advances efficient, resilient and sustainable urban energy systems, addressing the technical and economic challenges of the low-carbon energy transition.</p>
                 </div>
                 <div class="research-grid" id="research-areas-container">
                     <!-- Research areas will be dynamically loaded from research.json -->
+                </div>
+                <div class="research-programmes">
+                    <h3>Key Research Programmes</h3>
+                    <p>Across the four research thrusts, our programmes address the future grid through next-generation explainable AI and data analytics.</p>
+                    <dl>
+                        <dt>Intelligent and Resilient Future Grid Infrastructure</dt>
+                        <dd>Research spans robust and distributed state estimation, reinforcement learning for voltage and frequency control, microgrid energy management, and cable condition diagnostics. It also investigates extreme-weather forecasting, large language model (LLM)-assisted outage prediction, cascading-failure risk analysis, and coordinated pre-event preparation and post-event restoration across power and communication networks.</dd>
+                        <dt>Zero-Carbon Electrified Transport Technologies</dt>
+                        <dd>Research integrates spatiotemporal charging-demand forecasting, federated learning across distributed data holders, coordinated planning of charging stations and electricity networks, and multi-objective charging scheduling. We investigate vehicle-to-grid interaction, mobile charging resources and flexible charging strategies that can follow renewable output and support distribution grids.</dd>
+                        <dt>Heterogeneous Energy Storage for Generalised Battery Resources</dt>
+                        <dd>Research explores batteries, thermal and hydrogen storage, electric vehicles, flexible demand and AI data centres as complementary flexibility resources. Topics include battery state-of-health estimation, multi-timescale flexibility aggregation, storage and demand-response coordination, robust data-centre scheduling, and solid-state transformers and hybrid AC/DC distribution for high-density loads.</dd>
+                        <dt>Prosumer-Centred Electricity Market Mechanisms and Applications</dt>
+                        <dd>Research investigates distributed energy resource aggregation, peer-to-peer energy trading, energy sharing, secure ledger design, credit-based incentives and virtual power plant bidding. It further explores carbon trading and green hydrogen credits, alongside integrated dynamic multi-region modelling of electricity, carbon and macroeconomic systems to support market and policy analysis.</dd>
+                    </dl>
                 </div>
             </div>
         </section>
@@ -135,10 +146,10 @@
                         };
 
                         const descriptions = {
-                            "Renewable energy systems grid connection": "Focusing on the seamless integration and stability of renewable energy sources into the existing power grid infrastructure.",
-                            "Smart grid": "Developing intelligent and resilient power grids through advanced monitoring, control, and efficient coordination of energy resources.",
-                            "Smart cities": "Advancing sustainable smart cities through integrated urban energy systems, infrastructure coordination, and efficient resource allocation.",
-                            "Computational methods for power system operations and planning": "Developing advanced mathematical models and computational algorithms for next-generation power system stability and expansion planning."
+                            "Renewable energy systems grid connection": "We investigate the integration of wind, solar and other renewable resources into power systems, including uncertainty-aware forecasting, voltage and frequency stability, and the coordination of renewables with battery and hydrogen storage. Our research aims to support secure grid operation and greater renewable energy utilisation.",
+                            "Smart grid": "We study intelligent and resilient power networks through topology-aware state estimation, distributed monitoring and control, coordinated microgrids, and asset condition monitoring. Extreme-weather risk assessment and coordinated restoration across power and communication systems support more reliable electricity supply.",
+                            "Smart cities": "We investigate integrated urban energy and infrastructure, including electrified transport and charging networks, flexible building demand, data-centre energy systems and community energy sharing. The research aims to improve service quality, energy efficiency and the coordination of urban loads with the grid.",
+                            "Computational methods for power system operations and planning": "We develop physics-informed and data-driven models, explainable AI and mathematical optimisation for forecasting, state estimation, control, robust scheduling and long-term planning. We also investigate the interaction of electricity markets, carbon markets and economic systems to inform operational and policy decisions."
                         };
 
                         Object.entries(data).forEach(([category, subcategories]) => {
