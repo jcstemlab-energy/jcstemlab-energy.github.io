@@ -3,8 +3,26 @@ const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
 const content = require('../js/i18n-content.js');
-const { createTranslator, fingerprint } = require('../js/i18n.js');
+const { createTranslator, fingerprint, localizePageLink } = require('../js/i18n.js');
 const team = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'team-members.json'), 'utf8'));
+
+test('each tab carries its own language to site pages, preserving IDs, sections and external URLs', () => {
+    const site = 'https://jcstemlab-energy.github.io';
+    for (const path of ['/data/people/profile.html?id=faculty-zydong', '/index.html#team', '/pages/research-details.html?category=smart-grid']) {
+        const url = new URL(path, site);
+        for (const lang of ['zh-Hant', 'zh-Hans', 'en']) {
+            localizePageLink(url, lang, site);
+            assert.deepEqual(url.searchParams.getAll('lang'), [lang]);
+        }
+        url.searchParams.delete('lang');
+        assert.equal(url.href, site + path);
+    }
+    for (const href of ['https://example.org/paper.html', 'mailto:lab@example.org', 'tel:123', site + '/figure.jpg']) {
+        const url = new URL(href);
+        localizePageLink(url, 'zh-Hant', site);
+        assert.equal(url.href, href);
+    }
+});
 
 test('language translation preserves exact English and safely falls back for unknown content', () => {
     const { translate } = createTranslator(content);

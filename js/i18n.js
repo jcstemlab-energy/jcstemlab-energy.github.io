@@ -79,8 +79,17 @@
         return { translate, registerProfiles };
     }
 
+    // Storage is shared by tabs, so pass this page's language through navigations.
+    function localizePageLink(link, language, origin) {
+        if (link.origin !== origin || !link.pathname.endsWith('.html')) return;
+        const url = new URL(link.href);
+        if (url.searchParams.get('lang') === language) return;
+        url.searchParams.set('lang', language);
+        link.href = url.href;
+    }
+
     if (typeof module !== 'undefined' && module.exports) {
-        module.exports = { createTranslator, fingerprint, languages };
+        module.exports = { createTranslator, fingerprint, languages, localizePageLink };
         return;
     }
 
@@ -121,6 +130,9 @@
 
     function apply() {
         document.documentElement.lang = language;
+        document.querySelectorAll('a[href*=".html"]').forEach(link => {
+            localizePageLink(link, language, window.location.origin);
+        });
         const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
         while (walker.nextNode()) {
             const node = walker.currentNode;
