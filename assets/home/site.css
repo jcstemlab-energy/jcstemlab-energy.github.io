@@ -138,7 +138,30 @@ time,.director small{display:block;font-size:.9rem;color:var(--pink);font-weight
 .join:after{content:'';inset:0 0 0 52%;position:absolute;background:url(../slides/cityu.png) center center/cover no-repeat;z-index:-1}
 .vacancy{width:46%}
 .vacancy p{margin-top:20px}
-.vacancy .plain{margin-top:20px;display:inline-block;font-size:1.07rem}
+.join-opportunities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-block:24px}
+.join-opportunity{
+  display:block;
+  padding:clamp(12px,1.35vw,22px);
+  background:white;
+  border:1px solid var(--line);
+}
+.join-opportunity h3{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:clamp(1.125rem,1.48vw,1.4rem)}
+.join-opportunity h3::after{
+  content:"";
+  width:19px;
+  height:19px;
+  flex:none;
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ac174d' stroke-width='1.7' stroke-linejoin='round'%3E%3Crect x='2' y='4.5' width='20' height='15' rx='2'/%3E%3Cpath d='m3 6 9 7 9-7'/%3E%3C/svg%3E");
+}
+.join-opportunity span{display:block;margin-top:5px;color:var(--muted);line-height:1.4;font-size:.96rem;text-wrap:balance}
+.join-opportunity:is(:hover,:focus-visible){border-color:var(--pink);color:var(--pink)}
+.join-contacts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:16px}
+.join-contacts .plain{font-size:1.05rem}
+@media(max-width:600px){
+  .join-opportunities{grid-template-columns:1fr;gap:10px;margin-block:20px}
+  .join-opportunity{padding:14px 17px}
+  .join-opportunity span{margin-top:2px}
+}
 .contacts{display:grid;grid-template-columns:1.28fr 1fr 1.05fr .95fr;gap:3.7%;padding-block:65px}
 .contacts h3{font-size:1.17rem;margin-bottom:14px}
 .contacts p{font-size:1rem;color:#455d71}

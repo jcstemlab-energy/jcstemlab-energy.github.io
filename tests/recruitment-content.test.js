@@ -9,6 +9,27 @@ const homepage = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8
 const joinSection = homepage.match(/<section id="join-us"[^>]*>([\s\S]*?)<\/section>/)[1];
 const { translate } = createTranslator(content);
 
+test('Join the Lab has four distinct role enquiries in the requested order and in all three languages', () => {
+    const roles = [
+        ['MPhil', 'Master of Philosophy', '研究型硕士生', '研究型碩士生'],
+        ['PhD', 'Doctor of Philosophy', '博士生', '博士生'],
+        ['RA', 'Research Assistant', '研究助理', '研究助理'],
+        ['Postdoc', 'Postdoctoral Researcher', '博士后研究员', '博士後研究員']
+    ];
+    const cards = [...joinSection.matchAll(/<a\b[^>]*href="(mailto:[^"]+\?subject=[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+    assert.equal(cards.length, roles.length);
+    cards.forEach(([, href, card], index) => {
+        const [role, english, simplified, traditional] = roles[index];
+        const mail = new URL(href);
+        assert.equal(mail.pathname, 'shelley.liu@cityu.edu.hk');
+        assert.equal(mail.searchParams.get('subject'), role + ' enquiry');
+        assert.equal(card.match(/<h3\b[^>]*>([^<]+)<\/h3>/)?.[1], role);
+        assert.ok(card.includes('>' + english + '<'), role);
+        assert.equal(translate(english, 'zh-Hans'), simplified);
+        assert.equal(translate(english, 'zh-Hant'), traditional);
+    });
+});
+
 test('Join Us advertises all four recruitment types with the existing contact details', () => {
     const introduction = joinSection.match(/<p>(We welcome[^<]+)<\/p>/)[1];
     assert.match(introduction, /PhD and MPhil study, postdoctoral positions and research assistant roles/);
