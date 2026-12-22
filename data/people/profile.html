@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Member Profile | JC STEM Lab of Future Energy Systems</title>
     <link rel="icon" type="image/png" href="../../assets/favicon.png">
-    <link rel="stylesheet" href="../../styles.css">
-    <link rel="stylesheet" href="../../js/i18n.css">
+    <link rel="stylesheet" href="../../styles.css?v=blue-1">
+    <link rel="stylesheet" href="../../js/i18n.css?v=blue-1">
     <script defer src="../../js/i18n-content.js"></script>
-    <script defer src="../../js/i18n.js"></script>
+    <script defer src="../../js/i18n.js?v=blue-1"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -265,18 +265,23 @@
         <div class="container nav-container">
             <div class="nav-brand">
                 <a href="../../index.html" class="logo-link">
-                    <span class="logo-text">JC STEM Lab of Future Energy Systems</span>
+                    <img src="../../assets/home/logo.png" alt="JC STEM Lab of Future Energy Systems" class="nav-logo-img">
                 </a>
             </div>
             <div class="nav-menu">
-            <ul class="nav-links">
+                <ul class="nav-links">
                     <li><a href="../../index.html#about">About</a></li>
                     <li><a href="../../index.html#research">Research</a></li>
                     <li><a href="../../index.html#team" class="active">Team</a></li>
                     <li><a href="../../index.html#latest-news">News</a></li>
                     <li><a href="../../index.html#publications">Publications</a></li>
-            </ul>
+                    <li><a href="../../index.html#join-us">Join Us</a></li>
+                    <li><a href="../../index.html#contact">Contact</a></li>
+                </ul>
             </div>
+            <button class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </nav>
 
@@ -300,7 +305,7 @@
         </div>
     </footer>
 
-    <script src="../../js/profile-loader.js"></script>
+    <script src="../../js/profile-loader.js?v=blue-1"></script>
     <script>
         // Set copyright year
         document.getElementById('copyright-year').textContent = new Date().getFullYear();

@@ -28,10 +28,6 @@
     function link(href, text, className) {
         const a = node('a', className, text);
         a.href = href;
-        if (a.protocol === 'https:' || a.protocol === 'http:') {
-            a.target = '_blank';
-            a.rel = 'noopener';
-        }
         return a;
     }
 

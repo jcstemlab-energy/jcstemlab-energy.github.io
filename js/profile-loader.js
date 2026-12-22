@@ -172,10 +172,10 @@ function renderSocialLinks(links) {
     if (!links || links.length === 0) return '';
     
     const linksHtml = links.map(link => {
-        const target = link.url.startsWith('http') ? ' target="_blank" rel="noopener noreferrer"' : '';
+        const rel = link.url.startsWith('http') ? ' rel="noopener noreferrer"' : '';
         const label = link.label ? `<span>${link.label}</span>` : '';
         const style = label ? ' class="profile-contact-link"' : '';
-        return `<a href="${link.url}" title="${link.title}"${style}${target}><i class="${link.icon}" aria-hidden="true"></i>${label}</a>`;
+        return `<a href="${link.url}" title="${link.title}"${style}${rel}><i class="${link.icon}" aria-hidden="true"></i>${label}</a>`;
     }).join('');
     
     return `<div class="profile-social-links">${linksHtml}</div>`;
@@ -230,14 +230,6 @@ function formatBiography(biography) {
         .filter(p => p.trim().length > 0)
         .map(p => `<p>${processChinese(p.trim())}</p>`)
         .join('');
-    
-    // 处理 HTML 链接
-    html = html.replace(/<a\s+href="([^"]+)"([^>]*)>(.*?)<\/a>/g, (match, url, attrs, text) => {
-        if (attrs.indexOf('target=') === -1) {
-            return `<a href="${url}" target="_blank"${attrs}>${text}</a>`;
-        }
-        return match;
-    });
     
     // 处理强调
     html = html.replace(/(\*\*|__)(.*?)\1/g, '<strong>$2</strong>');

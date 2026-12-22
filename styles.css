@@ -1,16 +1,9 @@
 :root {
     /* Theme tokens (Modern Lab Aesthetic) */
-    --primary: #2563eb;
-    --primary-light: #60a5fa;
-    --primary-dark: #1e40af;
-    --primary-rgb: 37, 99, 235;
-
     --surface: #ffffff;
     --surface-glass: rgba(255, 255, 255, 0.7);
     --surface-dark: #0f172a;
 
-    --text-primary: #1e293b;
-    --text-secondary: #64748b;
     --text-muted: #94a3b8;
 
     --glass-blur: 16px;
@@ -30,14 +23,13 @@
     /* Legacy mapping for script elements */
     --primary-color: var(--primary);
     --secondary-color: #f8fafc;
-    --border-color: #e2e8f0;
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Inter', sans-serif;
+    font-family: inherit;
 }
 
 body {
@@ -46,10 +38,6 @@ body {
     line-height: 1.6;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
-}
-
-.chinese-text {
-    font-family: "楷体", KaiTi, "华文楷体", "STKaiti", serif;
 }
 
 html {
@@ -130,19 +118,29 @@ html {
 }
 
 /* Navigation */
+header .profile-info {
+    padding-top: 6.5rem;
+}
+
+header .profile-info .contact-info {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+header .profile-info a { color: var(--primary); }
+
 nav {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     z-index: 1000;
-    padding: 1.25rem 0;
     transition: var(--transition-base);
     background: #ffffff;
 }
 
 nav.scrolled {
-    padding: 0.75rem 0;
     background: #ffffff;
     backdrop-filter: blur(var(--glass-blur));
     -webkit-backdrop-filter: blur(var(--glass-blur));
@@ -178,7 +176,6 @@ nav.scrolled {
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 2.5rem;
 }
 
 .nav-links a {
@@ -379,21 +376,8 @@ nav.scrolled {
     --home-body-size: 1.0625rem;
     --home-card-title-size: 1.2rem;
     --home-copy-color: #334155;
-    font-family: Inter, "Segoe UI", Arial, sans-serif;
     font-size: var(--home-body-size);
     line-height: 1.7;
-}
-
-html:lang(zh-Hans) :is(#about, #research, .research-detail main) {
-    font-family: Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-}
-
-html:lang(zh-Hant) :is(#about, #research, .research-detail main) {
-    font-family: Inter, "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
-}
-
-:is(#about, #research, .research-detail main) :where(div, aside, h1, h2, h3, p, ul, li, dl, dt, dd, a, b, strong, span) {
-    font-family: inherit;
 }
 
 :is(#about, #research, .research-detail main) .section-title {
@@ -1358,12 +1342,17 @@ html:has(.news-photo-viewer[open]) { overflow: hidden; }
         border-bottom: 1px solid var(--border-color);
     }
 
+}
+
+@media (max-width: 1140px) {
     .nav-menu {
         position: fixed;
         top: 0;
         right: -100%;
         width: 80%;
         height: 100vh;
+        overflow-y: auto;
+        visibility: hidden;
         background: var(--surface);
         padding: 6rem 2rem;
         transition: var(--transition-base);
@@ -1376,10 +1365,12 @@ html:has(.news-photo-viewer[open]) { overflow: hidden; }
 
     .nav-menu.active {
         right: 0;
+        visibility: visible;
     }
 
     .mobile-toggle {
         display: block;
+        color: var(--text-primary);
         z-index: 1001;
     }
 

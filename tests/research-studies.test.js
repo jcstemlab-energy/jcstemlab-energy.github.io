@@ -48,12 +48,14 @@ for (const [name, { slug }] of Object.entries(areas)) {
 }
 
 test('Research detail typography follows the home page in all three languages', () => {
-    const home = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
+    const shared = fs.readFileSync(path.join(root, 'js/i18n.css'), 'utf8');
     const css = fs.readFileSync(path.join(root, 'research-studies.css'), 'utf8');
     assert.ok(html.includes('fonts.googleapis.com/css2?family=Inter:'));
-    for (const [, family] of home.matchAll(/font-family: (Inter, [^;]+);/g)) {
-        assert.ok(css.includes(family), family);
-    }
+    assert.ok(html.includes('js/i18n.css'));
+    assert.ok(shared.includes('--sans: Inter, "Segoe UI", Arial, sans-serif'));
+    assert.ok(shared.includes(':lang(zh-Hans) { --sans: Inter, "PingFang SC", "Microsoft YaHei"'));
+    assert.ok(shared.includes(':lang(zh-Hant) { --sans: Inter, "PingFang TC", "Microsoft JhengHei"'));
+    assert.match(css, /body\s*\{[^}]*font:[^;]*var\(--sans\)/);
     assert.doesNotMatch(css, /Georgia|Times New Roman|SimSun|Songti|--serif/i);
 });
 

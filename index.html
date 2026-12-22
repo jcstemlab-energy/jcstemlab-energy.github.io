@@ -5,10 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JC STEM Lab of Future Energy Systems · City University of Hong Kong</title>
   <link rel="icon" href="assets/favicon.png">
-  <link rel="stylesheet" href="assets/home/site.css?v=join-4">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/home/site.css?v=blue-1">
+  <link rel="stylesheet" href="js/i18n.css?v=blue-1">
   <script defer src="js/i18n-content.js?v=join-4"></script>
-  <script defer src="js/i18n.js"></script>
-  <script defer src="js/team-loader.js"></script>
+  <script defer src="js/i18n.js?v=blue-1"></script>
+  <script defer src="js/team-loader.js?v=blue-1"></script>
   <script defer src="js/home-news.js"></script>
 </head>
 <body id="top" class="tint">
@@ -16,9 +18,9 @@
   <div class="bar wrap nav-container">
     <a class="identity" href="#top"><img src="assets/home/logo.png" alt="JC STEM Lab of Future Energy Systems"></a>
     <nav>
+      <a href="#about">About</a>
       <a href="#research">Research</a>
       <a href="#team">Team</a>
-      <a href="#about">About</a>
       <a href="#latest-news">News</a>
       <a href="#publications">Publications</a>
       <a href="#join-us">Join Us</a>
@@ -26,9 +28,9 @@
     </nav>
     <button type="button" popovertarget="menu" class="hamb mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
     <div popover id="menu" onclick="this.hidePopover()">
+      <a href="#about">About</a>
       <a href="#research">Research</a>
       <a href="#team">Team</a>
-      <a href="#about">About</a>
       <a href="#latest-news">News</a>
       <a href="#publications">Publications</a>
       <a href="#join-us">Join Us</a>
@@ -84,28 +86,6 @@
 </figure>
 </div></section>
 
-<section id="research" class="wrap areas space"><div class="ruled"><h2>Research Thrusts</h2></div>
-<div class="fields"><a class="field offshore" title="Renewable Energy Integration" href="pages/research-details.html?category=renewable-integration" target="_blank" rel="noopener">
-<div class="area-image"><img src="assets/home/thrust-wind-platform.jpg" alt="Wind turbines and the offshore electrical substation that connects them to the grid"></div><h3>Renewable Energy Integration</h3><p>Solar and wind forecasting, grid support and energy storage.</p></a>
-<a class="field operator" title="Smart Grid" href="pages/research-details.html?category=smart-grid" target="_blank" rel="noopener">
-<div class="area-image"><img src="assets/home/thrust-operator.jpg" alt="An ERCOT dispatcher monitoring network conditions at a grid control centre"></div><h3>Smart Grid</h3><p>Grid monitoring, voltage control and service restoration.</p></a>
-<a class="field chargers" title="Smart Cities" href="pages/research-details.html?category=smart-cities" target="_blank" rel="noopener">
-<div class="area-image"><img src="assets/home/thrust-street.jpg" alt="A row of public electric vehicle chargers along an urban street"></div><h3>Smart Cities</h3><p>Electric vehicles, buildings and data centre energy use.</p></a>
-<a class="field network" title="Computational Methods for Power System Operations and Planning" href="pages/research-details.html?category=power-system-methods" target="_blank" rel="noopener">
-<div class="area-image"><img src="assets/home/thrust-power-model.png" alt="European transmission network and generating capacity from the PyPSA-Eur model"></div><h3>Power System Computation</h3><p>Optimisation for grid operations, planning and electricity markets.</p></a></div></section>
-
-<section class="wrap space" id="team">
-<div class="ruled"><h2>Our Team</h2></div>
-<div class="people">
-<a class="director" target="_blank" rel="noopener" href="data/people/profile.html?id=faculty-zydong"><div><img loading="eager" width="1919" height="981" src="assets/slides/Prof-2.jpg" alt="Prof. DONG, Zhao Yang"></div>
-<small>Lab Director</small><h3>Professor Zhao Yang Dong</h3><p>Fellow of the Hong Kong Academy of Engineering</p></a>
-<div class="groups">
-<p role="status">Loading team members…</p>
-</div></div>
-<div class="allpeople"><a class="meet" href="pages/team.html">
-<svg viewBox="0 0 32 26" width="31" height="25" fill="currentColor" aria-hidden="true"><circle cx="16" cy="6" r="4.8"/><circle cx="5.7" cy="5.1" r="3.3"/><circle cx="26.3" cy="5.1" r="3.3"/><path d="M7 24v-3.2C7 16.1 11 13 16 13s9 3.1 9 7.8V24c0 .7-.5 1-1 1H8c-.5 0-1-.3-1-1M.6 17.3v-2.2c0-3 2.5-5 5.7-5 2.1 0 3.5.6 4.4 1.9a10.6 10.6 0 0 0-5.4 6H1.4c-.5 0-.8-.3-.8-.7m30.8 0v-2.2c0-3-2.5-5-5.7-5-2.1 0-3.5.6-4.4 1.9a10.6 10.6 0 0 1 5.4 6h3.9c.5 0 .8-.3.8-.7"/></svg>Meet Our Team</a></div>
-</section>
-
 <section id="about" class="campus" aria-labelledby="about-heading">
   <div class="campus-header"><div class="wrap">
     <h2 id="about-heading">About the Lab</h2>
@@ -113,7 +93,7 @@
   </div></div>
   <div class="wrap space">
     <div class="intro">
-      <p class="statement">Led by <a href="data/people/profile.html?id=faculty-zydong" target="_blank" rel="noopener">Professor Zhao Yang Dong</a>, the JC STEM Lab of Future Energy Systems is based in the Department of Electrical Engineering at City University of Hong Kong.</p>
+      <p class="statement">Led by <a href="data/people/profile.html?id=faculty-zydong">Professor Zhao Yang Dong</a>, the JC STEM Lab of Future Energy Systems is based in the Department of Electrical Engineering at City University of Hong Kong.</p>
       <p class="description">The Lab was established with support from The Hong Kong Jockey Club Charities Trust. We study how power systems can accommodate more renewable generation, keep electricity flowing through extreme weather and make better use of energy storage. Our researchers bring together power engineering, artificial intelligence, data science and energy economics.</p>
       <details class="more"><summary><span>More about the lab</span><span>Show less</span></summary>
         <p>Its four core research thrusts are renewable energy systems grid connection, smart grid, smart cities, and computational methods for power system operations and planning.</p>
@@ -121,8 +101,30 @@
         <p>The Lab has delivered research outputs for multiple government departments and enterprises. Through academic and industry collaboration, it seeks to translate research into practical solutions for energy system planning, operation and market design, contributing to urban energy conservation, cost reduction, reliability and efficiency.</p>
       </details>
     </div>
-    <div class="marks"><a href="https://www.cityu.edu.hk/" target="_blank" rel="noopener"><img src="assets/home/logo.png" width="1320" height="141" alt="City University of Hong Kong · JC STEM Lab of Future Energy Systems"></a></div>
+    <div class="marks"><a href="https://www.cityu.edu.hk/"><img src="assets/home/logo.png" width="1320" height="141" alt="City University of Hong Kong · JC STEM Lab of Future Energy Systems"></a></div>
   </div>
+</section>
+
+<section id="research" class="wrap areas space"><div class="ruled"><h2>Research Thrusts</h2></div>
+<div class="fields"><a class="field offshore" title="Renewable Energy Integration" href="pages/research-details.html?category=renewable-integration">
+<div class="area-image"><img src="assets/home/thrust-wind-platform.jpg" alt="Wind turbines and the offshore electrical substation that connects them to the grid"></div><h3>Renewable Energy Integration</h3><p>Solar and wind forecasting, grid support and energy storage.</p></a>
+<a class="field operator" title="Smart Grid" href="pages/research-details.html?category=smart-grid">
+<div class="area-image"><img src="assets/home/thrust-operator.jpg" alt="An ERCOT dispatcher monitoring network conditions at a grid control centre"></div><h3>Smart Grid</h3><p>Grid monitoring, voltage control and service restoration.</p></a>
+<a class="field chargers" title="Smart Cities" href="pages/research-details.html?category=smart-cities">
+<div class="area-image"><img src="assets/home/thrust-street.jpg" alt="A row of public electric vehicle chargers along an urban street"></div><h3>Smart Cities</h3><p>Electric vehicles, buildings and data centre energy use.</p></a>
+<a class="field network" title="Computational Methods for Power System Operations and Planning" href="pages/research-details.html?category=power-system-methods">
+<div class="area-image"><img src="assets/home/thrust-power-model.png" alt="European transmission network and generating capacity from the PyPSA-Eur model"></div><h3>Power System Computation</h3><p>Optimisation for grid operations, planning and electricity markets.</p></a></div></section>
+
+<section class="wrap space" id="team">
+<div class="ruled"><h2>Our Team</h2></div>
+<div class="people">
+<a class="director" href="data/people/profile.html?id=faculty-zydong"><div><img loading="eager" width="1919" height="981" src="assets/slides/Prof-2.jpg" alt="Prof. DONG, Zhao Yang"></div>
+<small>Lab Director</small><h3>Professor Zhao Yang Dong</h3><p>Fellow of the Hong Kong Academy of Engineering</p></a>
+<div class="groups">
+<p role="status">Loading team members…</p>
+</div></div>
+<div class="allpeople"><a class="meet" href="pages/team.html">
+<svg viewBox="0 0 32 26" width="31" height="25" fill="currentColor" aria-hidden="true"><circle cx="16" cy="6" r="4.8"/><circle cx="5.7" cy="5.1" r="3.3"/><circle cx="26.3" cy="5.1" r="3.3"/><path d="M7 24v-3.2C7 16.1 11 13 16 13s9 3.1 9 7.8V24c0 .7-.5 1-1 1H8c-.5 0-1-.3-1-1M.6 17.3v-2.2c0-3 2.5-5 5.7-5 2.1 0 3.5.6 4.4 1.9a10.6 10.6 0 0 0-5.4 6H1.4c-.5 0-.8-.3-.8-.7m30.8 0v-2.2c0-3-2.5-5-5.7-5-2.1 0-3.5.6-4.4 1.9a10.6 10.6 0 0 1 5.4 6h3.9c.5 0 .8-.3.8-.7"/></svg>Meet Our Team</a></div>
 </section>
 
 <section id="latest-news" class="wrap space">
@@ -134,10 +136,10 @@
 <section class="ink" id="publications"><div class="wrap space">
 <div class="ruled"><h2>Selected Publications</h2><a class="plain" href="https://scholar.google.com/citations?user=7FORgWsAAAAJ&amp;hl=en">Google Scholar</a></div>
 <div class="papers"><article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Smart Grid</em></div>
-<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TSG.2026.3676791" target="_blank" rel="noopener">Optimal Power Allocation Strategy for Hydrogen Production System of ALK-PEM Electrolyzer Considering Second-Level Response Characteristics</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Yumin Zhang, Nianshang Zhang, Xingquan Ji, Zhaoyang Dong, Xiaoming Dong, Fushuan Wen</p></details></div></article><article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Consumer Electronics</em></div>
-<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TCE.2026.3703813" target="_blank" rel="noopener">Meteorology-Driven Self-Correcting LLM Priors for Smart Grid Outage Prediction and Bayesian Fault-Chain Risk Analysis</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Tong Li, Zhao Yang Dong, Zuqing Zheng, Yuechuan Tao, Haoliang Li, Hongjun Gao, Zuliang Huang, Shuying Lai</p></details></div></article><article class="paper"><div class="journal"><time>2026</time><em lang="en">Applied Energy</em></div>
-<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1016/j.apenergy.2026.127371" target="_blank" rel="noopener">Energy optimization for data centers via carbon-aware multi-energy market coordination</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Dafeng Zhu, Sicheng Liu, Bo Yang, Haoran Deng, Yu Wu, Zhao Yang Dong</p></details></div></article><article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Smart Grid</em></div>
-<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TSG.2026.3725044" target="_blank" rel="noopener">Virtual Power Plants Bidding Strategy Using Shared Idle Capacity of Electric Vehicles Considering Participation Willingness and Default Risk</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Zuliang Huang, Zhao Yang Dong, Yuechuan Tao, Zuqing Zheng, Tianjing Wang, Shuying Lai, Yan Li, Hongjun Gao, Jing Qiu, Junhua Zhao</p></details></div></article></div>
+<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TSG.2026.3676791">Optimal Power Allocation Strategy for Hydrogen Production System of ALK-PEM Electrolyzer Considering Second-Level Response Characteristics</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Yumin Zhang, Nianshang Zhang, Xingquan Ji, Zhaoyang Dong, Xiaoming Dong, Fushuan Wen</p></details></div></article><article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Consumer Electronics</em></div>
+<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TCE.2026.3703813">Meteorology-Driven Self-Correcting LLM Priors for Smart Grid Outage Prediction and Bayesian Fault-Chain Risk Analysis</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Tong Li, Zhao Yang Dong, Zuqing Zheng, Yuechuan Tao, Haoliang Li, Hongjun Gao, Zuliang Huang, Shuying Lai</p></details></div></article><article class="paper"><div class="journal"><time>2026</time><em lang="en">Applied Energy</em></div>
+<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1016/j.apenergy.2026.127371">Energy optimization for data centers via carbon-aware multi-energy market coordination</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Dafeng Zhu, Sicheng Liu, Bo Yang, Haoran Deng, Yu Wu, Zhao Yang Dong</p></details></div></article><article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Smart Grid</em></div>
+<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TSG.2026.3725044">Virtual Power Plants Bidding Strategy Using Shared Idle Capacity of Electric Vehicles Considering Participation Willingness and Default Risk</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Zuliang Huang, Zhao Yang Dong, Yuechuan Tao, Zuqing Zheng, Tianjing Wang, Shuying Lai, Yan Li, Hongjun Gao, Jing Qiu, Junhua Zhao</p></details></div></article></div>
 </div></section>
 
 <section id="join-us" class="join" aria-labelledby="join-heading"><div class="wrap space"><div class="vacancy">
@@ -161,7 +163,7 @@
     <span>Postdoctoral Researcher</span>
   </a>
 </div>
-<p>For recruitment, research funding and project investment enquiries, please contact <a href="data/people/profile.html?id=lab-manager-shelley-liu" target="_blank" rel="noopener">Shelley Liu</a>.</p>
+<p>For recruitment, research funding and project investment enquiries, please contact <a href="data/people/profile.html?id=lab-manager-shelley-liu">Shelley Liu</a>.</p>
 <div class="join-contacts">
 <a class="plain" href="mailto:shelley.liu@cityu.edu.hk">shelley.liu@cityu.edu.hk</a>
 <a class="plain" href="tel:+85234427718">3442 7718</a>

@@ -90,7 +90,7 @@
         for (const link of nodes('figure button')) {
             link.onclick = () => {
                 if (!viewer.showModal) {
-                    window.open(link.dataset.src, '_blank', 'noopener');
+                    location.assign(link.dataset.src);
                     return;
                 }
                 preview.alt = link.querySelector('img')?.alt || link.querySelector('.details').textContent;

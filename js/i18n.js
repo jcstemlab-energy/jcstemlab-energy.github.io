@@ -160,16 +160,38 @@
         apply();
     }
 
+    // Profiles and archive pages share this toolbar but load different content scripts.
+    function bindMobileMenu() {
+        const toggle = document.querySelector('#main-nav .mobile-toggle');
+        const menu = document.querySelector('#main-nav .nav-menu');
+        if (!toggle || !menu) return;
+        const icon = toggle.querySelector('i');
+        function expand(open) {
+            menu.classList.toggle('active', open);
+            toggle.setAttribute('aria-expanded', String(open));
+            icon?.classList.toggle('fa-bars', !open);
+            icon?.classList.toggle('fa-times', open);
+        }
+        toggle.addEventListener('click', () => expand(!menu.classList.contains('active')));
+        menu.addEventListener('click', event => {
+            if (event.target.closest('a')) expand(false);
+        });
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && menu.classList.contains('active')) {
+                expand(false);
+                toggle.focus();
+            }
+        });
+    }
+
     function initialize() {
         const compact = document.querySelector('.bar.nav-container');
         const switcher = document.createElement('div');
-        switcher.className = compact ? 'languages' : 'language-switch';
+        switcher.className = 'language-switch';
         switcher.dataset.languageSwitch = '';
         switcher.setAttribute('role', 'group');
         switcher.setAttribute('aria-label', 'Language / 语言 / 語言');
-        const options = compact
-            ? [['en', 'EN', 'English'], ['zh-Hans', '简', '简体中文'], ['zh-Hant', '繁', '繁體中文']]
-            : [['zh-Hans', '简体', '简体中文'], ['en', 'EN', 'English'], ['zh-Hant', '繁體', '繁體中文']];
+        const options = [['zh-Hans', '简体', '简体中文'], ['en', 'EN', 'English'], ['zh-Hant', '繁體', '繁體中文']];
         for (const [code, label, description] of options) {
             const button = document.createElement('button');
             button.type = 'button';
@@ -191,6 +213,7 @@
         });
         // Directory cards and the home roster do not display biographies.
         if (compact) return;
+        bindMobileMenu();
         fetch(new URL('../data/team-members.json', scriptUrl)).then(response => {
             if (!response.ok) throw new Error('Translation source unavailable');
             return response.json();

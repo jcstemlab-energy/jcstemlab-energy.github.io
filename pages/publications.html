@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Publications | JC STEM Lab of Future Energy Systems</title>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="../js/i18n.css">
+    <link rel="stylesheet" href="../styles.css?v=blue-1">
+    <link rel="stylesheet" href="../js/i18n.css?v=blue-1">
     <script defer src="../js/i18n-content.js"></script>
-    <script defer src="../js/i18n.js"></script>
+    <script defer src="../js/i18n.js?v=blue-1"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -41,7 +41,7 @@
     <nav id="main-nav">
         <div class="container nav-container">
             <div class="nav-brand">
-                <a href="../index.html#about" class="logo-link">
+                <a href="../index.html" class="logo-link">
                     <img src="../assets/logo.png" alt="JC STEM Lab Logo" class="nav-logo-img">
                 </a>
             </div>
@@ -49,14 +49,14 @@
                 <ul class="nav-links">
                     <li><a href="../index.html#about">About</a></li>
                     <li><a href="../index.html#research">Research</a></li>
-                    <li><a href="team.html">Team</a></li>
+                    <li><a href="../index.html#team">Team</a></li>
                     <li><a href="../index.html#latest-news">News</a></li>
-                    <li><a href="../index.html#seminar">Seminars</a></li>
-                    <li><a href="publications.html" class="active">Publications</a></li>
-                    <li><a href="../index.html#location">Contact</a></li>
+                    <li><a href="../index.html#publications" class="active">Publications</a></li>
+                    <li><a href="../index.html#join-us">Join Us</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
                 </ul>
             </div>
-            <button class="mobile-toggle" aria-label="Toggle Navigation">
+            <button class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
                 <i class="fas fa-bars"></i>
             </button>
         </div>
@@ -65,7 +65,7 @@
     <main>
         <section class="publications-container">
             <h1 class="section-title">Publications</h1>
-            <p> Check Prof. Fang's <a href="https://scholars.cityu.edu.hk/en/persons/yuguang-fang(b2d78936-ab0a-4186-9f64-0f468013de23)/publications.html" target="_blank">CityU Scholars</a> to obtain the full list of publications.</p>
+            <p> Check Prof. Fang's <a href="https://scholars.cityu.edu.hk/en/persons/yuguang-fang(b2d78936-ab0a-4186-9f64-0f468013de23)/publications.html">CityU Scholars</a> to obtain the full list of publications.</p>
             
             <!-- Publications will be loaded dynamically by year -->
             <div id="publications-by-year">
@@ -80,7 +80,7 @@
         </div>
     </footer>
 
-    <script src="../script.js"></script>
+    <script src="../script.js?v=blue-1"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             // Load profile info
@@ -221,7 +221,6 @@
                         tagLink.href = tag.link;
                         tagLink.className = `tag ${tag.class}`;
                         tagLink.textContent = tag.text;
-                        tagLink.target = "_blank";
                         tagLink.rel = "noopener noreferrer";
                         tagsContainer.appendChild(tagLink);
                     } else {

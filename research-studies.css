@@ -1,28 +1,18 @@
 *{box-sizing:border-box}
-:root{--ink:#102b3a;--text:#2c414b;--dim:#52656d;--accent:#98364f;--rule:#d4dcdf;--sans:Inter, "Segoe UI", Arial, sans-serif}
+:root{--ink:var(--text-primary);--text:#334155;--dim:#475569;--accent:var(--primary);--rule:var(--border-color)}
 html{scroll-behavior:smooth;scroll-padding-top:26px}
-html:lang(zh-Hans){--sans:Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif}
-html:lang(zh-Hant){--sans:Inter, "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif}
 body,h1,h2,h3,p,figure{margin:0}
 body{font:1.0625rem/1.7 var(--sans);color:var(--text);background:#fff}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
 a:hover,button:hover{color:var(--accent)}
 button{cursor:pointer;border:0;background:none;color:inherit;font:inherit;padding:0}
 img{display:block;max-width:100%;height:auto}
-:focus-visible{outline:3px solid #2a98bc;outline-offset:4px}
-.wrap,.bar{width:min(85%,1220px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--primary);outline-offset:4px}
+.wrap{width:min(85%,1220px);margin-inline:auto}
 header{position:relative;z-index:2;background:white}
-.bar{width:min(90%,1390px);min-height:86px;display:flex;align-items:center;gap:clamp(24px,3.4vw,55px)}
-.brand{width:min(30.5vw,410px);margin-right:auto}
-.brand img{width:100%}
-nav,.translations{display:flex;align-items:center}
-nav{gap:clamp(17px,2vw,34px);font:500 15.5px/1.4 var(--sans);white-space:nowrap}
+nav{display:flex;align-items:center;line-height:1.4}
 nav a{color:var(--ink);text-decoration:none;padding:12px 0}
-nav .selected{font-weight:600;color:var(--accent);box-shadow:inset 0 -2px var(--accent)}
 .menu{display:none}
-.translations{gap:12px;font:500 15px/1.3 var(--sans);border-left:1px solid var(--rule);padding-left:25px}
-.translations button{padding:7px 0}
-.translations [aria-pressed=true]{font-weight:700;color:var(--accent)}
 .cover{position:relative;isolation:isolate;color:#fff;min-height:clamp(380px,32vw,550px);display:grid;align-items:center;background:#203340}
 .scene,.cover::after{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
 .scene{object-fit:cover;object-position:50% 49%}
@@ -52,7 +42,7 @@ figcaption{margin-top:15px;line-height:1.5;font-size:14.5px;color:var(--dim);tex
 .study figure{align-self:center}
 .reverse{grid-template-columns:44% 46%}
 .reverse .story{order:2}
-.cite{display:inline-block;color:var(--accent);margin-top:22px;font-weight:600;font-size:15.5px;text-decoration-color:#c798a4}
+.cite{display:inline-block;color:var(--accent);margin-top:22px;font-weight:600;font-size:15.5px;text-decoration-color:var(--primary-light)}
 .cite:hover{text-decoration-thickness:2px}
 .papers{padding-block:60px 75px}
 .papers h2{margin-bottom:33px}
@@ -77,29 +67,23 @@ html:not([lang=en]) h2{line-height:1.35;letter-spacing:0}
 html:not([lang=en]) .front p{max-width:18em;line-height:1.8;text-wrap:balance}
 html:not([lang=en]) .kicker,html:not([lang=en]) .back{font-size:15px;letter-spacing:.08em}
 @media(max-width:1150px){
-  .bar{min-height:74px;gap:20px}
-  nav{gap:16px;font-size:14.5px}
-  .translations{padding-left:16px;gap:10px}
   .wrap{width:88%}
   .study{grid-template-columns:43% 51%}
   body{font-size:1rem}
 }
-@media(max-width:1020px){
-  .bar{gap:22px;min-height:76px}
-  .brand{width:345px;max-width:53vw}
-  .menu{display:grid;place-items:center;width:34px;height:44px}
-  .translations{border:0;padding:0;gap:18px}
+@media(max-width:1140px){
+  .menu{display:grid;place-items:center}
   nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:8px 6% 20px;box-shadow:0 12px 12px #15232e1a;gap:0;font-size:16px}
   nav.open{display:grid}
   nav a{border-top:1px solid var(--rule)}
-  nav .selected{box-shadow:none}
+}
+@media(max-width:1020px){
   .scene{object-position:64% 49%}
   .cover{min-height:365px}
   .front p{max-width:24em}
   .study{grid-template-columns:45% 49%}
 }
 @media(max-width:780px){
-  .bar{width:91%;min-height:68px;gap:14px}
   .wrap{width:88%}
   .cover{min-height:360px}
   .front p{font-size:18px;max-width:23em}
@@ -118,11 +102,6 @@ html:not([lang=en]) .kicker,html:not([lang=en]) .back{font-size:15px;letter-spac
   .endlinks{flex-direction:column}
 }
 @media(max-width:580px){
-  .bar{gap:12px;min-height:64px;width:92%}
-  .brand{width:56%;max-width:265px}
-  .translations{gap:8px;font-size:14px}
-  .translations button{min-width:20px;min-height:42px}
-  .menu{width:26px}
   .front{padding:54px 0 80px}
   .front p{max-width:min(75%,17em);line-height:1.54;font-size:17px;text-wrap:pretty}
   .cover{min-height:360px}
@@ -146,7 +125,7 @@ html:not([lang=en]) .kicker,html:not([lang=en]) .back{font-size:15px;letter-spac
 .study figure{margin:0}
 .study{grid-template-columns:41.5% 51.2%}
 .study.reverse{grid-template-columns:49% 43%}
-.story a.cite{font-size:.9375rem;text-decoration-thickness:1px;color:#8a3348;line-height:1.5}
+.story a.cite{font-size:.9375rem;text-decoration-thickness:1px;color:var(--primary-dark);line-height:1.5}
 .photo{width:100%;display:block;cursor:zoom-in;background:white;padding:12px}
 .photo img{width:100%;height:auto;max-height:clamp(380px,34vw,510px);object-fit:contain}
 .photo:hover{outline:1px solid #c6d0d4}
@@ -156,7 +135,7 @@ html:not([lang=en]) .kicker,html:not([lang=en]) .back{font-size:15px;letter-spac
 .weather-study .provenance a:hover{color:white}
 .study figcaption{padding:14px 0 0;display:grid;gap:6px;border-top:1px solid var(--rule);margin:12px 0 0;font-size:.90625rem}
 .weather-study{background:#0a202e;color:#e1e9ed}
-.weather-study .kicker{color:#f4bc94}
+.weather-study .kicker{color:#bfdbfe}
 .weather-study h2{color:#fff}
 .weather-study figcaption{color:#c8d9df}
 .paper p strong{font-weight:600;color:var(--ink)}
@@ -184,7 +163,7 @@ html:not([lang=en]) .front p span:last-child{display:block}
 }
 .references{display:flex;gap:9px 21px;flex-wrap:wrap;margin-top:21px}
 .references .cite{margin:0}
-.weather-study .story .cite{color:#ffd2b3;text-decoration-color:#bf8c6b}
+.weather-study .story .cite{color:#bfdbfe;text-decoration-color:var(--primary-light)}
 .weather-study .story .cite:hover{color:white}
 .story .cite{text-underline-offset:4px}
 .story .cite:focus-visible,.story .cite:hover{text-decoration-color:currentColor}
@@ -215,7 +194,7 @@ html:not([lang=en]) .story h2{word-break:auto;line-break:strict}
 .paper h3 a{display:inline}
 .paper h3{font-size:1.2rem;line-height:1.45}
 .paper{grid-template-columns:10% 1fr}
-.paper:target{background:linear-gradient(to right,transparent,#faf5f4 15%,#faf5f4 75%,transparent)}
+.paper:target{background:linear-gradient(to right,transparent,#eff6ff 15%,#eff6ff 75%,transparent)}
 html:not([lang=en]) .front p{max-width:22em}
 .front p{text-wrap:balance}
 @media(max-width:780px){

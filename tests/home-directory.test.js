@@ -5,8 +5,8 @@ const read = file => fs.readFileSync(require('node:path').join(__dirname, '..', 
 const home = read('index.html');
 const team = read('pages/team.html');
 
-test('team and campus introduction come before news in the page and both menus', () => {
-    const sequence = ['research','team','about','latest-news','publications','join-us','contact'];
+test('About precedes Research and Team in the page and both navigation menus', () => {
+    const sequence = ['about','research','team','latest-news','publications','join-us','contact'];
     const ids = [...home.matchAll(/<(?:section|footer)\b[^>]*\bid="([^"]+)"/g)].map(m => m[1]);
     assert.deepEqual(ids.filter(id => sequence.includes(id)), sequence);
     assert.equal((home.match(/<section\b/g) || []).length, (home.match(/<\/section>/g) || []).length);
@@ -18,6 +18,35 @@ test('team and campus introduction come before news in the page and both menus',
             assert.deepEqual([...links.matchAll(/href="[^"]*#([\w-]+)"/g)].map(m=>m[1]),sequence);
         }
     }
+    const studyNav = read('pages/research-details.html').match(/<nav id="global"[^>]*>([\s\S]*?)<\/nav>/)[1];
+    assert.deepEqual([...studyNav.matchAll(/data-site="([^"]+)"/g)].map(m => m[1]), sequence);
+    for (const file of ['pages/all-news.html', 'pages/publications.html', 'data/people/profile.html']) {
+        const nav = read(file).match(/<ul class="nav-links">([\s\S]*?)<\/ul>/)[1];
+        assert.deepEqual([...nav.matchAll(/index\.html#([\w-]+)"/g)].map(m => m[1]), sequence, file);
+        assert.ok(read(file).includes('class="mobile-toggle"'), file);
+    }
+});
+
+test('ordinary links do not force new tabs in the markup or dynamically loaded content', () => {
+    const files = [
+        'index.html', 'pages/team.html', 'pages/research-details.html', 'pages/publications.html',
+        'pages/all-news.html', 'data/people/profile.html', 'data/profile-info.json',
+        'js/team-loader.js', 'js/profile-loader.js', 'js/research.js', 'js/home-news.js', 'script.js'
+    ];
+    const forcedTabs = files.filter(file => /['"]_blank['"]|window\.open\s*\(/i.test(read(file)));
+    assert.deepEqual(forcedTabs, []);
+});
+
+test('home, directory and details use the same Inter typeface and blue language control', () => {
+    const detail = read('pages/research-details.html');
+    for (const page of [home, team, detail, read('data/people/profile.html'), read('pages/all-news.html')]) {
+        assert.ok(page.includes('fonts.googleapis.com/css2?family=Inter:'));
+        assert.ok(page.includes('js/i18n.css'));
+    }
+    assert.ok(detail.includes('class="language-switch"'));
+    assert.match(read('js/i18n.js'), /switcher\.className = 'language-switch'/);
+    assert.match(read('assets/home/site.css'), /\.meet\s*\{[^}]*background:\s*var\(--primary\)/);
+    assert.match(read('research-studies.css'), /--accent:\s*var\(--primary\)/);
 });
 
 test('the team directory has a single fixed return control, not a link per group', () => {
