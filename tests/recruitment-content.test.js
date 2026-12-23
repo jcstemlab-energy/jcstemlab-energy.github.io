@@ -5,6 +5,23 @@ const test = require('node:test');
 const { createTranslator } = require('../js/i18n.js');
 const content = require('../js/i18n-content.js');
 
+test('the featured opening precedes the four roles and links to the trilingual RA notice', () => {
+    const match = joinSection.match(/<a class="join-highlight" href="pages\/ra\.html">([\s\S]*?)<\/a>/);
+    assert.ok(match && match.index < joinSection.indexOf('class="join-opportunities"'));
+    const topic = fs.readFileSync(path.join(__dirname, '../pages/ra.html'), 'utf8')
+        .match(/<p class="focus">([^<]+)<\/p>/)[1];
+    for (const [en, cn, hk] of [
+        ['Now hiring', '正在招聘', '正在招聘'],
+        ['Research Assistant · Multiple positions', '研究助理（RA） · 多名', '研究助理（RA） · 多名'],
+        [topic, '电力电子变流器先进控制与新能源并网技术', '電力電子變流器先進控制與新能源併網技術'],
+        ['View job details', '查看招聘启事', '查看招聘啟事']
+    ]) {
+        assert.ok(match[1].includes('>' + en + '<'), en);
+        assert.equal(translate(en, 'zh-Hans'), cn);
+        assert.equal(translate(en, 'zh-Hant'), hk);
+    }
+});
+
 const homepage = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
 const joinSection = homepage.match(/<section id="join-us"[^>]*>([\s\S]*?)<\/section>/)[1];
 const { translate } = createTranslator(content);
