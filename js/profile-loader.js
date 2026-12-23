@@ -59,7 +59,7 @@ function loadMemberProfile() {
     }
     
     // 加载团队数据
-    fetch('../../data/team-members.json?v=bai26fall')
+    fetch('../../data/team-members.json?v=lab-heading')
         .then(response => response.json())
         .then(data => {
             const member = findMemberById(data, memberId);

@@ -10,7 +10,7 @@
     const anchors = {
         'Lab Director': 'director',
         'Faculty': 'faculty',
-        'Lab Manager': 'lab-manager',
+        'Lab manager': 'lab-manager',
         'Postdoctoral Researchers': 'postdocs',
         'Current PhD Students': 'phd',
         'Current MPhil Students': 'mphil',
@@ -104,7 +104,7 @@
 
     async function load() {
         try {
-            const response = await fetch(new URL('data/team-members.json?v=bai26fall', root));
+            const response = await fetch(new URL('data/team-members.json?v=lab-heading', root));
             if (!response.ok) throw Error(response.status);
             const {categories} = await response.json();
             const groups = categories.flatMap(c => c.subcategories)

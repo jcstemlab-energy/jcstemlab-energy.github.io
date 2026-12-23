@@ -15,7 +15,7 @@ function membersIn(subcategoryName) {
 }
 
 test('Shelley Liu is listed once in the supervisor section immediately after Faculty', () => {
-    const heading = 'Lab Manager';
+    const heading = 'Lab manager';
     const groups = meetOurTeam.subcategories;
     const faculty = groups.findIndex(group => group.name === 'Faculty');
     assert.ok(faculty >= 0);
