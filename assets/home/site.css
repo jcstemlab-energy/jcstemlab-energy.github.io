@@ -261,9 +261,6 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
 
 .hero{background:#071f37}
 .landscape{position:absolute;inset:0;z-index:-1;transition:opacity .5s;pointer-events:none;background-repeat:no-repeat}
-.farm{background-color:#071f37;background-image:linear-gradient(90deg,#071f37 0%,#071f37 22%,rgba(7,31,55,.88) 36%,rgba(5,29,53,.60) 52%,rgba(2,23,43,.04) 82%),linear-gradient(0deg,#02162f94,transparent 29%),url(wind-pv.jpg);background-position:0 0,0 0,100% 19%;background-size:100% 100%,100% 100%,78% auto}
-.hero:has(#plant:checked) .plant{background-color:#071f37;background-image:linear-gradient(90deg,#061d34fa,#072443cf 34%,#061f3991 54%,#011f390a 88%),linear-gradient(0deg,#02152e99,transparent 36%),url(solar-storage.jpg);background-position:center,center,60% 44%;background-size:cover}
-.hero:has(#plant:checked) .farm{opacity:0}
 .mast{min-height:clamp(512px,41.6vw,720px);padding-block:66px 88px}
 .aff{gap:17px;letter-spacing:.13em}
 .aff img{display:block;object-fit:cover;object-position:left center;aspect-ratio:1.69;width:clamp(60px,5.35vw,85px);height:auto;flex:none}
@@ -279,12 +276,10 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
 .meet:lang(zh){letter-spacing:.025em}
 .meet svg{flex:none;width:1.32em;height:auto}
 @media(max-width:1170px){
-.farm{background-size:100% 100%,100% 100%,auto 123%;background-position:0 0,0 0,100% 23%}
 .title h1{font-size:5.45vw}
 }
 @media(max-width:1000px){
 .mast{min-height:470px}.title h1{font-size:6.05vw}.title h1:lang(zh){font-size:5.9vw}
-.farm{background-size:100% 100%,100% 100%,auto 118%}
 .fields{gap:38px 27px}.area-image{aspect-ratio:1.8}
 }
 @media(max-width:740px){
@@ -293,9 +288,6 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
 .title h1:lang(zh){font-size:clamp(1.7rem,8.65vw,3.5rem)}
 .aff{gap:12px;letter-spacing:.08em;font-size:.8rem}
 .aff img{width:52px}
-.farm,.hero:has(#plant:checked) .plant{background-size:100% 100%,100% 100%,auto 78%;background-position:0 0,0 0,95% 100%}
-.farm{background-image:linear-gradient(180deg,#071f37 8%,#071f37 22%,#071f37ec 31%,#071f37a6 51%,#071f371a 76%,#071f37a6),linear-gradient(90deg,#071f3773,transparent 89%),url(wind-pv.jpg)}
-.hero:has(#plant:checked) .plant{background-image:linear-gradient(180deg,#071f37 8%,#071f37 22%,#071f37ea 32%,#071f378f 59%,#071f3722 78%,#071f37d9),linear-gradient(90deg,#071f3773,transparent 89%),url(solar-storage.jpg);background-position:center,center,54% 100%}
 .places{bottom:14px;gap:22px}
 .places label{font-size:.875rem;gap:9px}
 .places label:before{width:16px}.places label:has(:checked):before{width:27px}
@@ -345,33 +337,51 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
 @media(max-width:830px){.members{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 25px}.ruled h2{min-width:0;overflow-wrap:anywhere}}
 @media(max-width:670px){.team-heading{display:block;padding:30px 0}.pick{margin-top:20px}.pick select{width:100%}.group{padding-top:16px}.group .ruled{flex-wrap:wrap;justify-content:space-between;gap:12px}.group .ruled:after{display:none}.group h2{font-size:1.47rem;max-width:100%}.members{grid-template-columns:1fr}.members .person:not(.pending),#lab-manager .person{display:grid;grid-template-columns:min(31%,150px) 1fr;gap:18px;align-items:start}.bio{padding:0}.bio h3{margin-bottom:7px}.bio p{line-height:1.52;margin-bottom:5px}.addresses{padding-top:5px}.directory #director .person{display:flex;align-items:flex-start;gap:18px}.directory #director .photo{width:55%;max-width:190px}.directory #director .bio h3{font-size:1.4rem}.directory #lab-manager h3{font-size:1.2rem}#director .addresses,#lab-manager .addresses{padding-top:11px}#director p,#lab-manager p{font-size:1rem}.group+.group{margin-top:24px}}
 .person .photo{z-index:1}
-@media(min-width:1171px){
-.farm{background-image:linear-gradient(90deg,#071f37 0%,#071f37 28%,rgba(7,31,55,.87) 39%,rgba(5,29,53,.58) 54%,rgba(2,23,43,.025) 83%),linear-gradient(0deg,#02162fac,transparent 27%),url(wind-pv.jpg);background-position:0 0,0 0,100% 13%;background-size:100% 100%,100% 100%,72% auto}
-}
-@media(min-width:590px) and (max-width:740px){
-.farm{background-size:100% 100%,100% 100%,max(100%,670px) auto;background-position:0 0,0 0,100% 100%}
-}
 @media(max-width:420px){.directory .bio{min-width:0}.person p{overflow-wrap:anywhere}}
 /* Illustrative daily power profiles, not telemetry. */
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(to top,#031b33c7,rgba(4,26,48,.52) 23%,rgba(6,28,49,.34) 59%,transparent 87%);mask-image:linear-gradient(to right,transparent 18%,#000 61%)}
+.hero-film{inset:0 -3px 0 19%;overflow:hidden;z-index:-3;background:#294760 url(wind-pv.jpg) center 37%/cover}
+.hero-film>*{position:absolute;inset:0;width:100%;height:100%}
+.hero-film video{object-fit:cover;object-position:55% 22%;transform-origin:37% 21%;transform:scale(1.23);filter:blur(1.1px) contrast(.94) saturate(.86)}
+.hero-film .night{opacity:0;background:linear-gradient(rgba(15,52,100,.75),rgba(39,76,121,.52) 36%,rgba(33,70,112,.35) 80%,rgba(28,57,100,.42))}
+.hero-film .sunset{opacity:0;background:radial-gradient(ellipse 62% 73% at 66% 15%,#ffbd7f9e,transparent 95%)}
+.hero-film .grain{inset:-192px;width:calc(100% + 384px);height:calc(100% + 384px);opacity:.066;mix-blend-mode:overlay}
+.veil{z-index:-2;background:linear-gradient(90deg,#071f37 19%,rgba(7,31,55,.90) 32%,rgba(5,29,53,.54) 51%,rgba(2,23,43,.04) 78%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(0deg,#041c34a0,rgba(4,26,48,.5) 28%,rgba(4,26,48,.27) 63%,transparent 87%);mask-image:linear-gradient(to right,transparent 25%,#000 62%)}
+.power-cursor{display:none;position:absolute;top:0;bottom:0;width:1px;background:linear-gradient(#fff0,#fff9 15%,#fff7 95%,#fff0)}
+.power-cursor::before{content:attr(data-time);position:absolute;top:-16px;font:600 12px var(--sans);color:#fff;letter-spacing:.045em;text-shadow:0 1px 3px #001933;transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.power-cursor i{position:absolute;border-radius:50%;width:8px;height:8px;transform:translate(-50%,-50%);background:currentColor;box-shadow:0 0 0 4px color-mix(in srgb,currentColor 21%,transparent),0 0 8px currentColor;border:1px solid #fff}
+.power-cursor i:first-child{color:var(--wind)}
+.power-cursor i:nth-child(2){color:var(--solar)}
+.playing .power-cursor{display:block}
+.playing .full-day{opacity:.58}
+@media(min-width:741px){
+ .hero .title h1{font-size:min(4.64vw,4.37rem);letter-spacing:-.04em}
+ .hero .title h1:lang(zh){letter-spacing:0}
+ .hero .daily{width:42.2%;bottom:1rem}
+ .hero .plot{height:clamp(215px,18.4vw,315px)}
+}
+@media(max-width:740px){
+ .hero-film{inset:26% 0 0}
+ .hero-film video{object-position:min(-2px,calc(59% + 20vw)) 50%;transform:scale(1.012);transform-origin:center;filter:blur(.75px) contrast(.95) saturate(.89)}
+ .veil{background:linear-gradient(180deg,#071f37 26%,rgba(7,31,55,.32) 36%,transparent 55%),linear-gradient(90deg,#071f37c2,rgba(7,31,55,.51) 48%,transparent 85%)}
+ .hero .mast{gap:65px;padding-top:32px}
+ .hero::after{mask-image:none;background:linear-gradient(0deg,#02162ca0,rgba(3,21,41,.46) 38%,transparent 60%)}
+}
+@media(max-width:370px){.hero-film video{object-position:calc(59% + 26vw) 50%}}
 .daily{--wind:#fff;--solar:rgb(230 243 255 / 81%);--storage:rgb(255 255 255 / 87%);position:absolute;right:0;bottom:1.55rem;width:45.4%;isolation:isolate;color:#fff}
-.tint .daily{--wind:#c4d7eb;--solar:#cacf86}
+.tint .daily{--wind:#c1dff4;--solar:#f1e07c;--storage:#fff}
 .profile{pointer-events:none}
 .plot{position:relative;height:clamp(244px,22.8vw,374px)}
-.chart{display:block;overflow:visible;width:100%;height:100%}
+.chart{display:block;overflow:visible;width:100%;height:100%;filter:drop-shadow(0 1px 1.4px #00183577)}
 .chart path{vector-effect:non-scaling-stroke}
-@media(min-width:741px){.hero:has(#plant:checked)::after{background:linear-gradient(to top,#031b33bd,rgba(4,26,48,.49) 44%,transparent 88%)}}
 .guide,.zero{fill:none;stroke:#fff;stroke-width:1;opacity:.18}
 .zero{opacity:.32}
-.trace,.clear-sky{fill:none;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;transition:opacity .32s,stroke-width .32s;filter:drop-shadow(0 1px 2px #051b32a6)}
+.trace,.clear-sky{fill:none;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;transition:opacity .32s,stroke-width .32s}
 .clear-sky{stroke:var(--solar);stroke-width:1.15;opacity:.53;stroke-dasharray:2.5 4}
 .trace-wind{stroke:var(--wind);opacity:.79}
 .trace-solar{stroke:var(--solar);opacity:.94}
 .trace-storage{stroke:var(--storage);opacity:.73;stroke-dasharray:6 5;stroke-width:1.65}
 .battery-fill{fill:var(--storage);opacity:.095}
-.weather{position:absolute;width:clamp(18px,1.65vw,26px);transform:translateX(-50%);stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 2px #051b32aa)}
-.breeze{left:18.2%;bottom:77%;stroke:var(--wind);opacity:.8}
-.cloud{left:52%;bottom:92.2%;stroke:var(--solar);opacity:.98}
 .daily:has(#solar:checked) .trace-wind,.daily:has(#plant:checked) .trace-wind{opacity:.58}
 .daily:has(#solar:checked) .trace-solar,.daily:has(#plant:checked) .trace-storage{opacity:1;stroke-width:2.45}
 .daily:has(#plant:checked) .trace-solar{opacity:.68}
@@ -410,7 +420,6 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
  .daily figcaption{margin-top:3px}
  .plot{height:clamp(192px,46vw,260px)}
  .quantity{font-size:.83rem}.hours{font-size:.75rem}
- .hero::after{mask-image:none;background:linear-gradient(to top,#02162cbe,rgba(3,21,41,.53) 26%,rgba(3,21,41,.27) 44%,transparent 59%)}
 }
 @media(max-width:400px){.daily .places{gap:14px}.daily .places label{font-size:.82rem}.daily .quantity{font-size:.8rem}}
 @media(max-width:355px){.daily .places{gap:12px}.daily .places label{gap:5px;font-size:.8rem}.daily figcaption{gap:4px}.daily .quantity{font-size:.75rem}.daily .places label:before{width:17px}}
@@ -419,7 +428,6 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
  .trace-storage{stroke-width:2.05}
  .daily:has(#solar:checked) .trace-solar,.daily:has(#plant:checked) .trace-storage{stroke-width:2.9}
 }
-@media(min-width:1590px){.daily{width:42.5%}}
 @media(max-width:368px),(min-width:741px) and (max-width:914px){
  .daily .quantity{position:absolute;width:1px;height:1px;clip-path:inset(100%);overflow:hidden}
  .daily .places{width:100%;justify-content:space-between}
