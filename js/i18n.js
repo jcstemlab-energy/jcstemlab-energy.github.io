@@ -226,7 +226,7 @@
         // Directory cards and the home roster do not display biographies.
         if (compact) return;
         bindMobileMenu();
-        fetch(new URL('../data/team-members.json', scriptUrl)).then(response => {
+        fetch(new URL('../data/team-members.json?v=duanjuntao', scriptUrl)).then(response => {
             if (!response.ok) throw new Error('Translation source unavailable');
             return response.json();
         }).then(data => { translator.registerProfiles(data); apply(); }).catch(error => console.warn(error.message));

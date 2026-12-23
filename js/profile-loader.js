@@ -29,7 +29,7 @@ function loadMemberProfile() {
     }
     
     // 加载团队数据
-    fetch('../../data/team-members.json?v=mengxiangyu')
+    fetch('../../data/team-members.json?v=duanjuntao')
         .then(response => response.json())
         .then(data => {
             const member = findMemberById(data, memberId);

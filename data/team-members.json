@@ -1262,9 +1262,12 @@
                 }
               ],
               "interests": [
-                "Robust Optimization in Renewable Power System"
+                "Robust Optimization in Renewable Power System",
+                "Coordinated Operation of Data Centers and Power Grids",
+                "Electric Vehicle Charging Scheduling",
+                "Learning to Optimize (L2O) for AI Data Centers"
               ],
-              "biography": "Mr. DUAN Juntao received the B.Eng. and M.Eng. degrees from the School of Artificial Intelligence and Automation, Huazhong University of Science and Technology, Wuhan, China, in 2022 and 2025, respectively. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering at the City University of Hong Kong.",
+              "biography": "Mr. Juntao DUAN received the B.Eng. and M.Eng. degrees from the School of Artificial Intelligence and Automation, Huazhong University of Science and Technology, Wuhan, China, in 2022 and 2025, respectively. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong, where he conducts research at the JC STEM Lab of Future Energy Systems under the supervision of Prof. Zhao Yang Dong. He has published eight papers in international journals and conference proceedings, including three as first author. He also serves as a reviewer for several international journals, including the European Journal of Operational Research and IEEE Transactions on Industry Applications.\n\nHis research focuses on the optimal operation of power systems with renewable energy integration, with particular emphasis on learning-based approaches to the coordinated operation of data centers and power grids, as well as electric vehicle charging scheduling. He is currently particularly interested in developing learning-to-optimize (L2O) frameworks to enhance the operational efficiency of AI data centers.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",

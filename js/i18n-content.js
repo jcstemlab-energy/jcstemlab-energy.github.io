@@ -530,6 +530,9 @@
             ['New Power System', '新型电力系统', '新型電力系統'],
             ['Energy Economy', '能源经济', '能源經濟'],
             ['Robust Optimization in Renewable Power System', '可再生能源电力系统的鲁棒优化', '可再生能源電力系統的穩健優化'],
+            ['Coordinated Operation of Data Centers and Power Grids', '数据中心与电网协同运行', '數據中心與電網協同運行'],
+            ['Electric Vehicle Charging Scheduling', '电动汽车充电调度', '電動汽車充電調度'],
+            ['Learning to Optimize (L2O) for AI Data Centers', '面向人工智能数据中心的学习优化（L2O）', '面向人工智能數據中心的學習優化（L2O）'],
             ['Distribution system state estimation', '配电系统状态估计', '配電系統狀態估計'],
             ['Wind power prediction', '风电预测', '風電預測'],
             ['Machine learning', '机器学习', '機器學習'],
@@ -763,9 +766,9 @@
                 'zh-Hant': ['周宇傑先生 於2025年取得上海電力大學電氣工程及其自動化理學學士學位，研究重點為電力系統與綠色能源。目前在香港城市大學電機工程學系攻讀博士學位。他已在核心期刊及國際會議發表4篇論文（其中3篇為第一作者），並有2項第一發明人專利獲受理，研究涵蓋「雙碳」能源經濟、電力系統運行及配電網監測。', '研究興趣包括電力系統韌性優化、新型電力系統及能源經濟。']
             },
             'phd26-duanjuntao': {
-                fingerprint: '2ef4605d',
-                'zh-Hans': ['段钧韬先生 分别于2022年和2025年取得中国武汉华中科技大学人工智能与自动化学院工学学士及硕士学位，目前在香港城市大学电机工程学系攻读博士学位。'],
-                'zh-Hant': ['段鈞韜先生 分別於2022年和2025年取得中國武漢華中科技大學人工智能與自動化學院工學學士及碩士學位，目前在香港城市大學電機工程學系攻讀博士學位。']
+                fingerprint: 'c49097f4',
+                'zh-Hans': ["段钧韬分别于2022年和2025年在中国武汉华中科技大学人工智能与自动化学院获得工学学士和工学硕士学位。他现于香港城市大学电机工程学系攻读博士学位，在董朝阳教授指导下于赛马会未来能源系统创科实验室开展研究。他已在国际期刊和会议论文集上发表论文 8 篇，其中 3 篇为第一作者论文。他还担任《European Journal of Operational Research》和《IEEE Transactions on Industry Applications》等国际期刊的审稿人。","他的研究聚焦于可再生能源并网条件下的电力系统优化运行，重点探索如何利用机器学习方法协调数据中心与电网的运行，以及优化电动汽车充电调度。目前，他尤其关注学习优化（Learning to Optimize，L2O）框架的开发，旨在提升人工智能数据中心的运行效率。"],
+                'zh-Hant': ["段鈞韜分別於2022年和2025年在中國武漢華中科技大學人工智能與自動化學院取得工學學士及工學碩士學位。他現於香港城市大學電機工程學系攻讀博士學位，在董朝陽教授指導下於賽馬會未來能源系統創科實驗室開展研究。他已在國際期刊及會議論文集發表論文 8 篇，其中 3 篇為第一作者論文。他亦擔任《European Journal of Operational Research》及《IEEE Transactions on Industry Applications》等國際期刊的審稿人。","他的研究聚焦於可再生能源併網條件下的電力系統優化運行，重點探索如何利用機器學習方法協調數據中心與電網的運行，以及優化電動汽車充電調度。目前，他尤其關注學習優化（Learning to Optimize，L2O）框架的開發，旨在提升人工智能數據中心的運行效率。"]
             },
             'phd26-hujiaxiang': {
                 fingerprint: '903bda4a',
