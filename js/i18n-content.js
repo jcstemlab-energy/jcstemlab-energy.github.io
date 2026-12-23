@@ -82,6 +82,7 @@
             // Confirmed spellings for member names; preserve the supplied form of address.
             // Names without a confirmed translation remain in English.
             ['Prof. YUAN, Liang', '袁亮教授', '袁亮教授'],
+            ['Prof. WANG, Jian', '王健教授', '王健教授'],
             ['Dr. MENG, Xiangyu', '孟祥宇博士', '孟祥宇博士'],
             ['Prof. DONG, Zhao Yang', '董朝阳教授', '董朝陽教授'],
             ['Prof. JIANG, Chaoqiang', '江朝强教授', '江朝強教授'],
@@ -611,8 +612,8 @@
             },
             'faculty-wangjian': {
                 fingerprint: 'e34ad0e8',
-                'zh-Hans': ["Jian Wang 教授现任香港城市大学能源及环境学院副教授，带领动态电化学能源过程（DEEP）研究团队。他主要研究可持续的电、热与化学能转换及储存技术，涵盖燃料电池、电解槽和电池。","他已发表 SCI 期刊论文逾 120 篇，总引用次数超过 10,000 次，h 指数为 51。他以通讯作者身份发表论文的期刊包括 Nature Catalysis、Nature Communications、Energy & Environmental Science、Chem、Advanced Materials、Advanced Energy Materials、ACS Energy Letters 和 Applied Energy。","他以项目协调人或负责人身份主持了 20 多项竞争性科研项目，包括国家自然科学基金青年科学基金项目（B 类）及香港研究资助局青年学者协作研究金项目。他曾获 2025 年 iCANX 青年科学家奖及 2026 年日内瓦国际发明展金奖。"],
-                'zh-Hant': ["Jian Wang 教授現任香港城市大學能源及環境學院副教授，帶領動態電化學能源過程（DEEP）研究團隊。他主要研究可持續的電、熱與化學能轉換及儲存技術，涵蓋燃料電池、電解槽和電池。","他已發表 SCI 期刊論文逾 120 篇，總引用次數超過 10,000 次，h 指數為 51。他以通訊作者身分發表論文的期刊包括 Nature Catalysis、Nature Communications、Energy & Environmental Science、Chem、Advanced Materials、Advanced Energy Materials、ACS Energy Letters 和 Applied Energy。","他以項目統籌人或負責人身分主持了 20 多項競爭性科研項目，包括國家自然科學基金青年科學基金項目（B 類）及香港研究資助局青年學者協作研究金項目。他曾獲 2025 年 iCANX 青年科學家獎及 2026 年日內瓦國際發明展金獎。"]
+                'zh-Hans': ["王健教授现任香港城市大学能源及环境学院副教授，带领动态电化学能源过程（DEEP）研究团队。他主要研究可持续的电、热与化学能转换及储存技术，涵盖燃料电池、电解槽和电池。","他已发表 SCI 期刊论文逾 120 篇，总引用次数超过 10,000 次，h 指数为 51。他以通讯作者身份发表论文的期刊包括 Nature Catalysis、Nature Communications、Energy & Environmental Science、Chem、Advanced Materials、Advanced Energy Materials、ACS Energy Letters 和 Applied Energy。","他以项目协调人或负责人身份主持了 20 多项竞争性科研项目，包括国家自然科学基金青年科学基金项目（B 类）及香港研究资助局青年学者协作研究金项目。他曾获 2025 年 iCANX 青年科学家奖及 2026 年日内瓦国际发明展金奖。"],
+                'zh-Hant': ["王健教授現任香港城市大學能源及環境學院副教授，帶領動態電化學能源過程（DEEP）研究團隊。他主要研究可持續的電、熱與化學能轉換及儲存技術，涵蓋燃料電池、電解槽和電池。","他已發表 SCI 期刊論文逾 120 篇，總引用次數超過 10,000 次，h 指數為 51。他以通訊作者身分發表論文的期刊包括 Nature Catalysis、Nature Communications、Energy & Environmental Science、Chem、Advanced Materials、Advanced Energy Materials、ACS Energy Letters 和 Applied Energy。","他以項目統籌人或負責人身分主持了 20 多項競爭性科研項目，包括國家自然科學基金青年科學基金項目（B 類）及香港研究資助局青年學者協作研究金項目。他曾獲 2025 年 iCANX 青年科學家獎及 2026 年日內瓦國際發明展金獎。"]
             },
             'phd25-wangjialiang': {
                 fingerprint: 'd7261ecc',

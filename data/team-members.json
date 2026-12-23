@@ -209,7 +209,7 @@
                 { "text": "School of Energy and Environment, City University of Hong Kong", "highlighted": false }
               ],
               "avatar": "data/people/wangjian.jpg",
-              "avatarPending": true,
+              "avatarPosition": "center top",
               "socialLinks": [
                 { "type": "envelope", "url": "mailto:jian.wang@cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
                 { "type": "google-scholar", "url": "https://scholar.google.com.hk/citations?user=x5G8KKYAAAAJ&hl=en", "icon": "fas fa-graduation-cap", "title": "Google Scholar" },

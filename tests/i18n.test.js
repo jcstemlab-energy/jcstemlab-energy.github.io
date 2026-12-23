@@ -50,7 +50,7 @@ test('confirmed member names switch in Chinese and pending names stay in English
     assert.equal(members.length, 44);
     const pendingNames = new Set([
         'postdoc-yuk-sum-wong', 'postdoc-qianlin-zhao', 'postdoc-boxin-liu', 'postdoc-zhongjie-mi',
-        'mphil-wanghaozhe', 'faculty-wangjian', 'phd25-zhaoyue', 'phd25-wangjialiang'
+        'mphil-wanghaozhe', 'phd25-zhaoyue', 'phd25-wangjialiang'
     ]);
     for (const member of members) {
         assert.equal(translate(member.title, 'en'), member.title);
@@ -75,6 +75,7 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
         ['Dr. JIA, Yubin', '贾玉斌博士', '賈玉斌博士'],
         ['Dr. DAI, Peipei', '代培培博士', '代培培博士'],
         ['Prof. YUAN, Liang', '袁亮教授', '袁亮教授'],
+        ['Prof. WANG, Jian', '王健教授', '王健教授'],
         ['Dr. MENG, Xiangyu', '孟祥宇博士', '孟祥宇博士'],
         ['Mr. DUAN, Zehao', '段泽浩先生', '段澤浩先生'],
         ['Mr. ZHANG, Tao', '张涛先生', '張濤先生'],

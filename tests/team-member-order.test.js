@@ -106,7 +106,7 @@ test('new profiles use their listed appointments and show only supplied portrait
     const all = meetOurTeam.subcategories.flatMap(group => group.members);
     for (const [id, group, position, pending = false] of [
         ['faculty-yuanliang', 'Faculty', 'Associate Professor'],
-        ['faculty-wangjian', 'Faculty', 'Associate Professor', true],
+        ['faculty-wangjian', 'Faculty', 'Associate Professor'],
         ['postdoc-qianlin-zhao', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['postdoc-xiangyu-meng', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow', true],
         ['postdoc-boxin-liu', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
