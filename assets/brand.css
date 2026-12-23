@@ -11,6 +11,10 @@
   --cube-blue: #1996d3;
   --navy-rule: rgb(23 40 95 / 21%);
 }
+/* Only shorten pointer feedback; keep the original timing on touch screens. */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :root { --hover-scale: .5; }
+}
 ::selection{color:white;background:var(--lab)}
 header .bar nav a,header .bar #menu a,header .bar .language-switch button{color:var(--lab)}
 header .bar nav a:is(.selected,[aria-current=page]),header .bar :is(nav,#menu) a:is(:hover,:focus-visible){color:var(--city)}
@@ -34,7 +38,7 @@ header .bar .language-switch button[aria-pressed=true]{
 #about .slide-tools .stop[aria-current=true],#about .slide-tools button:hover,
 #about .note :is(a,.expand):is(:hover,:focus-visible){color:var(--city)}
 #about .slide-tools .stop:is([aria-current=true],:hover):before{background:currentColor}
-#research .sg .slip:before{color:rgb(23 40 95 / 34%);transition:color .32s}
+#research .sg .slip:before{color:rgb(23 40 95 / 34%);transition:color calc(.32s * var(--hover-scale, 1))}
 #research .sg.shown .slip:before,#research .sg .toggle[aria-pressed=true]{color:var(--city)}
 #research .sg .slip p,.nbody p,#team .director-portrait p{color:var(--secondary)}
 #team .director-portrait small,#team .wind-row[open] summary :is(strong,.fan),

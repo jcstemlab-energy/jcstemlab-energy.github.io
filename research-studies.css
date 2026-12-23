@@ -245,7 +245,7 @@ h1,h2,.spread h3{font-family:var(--serif);font-weight:600;letter-spacing:-.025em
 .spread .pair{display:grid;grid-template-columns:1.14fr 1fr;gap:clamp(28px,4vw,70px);margin:2.2rem 0 1.7rem}
 .spread h3{display:flex;gap:.6em;font-size:clamp(19px,1.84vw,28px);align-items:center;margin:0 0 .55em;line-height:1.2}
 .spread h3 i{font:inherit;color:#616d92;font-variant-numeric:lining-nums;border-right:1px solid #99a0b9;padding-right:.6em}
-.plate{width:100%;background:white;height:clamp(320px,36vw,516px);padding:4% 4% 14px;display:flex;flex-direction:column;cursor:zoom-in;align-items:center;gap:10px;transition:box-shadow .28s}
+.plate{width:100%;background:white;height:clamp(320px,36vw,516px);padding:4% 4% 14px;display:flex;flex-direction:column;cursor:zoom-in;align-items:center;gap:10px;transition:box-shadow calc(.28s * var(--hover-scale, 1))}
 .plate:hover{box-shadow:0 5px 22px #17285f13}
 .plate .feeder,.plate img{width:100%;min-height:0;flex:1;object-fit:contain;color:#17285f}
 .plate .battery,.plate .key,.plate .subnet{fill:#cc103c}

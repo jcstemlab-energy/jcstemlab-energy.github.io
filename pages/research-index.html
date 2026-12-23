@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Research Areas Index | JC STEM Lab of Future Energy Systems</title>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
-    <link rel="stylesheet" href="../styles.css?v=lab-v5">
+    <link rel="stylesheet" href="../styles.css?v=lab-v5-hover">
     <link rel="stylesheet" href="../js/i18n.css?v=lab-v5">
     <script defer src="../js/i18n-content.js?v=lab-v5"></script>
     <script defer src="../js/i18n.js?v=lab-v5"></script>
@@ -45,7 +45,7 @@
             border-radius: 12px;
             padding: 30px;
             box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            transition: all 0.3s ease;
+            transition: all calc(0.3s * var(--hover-scale, 1)) ease;
             text-align: center;
             border-left: 5px solid var(--primary-color);
         }
@@ -82,7 +82,7 @@
             text-decoration: none;
             border-radius: 6px;
             font-weight: 500;
-            transition: background 0.3s ease;
+            transition: background calc(0.3s * var(--hover-scale, 1)) ease;
         }
 
         .research-area-card a:hover {
@@ -104,7 +104,7 @@
             padding: 12px 24px;
             background: var(--background-color);
             border-radius: 8px;
-            transition: all 0.3s ease;
+            transition: all calc(0.3s * var(--hover-scale, 1)) ease;
             box-shadow: 0 2px 8px rgba(0,0,0,0.1);
         }
 
@@ -141,7 +141,7 @@
         .card-wireless a:hover,
         .card-ai a:hover { background: var(--primary-2, #3B82F6); }
     </style>
-  <link rel="stylesheet" href="../assets/brand.css?v=lab-v5">
+  <link rel="stylesheet" href="../assets/brand.css?v=lab-v5-hover">
 </head>
 <body>
     <nav id="main-nav">

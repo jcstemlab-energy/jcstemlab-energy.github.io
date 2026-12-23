@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JC STEM Lab of Future Energy Systems - Video Player</title>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
-    <link rel="stylesheet" href="../styles.css?v=lab-v5">
+    <link rel="stylesheet" href="../styles.css?v=lab-v5-hover">
     <link rel="stylesheet" href="../js/i18n.css?v=lab-v5">
     <script defer src="../js/i18n-content.js?v=lab-v5"></script>
     <script defer src="../js/i18n.js?v=lab-v5"></script>
@@ -72,7 +72,7 @@
             cursor: pointer;
             font-size: 1rem;
             font-weight: 500;
-            transition: all 0.3s ease;
+            transition: all calc(0.3s * var(--hover-scale, 1)) ease;
             z-index: 1000;
             backdrop-filter: blur(10px);
         }
@@ -129,7 +129,7 @@
             }
         }
     </style>
-  <link rel="stylesheet" href="../assets/brand.css?v=lab-v5">
+  <link rel="stylesheet" href="../assets/brand.css?v=lab-v5-hover">
 </head>
 <body>
     <div class="video-player-container">
