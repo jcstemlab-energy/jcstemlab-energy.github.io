@@ -2,8 +2,11 @@
 (() => {
     'use strict';
     const directory = document.getElementById('directory');
-    const target = directory || document.querySelector('#team .groups');
+    const target = directory || document.querySelector('#team .wind-index');
     if (!target) return;
+    const drawing = target.querySelector('.silk');
+    const template = document.getElementById('group-template');
+    const pinPositions = [.64, .37, .22, .25, .47, .73, .84];
 
     const root = new URL('../', document.currentScript.src);
     const picker = document.getElementById('choice');
@@ -78,17 +81,21 @@
         return article;
     }
 
-    function groupView(group) {
+    function groupView(group, index) {
         const id = anchors[group.name] || group.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
         if (!directory) {
-            const details = node('details', 'roster');
-            const names = node('div');
+            const details = template.content.firstElementChild.cloneNode(true);
+            details.style.setProperty('--ratio', pinPositions[index] ?? .5);
+            details.querySelector('strong').textContent = group.name;
+            const names = details.querySelector('.members');
             for (const member of group.members) {
-                const name = link(profile(member), member.title);
+                const shortName = member.title.replace(/^(?:Dr|Prof|Mr|Ms)\. /, '')
+                    .replace(/^([A-Z]+), (.*)$/, (_, last, first) =>
+                        first + ' ' + last[0] + last.slice(1).toLowerCase());
+                const name = link(profile(member), shortName);
                 name.id = 'member-' + member.id;
                 names.append(name);
             }
-            details.append(node('summary', '', group.name), names);
             return details;
         }
         const section = node('section', 'group');
@@ -110,7 +117,13 @@
             const groups = categories.flatMap(c => c.subcategories)
                 .filter(g => g.members.length && (directory || g.name !== 'Lab Director'));
             if (!groups.length) throw Error('No members');
-            target.replaceChildren(...groups.map(groupView));
+            const views = groups.map(groupView);
+            if (drawing) views.unshift(drawing);
+            target.replaceChildren(...views);
+            if (!directory) {
+                target.dispatchEvent(new Event('roster-ready'));
+                return;
+            }
             if (picker) {
                 picker.onchange = () => {
                     if (picker.value) location.hash = picker.value;

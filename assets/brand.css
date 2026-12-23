@@ -1,0 +1,82 @@
+@font-face{font-family:"Source Serif 4";font-weight:600;font-display:swap;src:url(fonts/sourceserif4.woff2) format("woff2")}
+@font-face{font-family:"Source Sans 3";font-weight:400 700;font-display:swap;src:url(fonts/sourcesans3.woff2) format("woff2")}
+/* JC STEM Lab wordmark, CityUHK web links and hover, cube accents for diagrams. */
+:root {
+  --lab: #17285f;
+  --city: #cc103c;
+  --city-hover: #9f0d43;
+  --copy: #272727;
+  --secondary: #494949;
+  --solar-yellow: #fcd63b;
+  --cube-blue: #1996d3;
+  --navy-rule: rgb(23 40 95 / 21%);
+}
+::selection{color:white;background:var(--lab)}
+header .bar nav a,header .bar #menu a,header .bar .language-switch button{color:var(--lab)}
+header .bar nav a:is(.selected,[aria-current=page]),header .bar :is(nav,#menu) a:is(:hover,:focus-visible){color:var(--city)}
+@media(min-width:1151px){
+  header .bar nav a:is(.selected,[aria-current=page]){box-shadow:inset 0 -2px currentColor}
+}
+header .bar .language-switch{border:0;background:transparent}
+header .bar .language-switch button:is(:hover,:focus-visible){background:none;color:var(--city-hover)}
+header .bar .language-switch button[aria-pressed=true]{
+  color:var(--city)!important;background:transparent!important;border-radius:0;
+  box-shadow:inset 0 -2px var(--city)!important
+}
+.hero .title h1:lang(en),.hero .title p{color:#fff}
+.hero .daily{--wind:color-mix(in srgb,var(--cube-blue) 45%,white);--solar:var(--solar-yellow);--storage:white}
+.hero .actions a::before{background:white}
+.hero-film .sunset{background:radial-gradient(ellipse 62% 73% at 66% 15%,rgb(252 214 59 / 19%),transparent 95%)}
+#about .note .date,#latest-news time,#publications time,.spread .chapter,.spread h3 i{color:var(--city)}
+#about .note .statement,#about .essay p,.call>p,.desk p,.spread .intro{color:var(--copy)}
+#about .note .statement a,#about .note .expand,#about .slide-tools button{color:var(--lab)}
+#about .slide-tools .stop:before{background:rgb(23 40 95 / 42%)}
+#about .slide-tools .stop[aria-current=true],#about .slide-tools button:hover,
+#about .note :is(a,.expand):is(:hover,:focus-visible){color:var(--city)}
+#about .slide-tools .stop:is([aria-current=true],:hover):before{background:currentColor}
+#research .sg .slip:before{color:rgb(23 40 95 / 34%);transition:color .32s}
+#research .sg.shown .slip:before,#research .sg .toggle[aria-pressed=true]{color:var(--city)}
+#research .sg .slip p,.nbody p,#team .director-portrait p{color:var(--secondary)}
+#team .director-portrait small,#team .wind-row[open] summary :is(strong,.fan),
+#team .wind-row summary:is(:hover,:focus-visible) :is(strong,.fan){color:var(--city)}
+#team .director-portrait:is(:hover,:focus-visible) h3,#latest-news .story>button:hover h3,
+#publications .paper h3 a:is(:hover,:focus-visible),#publications .by summary:hover,
+#publications .paper:focus-within .pen-tip,#publications .paper:hover .pen-tip,
+.notice:hover .opening-link,.pathway:is(:hover,:focus-visible) h3,.desk .join-contacts a:hover,
+a.section-return:hover,#directory .person h3 a:hover,
+.recruitment article a:hover,.spread .byline a:hover{color:var(--city-hover)}
+#team .to-team,footer#contact{background:var(--lab);color:white}
+#team .gather .wave{stroke:currentColor}
+#team .to-team:is(:hover,:focus-visible),.topmark:hover{background:var(--city-hover)}
+#publications .paper h3,#publications .journal em,#publications .paper .pen-tip{color:var(--lab)}
+#publications .by summary,#publications .by summary span,#publications .by p{color:var(--secondary)}
+.notice .opening-status{color:var(--city);border-color:currentColor}
+#join-us .desk{border-color:var(--navy-rule)}
+#contact .contacts h3{color:#fff}
+body.recruitment article :is(p,li),.person p,.spread figcaption{color:var(--copy)}
+.plate .pv{fill:var(--cube-blue)}
+.plate .legend b:nth-of-type(2){color:var(--cube-blue)}
+.plate .legend b:nth-of-type(3){color:var(--secondary)}
+.plate:hover .details{color:var(--city-hover)}
+#main-nav .nav-links a, #main-nav .language-switch button, .language-switch-floating button {color:var(--lab)}
+#main-nav .nav-links a:is(:hover,:focus-visible,.active) {color:var(--city)}
+#main-nav .language-switch {background:none;border:0}
+#main-nav .language-switch button[aria-pressed=true],
+.language-switch-floating button[aria-pressed=true] {
+  background:none;
+  color:var(--city);
+  border-radius:0;
+  box-shadow:inset 0 -2px currentColor;
+}
+.profile-wrapper h1,.profile-wrapper h2,#main-nav ~ main h1,.video-info h1 {
+  font-family:"Source Serif 4","Songti SC","Microsoft JhengHei",serif;
+  font-weight:600;
+}
+#main-nav ~ footer {background:var(--lab)}
+#main-nav ~ footer p {color:white}
+.seminar-container .seminar-gallery {display:flex;flex-wrap:wrap;gap:24px}
+.seminar-container .seminar-gallery img {margin:0;max-width:100%;height:auto}
+@media(max-width:640px){
+  .seminar-container .seminar-gallery {gap:20px}
+  .seminar-container .seminar-gallery img {width:100%}
+}

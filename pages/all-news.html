@@ -1,106 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>All News | JC STEM Lab of Future Energy Systems</title>
-    <link rel="icon" type="image/png" href="/assets/favicon.png">
-    <link rel="stylesheet" href="../styles.css?v=blue-1">
-    <link rel="stylesheet" href="../js/i18n.css?v=recruitment">
-    <script defer src="../js/i18n-content.js?v=recruitment"></script>
-    <script defer src="../js/i18n.js?v=blue-2"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All news</title>
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../assets/home/site.css?v=lab-v5">
+  <link rel="stylesheet" href="../js/i18n.css?v=lab-v5">
+  <script defer src="../js/i18n-content.js?v=lab-v5"></script>
+  <script defer src="../js/i18n.js?v=lab-v5"></script>
+  <script defer src="../js/home-news.js?v=lab-v5"></script>
+  <link rel="stylesheet" href="../assets/home/secondary.css?v=lab-v5">
+  <link rel="stylesheet" href="../assets/brand.css?v=lab-v5">
 </head>
-<body>
-    <header>
-        <div class="container">
-            <a class="section-return" href="../index.html#latest-news">Back to Latest News</a>
-            <div class="header-content">
-                <div class="profile-info">
-                    <!-- Profile info will be loaded from JSON -->
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <nav id="main-nav">
-        <div class="container nav-container">
-            <div class="nav-brand">
-                <a href="../index.html" class="logo-link">
-                    <img src="../assets/logo.png" alt="JC STEM Lab Logo" class="nav-logo-img">
-                </a>
-            </div>
-            <div class="nav-menu">
-                <ul class="nav-links">
-                    <li><a href="../index.html#about">About</a></li>
-                    <li><a href="../index.html#research">Research</a></li>
-                    <li><a href="../index.html#team">Team</a></li>
-                    <li><a href="../index.html#latest-news" class="active">News</a></li>
-                    <li><a href="../index.html#publications">Publications</a></li>
-                    <li><a href="../index.html#join-us">Join Us</a></li>
-                    <li><a href="../index.html#contact">Contact</a></li>
-                </ul>
-            </div>
-            <button class="mobile-toggle" aria-label="Toggle Navigation" aria-expanded="false">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
+<body id="top" class="news-archive">
+<header>
+  <div class="bar wrap nav-container">
+    <a class="identity" href="../index.html"><img src="../assets/home/logo.png" alt="JC STEM Lab of Future Energy Systems"></a>
+    <nav>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#team">Team</a>
+      <a href="../index.html#latest-news" aria-current="page">News</a>
+      <a href="../index.html#publications">Publications</a>
+      <a href="../index.html#join-us">Join Us</a>
+      <a href="../index.html#contact">Contact</a>
     </nav>
+    <button type="button" popovertarget="menu" class="hamb mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    <div popover id="menu" onclick="this.hidePopover()">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#team">Team</a>
+      <a href="../index.html#latest-news" aria-current="page">News</a>
+      <a href="../index.html#publications">Publications</a>
+      <a href="../index.html#join-us">Join Us</a>
+      <a href="../index.html#contact">Contact</a>
+    </div>
+  </div>
+</header>
+<main class="wrap"><a class="section-return" href="../index.html#latest-news">Back to news</a><div class="archive" id="latest-news"><h1>All news</h1><div class="newsgrid"></div></div></main>
 
-    <main>
-        <section id="all-news" class="section">
-            <div class="container">
-                <h2 class="section-title">All News & Updates</h2>
-                <div id="all-news-container" class="news-list">
-                    <!-- News items will be dynamically loaded here from news.json -->
-                </div>
-                <div class="back-to-home">
-                    <a href="../index.html#latest-news" class="btn btn-primary"><i class="fas fa-arrow-left"></i> Back to Latest News</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; <span id="copyright-year"></span> JC STEM Lab of Smart City. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script>
-        // Set copyright year
-        document.getElementById('copyright-year').textContent = new Date().getFullYear();
-        
-        // Mobile navigation horizontal scroll handling
-        document.addEventListener('DOMContentLoaded', function() {
-            const navLinks = document.querySelector('.nav-links');
-            if (navLinks) {
-                // Check if scrollable
-                const checkScrollable = () => {
-                    const isScrollable = navLinks.scrollWidth > navLinks.clientWidth;
-                    document.querySelector('nav .container').classList.toggle('has-scroll', isScrollable);
-                };
-                
-                // Check on load and resize
-                checkScrollable();
-                window.addEventListener('resize', checkScrollable);
-                
-                // Scroll to active link
-                const activeLink = navLinks.querySelector('a.active');
-                if (activeLink) {
-                    const activeLi = activeLink.closest('li');
-                    if (activeLi) {
-                        setTimeout(() => {
-                            // Center the active link
-                            const scrollPos = activeLi.offsetLeft - (navLinks.clientWidth / 2) + (activeLi.offsetWidth / 2);
-                            navLinks.scrollLeft = Math.max(0, scrollPos);
-                        }, 100);
-                    }
-                }
-            }
-        });
-    </script>
-    <script src="../script.js?v=blue-1"></script>
 </body>
-</html> 
+</html>

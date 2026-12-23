@@ -5,12 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JC STEM Lab of Future Energy Systems - Video Player</title>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
-    <link rel="stylesheet" href="../styles.css?v=blue-1">
-    <link rel="stylesheet" href="../js/i18n.css?v=recruitment">
-    <script defer src="../js/i18n-content.js?v=recruitment"></script>
-    <script defer src="../js/i18n.js?v=blue-2"></script>
+    <link rel="stylesheet" href="../styles.css?v=lab-v5">
+    <link rel="stylesheet" href="../js/i18n.css?v=lab-v5">
+    <script defer src="../js/i18n-content.js?v=lab-v5"></script>
+    <script defer src="../js/i18n.js?v=lab-v5"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         .video-player-container {
             background: #000;
@@ -21,7 +20,7 @@
             align-items: center;
             padding: 20px;
         }
-        
+
         .video-wrapper {
             position: relative;
             width: 100%;
@@ -31,13 +30,13 @@
             overflow: hidden;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
         }
-        
-        .video-wrapper video {
+
+        .video-wrapper video:not([hidden]) {
             width: 100%;
             height: auto;
             display: block;
         }
-        
+
         .video-controls {
             position: absolute;
             bottom: 0;
@@ -47,25 +46,25 @@
             padding: 20px;
             color: white;
         }
-        
+
         .video-title {
             font-size: 1.5rem;
             font-weight: 600;
             margin-bottom: 10px;
             color: white;
         }
-        
+
         .video-description {
             font-size: 1rem;
             opacity: 0.9;
             margin-bottom: 15px;
         }
-        
+
         .back-button {
             position: fixed;
             top: 20px;
             left: 20px;
-            background: rgba(29, 78, 216, 0.88);
+            background: var(--lab);
             color: white;
             border: none;
             padding: 12px 20px;
@@ -77,29 +76,29 @@
             z-index: 1000;
             backdrop-filter: blur(10px);
         }
-        
+
         .back-button:hover {
-            background: rgba(29, 78, 216, 1);
+            background: var(--city-hover);
             transform: translateY(-2px);
             box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
         }
-        
+
         .back-button i {
             margin-right: 8px;
         }
-        
+
         .video-info {
             text-align: center;
             margin-top: 20px;
             color: white;
         }
-        
+
         .video-info h1 {
             font-size: 2rem;
             margin-bottom: 10px;
             color: white;
         }
-        
+
         .video-info p {
             font-size: 1.1rem;
             opacity: 0.8;
@@ -107,43 +106,42 @@
             margin: 0 auto;
             line-height: 1.6;
         }
-        
+
         @media (max-width: 768px) {
             .video-player-container {
                 padding: 10px;
             }
-            
+
             .back-button {
                 top: 10px;
                 left: 10px;
                 padding: 10px 12px;
                 font-size: 0.9rem;
             }
-            
+
             .video-info h1 {
                 font-size: 1.5rem;
             }
-            
+
             .video-info p {
                 font-size: 1rem;
                 padding: 0 10px;
             }
         }
     </style>
+  <link rel="stylesheet" href="../assets/brand.css?v=lab-v5">
 </head>
 <body>
     <div class="video-player-container">
         <a class="back-button" href="../index.html#about"><i class="fas fa-arrow-left"></i> Back to About</a>
-        
+
         <div class="video-info">
             <h1>JC STEM Lab Inauguration Ceremony</h1>
         </div>
-        
+
         <div class="video-wrapper">
-            <video id="main-video" controls autoplay>
-                <source src="../assets/JCLab-OpenCeremony.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
+            <video id="main-video" controls preload="metadata" src="../assets/JCLab-OpenCeremony.mp4" hidden></video>
+            <img id="ceremony-cover" src="../assets/home/logo.png" alt="JC STEM Lab of Future Energy Systems" style="max-width:100%;padding:5%;background:white">
         </div>
     </div>
 
@@ -151,14 +149,18 @@
         function goBack() {
             location.assign(document.querySelector('.back-button').href);
         }
-        
+
         // Handle video events
         document.addEventListener('DOMContentLoaded', function() {
             const video = document.getElementById('main-video');
-            
-            // Auto-focus on video for better user experience
-            video.focus();
-            
+
+            function showRecording() {
+                document.getElementById('ceremony-cover').hidden = true;
+                video.hidden = false;
+            }
+            if (video.readyState >= 1) showRecording();
+            else video.addEventListener('loadedmetadata', showRecording, {once:true});
+
             // Handle keyboard shortcuts
             document.addEventListener('keydown', function(e) {
                 switch(e.key) {
@@ -166,6 +168,7 @@
                         goBack();
                         break;
                     case ' ':
+                        if (video.hidden || e.target.closest('button, a, video')) return;
                         e.preventDefault();
                         if (video.paused) {
                             video.play();
@@ -175,17 +178,8 @@
                         break;
                 }
             });
-            
-            // Handle video end
-            video.addEventListener('ended', function() {
-                // Optional: Show replay button or return to home
-                setTimeout(() => {
-                    if (confirm('Video ended. Would you like to return to the home page?')) {
-                        goBack();
-                    }
-                }, 1000);
-            });
+
         });
     </script>
 </body>
-</html> 
+</html>

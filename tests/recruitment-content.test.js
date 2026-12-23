@@ -6,8 +6,8 @@ const { createTranslator } = require('../js/i18n.js');
 const content = require('../js/i18n-content.js');
 
 test('the featured opening precedes the four roles and links to the trilingual RA notice', () => {
-    const match = joinSection.match(/<a class="join-highlight" href="pages\/ra\.html">([\s\S]*?)<\/a>/);
-    assert.ok(match && match.index < joinSection.indexOf('class="join-opportunities"'));
+    const match = joinSection.match(/<a class="notice" href="pages\/ra\.html">([\s\S]*?)<\/a>/);
+    assert.ok(match && match.index < joinSection.indexOf('class="paths"'));
     const topic = fs.readFileSync(path.join(__dirname, '../pages/ra.html'), 'utf8')
         .match(/<p class="focus">([^<]+)<\/p>/)[1];
     for (const [en, cn, hk] of [
@@ -23,7 +23,7 @@ test('the featured opening precedes the four roles and links to the trilingual R
 });
 
 const homepage = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-const joinSection = homepage.match(/<section id="join-us"[^>]*>([\s\S]*?)<\/section>/)[1];
+const joinSection = homepage.match(/<section\b[^>]*id="join-us"[^>]*>([\s\S]*?)<\/section>/)[1];
 const { translate } = createTranslator(content);
 
 test('Join the Lab has four distinct role enquiries in the requested order and in all three languages', () => {
@@ -33,7 +33,7 @@ test('Join the Lab has four distinct role enquiries in the requested order and i
         ['RA', 'Research Assistant', '研究助理', '研究助理'],
         ['Postdoc', 'Postdoctoral Researcher', '博士后研究员', '博士後研究員']
     ];
-    const cards = [...joinSection.matchAll(/<a class="join-opportunity" href="([^"]+)">([\s\S]*?)<\/a>/g)];
+    const cards = [...joinSection.matchAll(/<a class="pathway" href="([^"]+)">([\s\S]*?)<\/a>/g)];
     assert.equal(cards.length, roles.length);
     cards.forEach(([, href, card], index) => {
         const [role, english, simplified, traditional] = roles[index];

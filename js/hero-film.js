@@ -44,7 +44,7 @@
         const frame = Math.floor(video.currentTime * 25);
         if (!video.videoWidth || frame === lastFrame || !video.duration) return;
         lastFrame = frame;
-        const fraction = video.currentTime / video.duration;
+        const fraction = hero.demoTime ?? (video.currentTime / video.duration);
         const hour = fraction * 24;
         const minutes = Math.round(hour * 60);
         cursor.dataset.time = pad(Math.floor(minutes / 60)) + ':' + pad(minutes % 60);

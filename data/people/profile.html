@@ -5,12 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Member Profile | JC STEM Lab of Future Energy Systems</title>
     <link rel="icon" type="image/png" href="../../assets/favicon.png">
-    <link rel="stylesheet" href="../../styles.css?v=blue-1">
-    <link rel="stylesheet" href="../../js/i18n.css?v=recruitment">
-    <script defer src="../../js/i18n-content.js?v=lab-heading"></script>
-    <script defer src="../../js/i18n.js?v=lab-heading"></script>
+    <link rel="stylesheet" href="../../styles.css?v=lab-v5">
+    <link rel="stylesheet" href="../../js/i18n.css?v=lab-v5">
+    <script defer src="../../js/i18n-content.js?v=lab-v5"></script>
+    <script defer src="../../js/i18n.js?v=lab-v5"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         body {
             padding-top: 80px;
@@ -227,7 +226,7 @@
             0% { transform: rotate(0deg); }
             100% { transform: rotate(360deg); }
         }
-        
+
         .error-message {
             text-align: center;
             padding: 3rem 1.5rem;
@@ -265,6 +264,7 @@
             }
         }
     </style>
+  <link rel="stylesheet" href="../../assets/brand.css?v=lab-v5">
 </head>
 <body>
     <nav id="main-nav">
@@ -297,7 +297,7 @@
             <div class="loading-spinner"></div>
             <p style="color: var(--text-secondary);">Loading profile...</p>
         </div>
-        
+
         <div class="profile-wrapper" id="profile-content" style="display: none;">
             <!-- Content will be loaded dynamically -->
         </div>
@@ -308,15 +308,15 @@
             <div class="footer-brand">
                 <h3>JC STEM Lab of Future Energy Systems</h3>
             </div>
-            <p class="copyright">&copy; <span id="copyright-year"></span> JC STEM Lab of Future Energy System. All rights reserved.</p>
+            <p class="copyright">&copy; <span id="copyright-year"></span> JC STEM Lab of Future Energy Systems</p>
         </div>
     </footer>
 
-    <script src="../../js/profile-loader.js?v=lab-heading"></script>
+    <script src="../../js/profile-loader.js?v=lab-v5"></script>
     <script>
         // Set copyright year
         document.getElementById('copyright-year').textContent = new Date().getFullYear();
-        
+
         // Helper function to process Chinese text
         function processChinese(text) {
             if (!text) return text;
@@ -324,4 +324,4 @@
         }
     </script>
 </body>
-</html> 
+</html>

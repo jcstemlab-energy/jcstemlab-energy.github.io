@@ -54,7 +54,7 @@ function loadMemberProfile() {
     const memberId = getMemberIdFromUrl();
     
     if (!memberId) {
-        showError('No member ID specified. Please return to homepage.');
+        showError('Profile not found');
         return;
     }
     
@@ -67,12 +67,12 @@ function loadMemberProfile() {
             if (member) {
                 renderMemberProfile(member);
             } else {
-                showError(`Member with ID "${memberId}" not found.`);
+                showError('Profile not found');
             }
         })
         .catch(error => {
             console.error('Error loading team data:', error);
-            showError('Failed to load member data. Please try again later.');
+            showError('Profile unavailable');
         });
 }
 
@@ -278,15 +278,12 @@ function showError(message) {
     const contentContainer = document.getElementById('profile-content');
     contentContainer.style.display = 'block';
     
-    contentContainer.innerHTML = `
-        <div class="error-message">
-            <h2>Error</h2>
-            <p>${message}</p>
-            <p style="margin-top: 1.5rem;">
-                <a href="../../index.html" class="btn btn-primary">
-                    <i class="fas fa-home"></i> Back to Homepage
-                </a>
-            </p>
-        </div>
-    `;
+    const status = document.createElement('p');
+    status.setAttribute('role', 'status');
+    status.textContent = message;
+    const directory = document.createElement('a');
+    directory.className = 'section-return';
+    directory.href = '../../pages/team.html';
+    directory.textContent = 'Back to the team directory';
+    contentContainer.replaceChildren(status, directory);
 }

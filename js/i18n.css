@@ -1,13 +1,13 @@
 /* Shared by the home page, directory, research articles and member profiles. */
 :root {
-    --primary: #2563eb;
-    --primary-light: #60a5fa;
-    --primary-dark: #1e40af;
-    --primary-rgb: 37, 99, 235;
-    --text-primary: #1e293b;
-    --text-secondary: #64748b;
-    --border-color: #e2e8f0;
-    --sans: Inter, "Segoe UI", Arial, sans-serif;
+    --primary: #17285f;
+    --primary-light: #1996d3;
+    --primary-dark: #17285f;
+    --primary-rgb:23,40,95;
+    --text-primary: #272727;
+    --text-secondary: #494949;
+    --border-color: #e8eaef;
+    --sans: "Source Sans 3", "Segoe UI", Arial, sans-serif;
     font-family: var(--sans);
 }
 header .container > .section-return { margin-top: 6.5rem; }
@@ -27,8 +27,8 @@ a.section-return {
 }
 a.section-return::before { content: '←'; font-size: 1.25em; }
 a.section-return:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 4px; }
-:root:lang(zh-Hans) { --sans: Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
-:root:lang(zh-Hant) { --sans: Inter, "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif; }
+:root:lang(zh-Hans) { --sans: "Source Sans 3", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+:root:lang(zh-Hant) { --sans: "Source Sans 3", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif; }
 
 .language-switch {
     display: inline-flex;
@@ -58,7 +58,7 @@ a.section-return:is(:hover, :focus-visible) { text-decoration: underline; text-u
     white-space: nowrap;
 }
 
-.language-switch button:hover { background: #eff6ff; color: var(--primary-dark); }
+.language-switch button:hover { background: #f6f6f9; color: var(--primary-dark); }
 .language-switch button[aria-pressed="true"] { background: var(--primary); color: #fff; }
 .language-switch button:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
 .language-switch-floating { position: fixed; top: 12px; right: 12px; z-index: 1100; }

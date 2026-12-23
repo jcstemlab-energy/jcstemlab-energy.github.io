@@ -82,13 +82,18 @@
         return card;
     }
 
-    fetch('data/news.json').then(response => {
-        if (!response.ok) throw Error(response.status);
-        return response.json();
-    }).then(items => grid.replaceChildren(...items.slice(0, 3).map(story)))
+    const all = document.body.classList.contains('news-archive');
+    const source = new URL('../data/news.json', document.currentScript.src);
+    function load() {
+        return fetch(source).then(response => {
+            if (!response.ok) throw Error(response.status);
+            return response.json();
+        }).then(items => grid.replaceChildren(...(all ? items : items.slice(0, 3)).map(story)))
         .catch(() => {
-            const archive = node('a', 'plain', 'All news');
-            archive.href = 'pages/all-news.html';
-            grid.replaceChildren(archive);
+            const retry = node('button', 'plain', 'Reload news');
+            retry.onclick = load;
+            grid.replaceChildren(retry);
         });
+    }
+    load();
 })();

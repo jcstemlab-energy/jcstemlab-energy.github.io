@@ -25,7 +25,7 @@ test('smart grid and smart cities are separate research thrusts', () => {
 });
 
 test('research cards have four distinct destinations and four matching topic explanations each', () => {
-    const cards = [...researchSection.matchAll(/<a class="field [\w-]+"[^>]*href="pages\/research-details\.html\?category=([\w-]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+    const cards = [...researchSection.matchAll(/<a href="pages\/research-details\.html\?category=([\w-]+)"[^>]*>([\s\S]*?)<\/a>/g)];
     assert.equal(cards.length, 4, 'all four links must be present without JavaScript');
     assert.doesNotMatch(researchSection, /<template/);
     Object.entries(research).forEach(([name, area], i) => {
@@ -33,7 +33,7 @@ test('research cards have four distinct destinations and four matching topic exp
         assert.equal(slug, area.slug);
         const heading = body.match(/<h3>([^<]+)<\/h3>/)[1];
         assert.equal(heading, ['Renewable Energy Integration', 'Smart Grid', 'Smart Cities', 'Power System Computation'][i]);
-        const photo = body.match(/<img src="([^"]+)" alt="([^"]+)"/);
+        const photo = body.match(/<img [^>]*src="([^"]+)" alt="([^"]+)"/);
         assert.ok(photo && fs.existsSync(path.join(projectRoot, photo[1])), name);
         assert.match(body, /<p>[^<]+<\/p>/);
     });
@@ -62,7 +62,7 @@ test('the detail template links back to the research section and uses the energy
 
 test('visitor statistics and reveal animations never gate the research cards', () => {
     assert.match(indexHtml.match(/<script[^>]+id="clstr_globe"[^>]*>/)[0], /\basync\b/);
-    assert.doesNotMatch(researchSection, /hidden|data-reveal|opacity:0/);
+    assert.doesNotMatch(researchSection, /\shidden\b|data-reveal|opacity:0/);
     assert.doesNotMatch(indexHtml, /src="script\.js/);
 });
 
@@ -79,7 +79,8 @@ test('about section lists the same four research thrusts in order', () => {
 
 test('About displays CityU and the lab, with the funding logo only in its own section', () => {
     assert.match(aboutSection, /<h2 id="about-heading">About the Lab<\/h2>/);
-    assert.ok(aboutSection.indexOf('class="marks"') > aboutSection.indexOf('</details>'));
+    assert.ok(aboutSection.includes('class="expand"'));
+    assert.ok(aboutSection.indexOf('class="marks"') > aboutSection.lastIndexOf('</button>'));
     assert.match(aboutSection, /src="assets\/home\/logo.png"[^>]*alt="City University of Hong Kong · JC STEM Lab of Future Energy Systems"/);
     assert.doesNotMatch(aboutSection, /Funded by|sponsor\/JC\.png/);
     assert.ok(fs.existsSync(path.join(projectRoot, 'assets/sponsor/cityu-logo.svg')));

@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <title>Seminar Details | JC STEM Lab of Future Energy Systems</title>
-    <link rel="stylesheet" href="../styles.css?v=blue-1">
-    <link rel="stylesheet" href="../js/i18n.css?v=recruitment">
-    <script defer src="../js/i18n-content.js?v=recruitment"></script>
-    <script defer src="../js/i18n.js?v=blue-2"></script>
+    <link rel="stylesheet" href="../styles.css?v=lab-v5">
+    <link rel="stylesheet" href="../js/i18n.css?v=lab-v5">
+    <script defer src="../js/i18n-content.js?v=lab-v5"></script>
+    <script defer src="../js/i18n.js?v=lab-v5"></script>
+  <link rel="stylesheet" href="../assets/brand.css?v=lab-v5">
 </head>
 <body>
     <nav id="main-nav">
@@ -39,7 +39,7 @@
         <div class="seminar-container">
             <a class="section-return" href="../index.html#latest-news">Back to Latest News</a>
             <div class="seminar-header">
-                <h1 id="seminar-title">Seminar Title</h1>
+                <h1 id="seminar-title"></h1>
                 <div class="seminar-speaker-info">
                     <div class="seminar-speaker-title"><i class="fas fa-microphone"></i> Speaker:</div>
                     <div class="seminar-speaker-name" id="seminar-speaker-name">Speaker Name</div>
@@ -49,12 +49,12 @@
 
             <div class="seminar-section">
                 <h2>Abstract</h2>
-                <p id="seminar-abstract">Abstract content will be loaded here.</p>
+                <p id="seminar-abstract"></p>
             </div>
 
             <div class="seminar-section">
                 <h2>Biography</h2>
-                <p id="seminar-biography">Biography content will be loaded here.</p>
+                <p id="seminar-biography"></p>
             </div>
 
             <div class="seminar-section" id="photos-section" style="display: none;">
@@ -70,7 +70,7 @@
 
     <footer>
         <div class="container">
-            <p>&copy; <span id="copyright-year"></span> JC STEM Lab of Smart City. All rights reserved.</p>
+            <p>&copy; <span id="copyright-year"></span> JC STEM Lab of Future Energy Systems</p>
         </div>
     </footer>
 
@@ -91,9 +91,14 @@
         // Load seminar data based on ID
         document.addEventListener('DOMContentLoaded', function() {
             const seminarId = getUrlParameter('id');
+            function unavailable() {
+                const container = document.querySelector('.seminar-container');
+                const title = document.getElementById('seminar-title');
+                title.textContent = 'Seminar unavailable';
+                container.replaceChildren(container.querySelector('.section-return'), title);
+            }
             if (!seminarId) {
-                // If no ID is provided, redirect to main page
-                window.location.href = '../index.html#latest-news';
+                unavailable();
                 return;
             }
 
@@ -103,77 +108,44 @@
                 .then(seminars => {
                     const seminar = seminars.find(s => s.id === seminarId);
                     if (!seminar) {
-                        // If seminar not found, redirect to main page
-                        window.location.href = '../index.html#latest-news';
+                        unavailable();
                         return;
                     }
 
                     // Update page title
                     document.title = seminar.title;
                     document.getElementById('seminar-title').textContent = seminar.title;
-                    
+
                     // Update speaker information
                     document.getElementById('seminar-speaker-name').textContent = seminar.speaker.name;
                     document.getElementById('seminar-speaker-affiliation').innerHTML = `${seminar.speaker.affiliation}<br>${seminar.date}`;
-                    
+
                     // Update abstract and biography
                     document.getElementById('seminar-abstract').textContent = seminar.abstract;
                     document.getElementById('seminar-biography').textContent = seminar.biography;
-                    
+
                     // Update photos if available
                     if (seminar.photos && seminar.photos.length > 0) {
                         const photosSection = document.getElementById('photos-section');
                         const gallery = document.getElementById('seminar-gallery');
-                        
-                        photosSection.style.display = 'block';
-                        gallery.innerHTML = '';
-                        
-                        // Get current viewport width to determine image width
-                        const viewportWidth = window.innerWidth;
-                        let imageWidth = 280; // Default for desktop
-                        
-                        // Adjust image width based on viewport size (matches CSS media queries)
-                        if (viewportWidth <= 576) {
-                            imageWidth = 200;
-                        } else if (viewportWidth <= 768) {
-                            imageWidth = 220;
-                        } else if (viewportWidth <= 992) {
-                            imageWidth = 250;
-                        }
-                        
-                        const totalWidth = seminar.photos.length * imageWidth;
-                        const gaps = seminar.photos.length - 1; // Number of gaps between images
-                        
-                        seminar.photos.forEach((photo, index) => {
+
+                        for (const photo of seminar.photos) {
                             const img = document.createElement('img');
-                            img.src = `../data/seminar/${seminarId}/${photo}`;
-                            img.alt = `${seminar.title} photo`;
-                            img.title = `${seminar.title} photo`;
-                            
-                            // Dynamic margin calculation: min(-60px, calc((100% - totalWidth) / gaps))
-                            // This ensures images don't overflow while maintaining overlap on wider screens
-                            if (index > 0 && gaps > 0) {
-                                // Adjust overlap amount based on viewport size
-                                let overlapAmount = -60;
-                                if (viewportWidth <= 576) {
-                                    overlapAmount = -30;
-                                } else if (viewportWidth <= 768) {
-                                    overlapAmount = -40;
-                                } else if (viewportWidth <= 992) {
-                                    overlapAmount = -50;
-                                }
-                                
-                                const dynamicMargin = `min(${overlapAmount}px, calc((100% - ${totalWidth}px) / ${gaps}))`;
-                                img.style.marginLeft = dynamicMargin;
-                            }
-                            
+                            img.alt = seminar.title;
+                            img.hidden = true;
+                            img.onload = () => {
+                                img.hidden = false;
+                                photosSection.style.display = 'block';
+                            };
+                            img.onerror = () => img.remove();
                             gallery.appendChild(img);
-                        });
+                            img.src = '../data/seminar/' + seminarId + '/' + photo;
+                        }
                     }
                 })
                 .catch(error => {
                     console.error('Error loading seminar data:', error);
-                    window.location.href = '../index.html#latest-news';
+                    unavailable();
                 });
         });
     </script>

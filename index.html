@@ -5,14 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>JC STEM Lab of Future Energy Systems · City University of Hong Kong</title>
   <link rel="icon" href="assets/favicon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/home/site.css?v=film8">
-  <script defer src="js/hero-film.js?v=film8"></script>
-  <link rel="stylesheet" href="js/i18n.css?v=blue-1">
-  <script defer src="js/i18n-content.js?v=lab-heading"></script>
-  <script defer src="js/i18n.js?v=blue-2"></script>
-  <script defer src="js/team-loader.js?v=lab-heading"></script>
-  <script defer src="js/home-news.js"></script>
+  <link rel="stylesheet" href="assets/home/site.css?v=lab-v5">
+  <script defer src="js/hero-film.js?v=lab-v5"></script>
+  <link rel="stylesheet" href="js/i18n.css?v=lab-v5">
+  <script defer src="js/i18n-content.js?v=lab-v5"></script>
+  <script defer src="js/i18n.js?v=lab-v5"></script>
+  <script defer src="js/home-interactions.js?v=lab-v5"></script>
+  <script defer src="js/team-loader.js?v=lab-v5"></script>
+  <script defer src="js/home-news.js?v=lab-v5"></script>
+  <link rel="stylesheet" href="assets/home/landing.css?v=lab-v5">
+  <link rel="stylesheet" href="assets/brand.css?v=lab-v5">
 </head>
 <body id="top" class="tint">
 <header>
@@ -41,7 +43,6 @@
 </header>
 <main>
 
-
 <section class="hero">
 <!-- Footage: Jakub Zerdzicki / Pexels, https://www.pexels.com/video/32939598/ -->
 <div class="hero-film landscape" aria-hidden="true">
@@ -54,8 +55,12 @@
 <div class="aff"><img src="assets/sponsor/cityu-logo.svg" alt="">City University of Hong Kong</div>
 <h1>JC STEM Lab of<br><strong>Future Energy Systems</strong></h1>
 <p>Department of Electrical Engineering</p>
-<div class="actions"><a href="#research">Explore research</a><a href="#team">Meet the team</a></div>
+<div class="actions"><a href="#research">Explore research<svg class="pen discover" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+<path d="M33 21A15 15 0 1 1 19 5" opacity=".56"/>
+<path d="M13 26Q22 23 31 9M20 10L32 8L31 20"/></svg></a><a href="#team">Meet the team<svg class="pen turn" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 9v8q0 9 10 9h13M24 19l8 7-8 7"/></svg></a></div>
 </div>
+
 
 <figure class="daily">
   <div class="profile" role="img" aria-label="Illustrative daily power profiles. Gusts vary wind generation. Passing clouds briefly reduce solar output and slow charging. Battery power is negative while charging and positive when discharging.">
@@ -64,16 +69,23 @@
         <defs>
           <linearGradient id="wind-shade" x2="0" y2="1"><stop stop-color="var(--wind)" stop-opacity=".17"/><stop offset="1" stop-color="var(--wind)" stop-opacity=".005"/></linearGradient>
           <linearGradient id="solar-shade" x2="0" y2="1"><stop stop-color="var(--solar)" stop-opacity=".19"/><stop offset="1" stop-color="var(--solar)" stop-opacity=".015"/></linearGradient>
-          <path id="wind-day" d="M0 184.4 L2.5 172.8 L5 184 L7.5 187.5 L10 179.1 L12.5 193.3 L15 187.5 L17.5 183.9 L20 191.1 L22.5 189.7 L25 190.5 L27.5 173 L30 168.7 L32.5 179.4 L35 175.1 L37.5 173.7 L40 171.8 L42.5 171.2 L45 175.3 L47.5 177.2 L50 187.6 L52.5 189 L55 183.1 L57.5 189.6 L60 187.6 L62.5 183.7 L65 164.4 L67.5 146.3 L70 152.7 L72.5 142.9 L75 147.4 L77.5 152.8 L80 137 L82.5 137.7 L85 138.7 L87.5 146.6 L90 151.7 L92.5 142.9 L95 144.2 L97.5 139.4 L100 128 L102.5 117.8 L105 102.1 L107.5 94 L110 91 L112.5 99 L115 117.6 L117.5 118.8 L120 123.9 L122.5 125.8 L125 120.8 L127.5 121.2 L130 102 L132.5 103.8 L135 113.3 L137.5 117.7 L140 140.2 L142.5 138 L145 131.9 L147.5 135.3 L150 138.3 L152.5 153.3 L155 159 L157.5 161.5 L160 166.9 L162.5 164.9 L165 166.9 L167.5 163.7 L170 155.5 L172.5 152.3 L175 148 L177.5 160.8 L180 167.9 L182.5 166.8 L185 175.8 L187.5 170.7 L190 184.6 L192.5 197.5 L195 195.1 L197.5 202.7 L200 195.8 L202.5 201.6 L205 207.2 L207.5 192.6 L210 187.7 L212.5 181.3 L215 181.2 L217.5 186.7 L220 183.3 L222.5 180.4 L225 171.3 L227.5 163.8 L230 165.5 L232.5 159 L235 156.5 L237.5 153.6 L240 158.3 L242.5 177.1 L245 177.9 L247.5 188.3 L250 187.1 L252.5 174.6 L255 189.9 L257.5 192.4 L260 193.2 L262.5 186.7 L265 174.9 L267.5 183.1 L270 180.1 L272.5 176.9 L275 179.8 L277.5 177.5 L280 183 L282.5 189.5 L285 196.6 L287.5 201.3 L290 195.4 L292.5 203.8 L295 215 L297.5 218.6 L300 222 L302.5 212.1 L305 213.5 L307.5 206.5 L310 199 L312.5 213.3 L315 201 L317.5 202.3 L320 220.2 L322.5 227.5 L325 232.4 L327.5 219.9 L330 218.2 L332.5 223.2 L335 218.7 L337.5 222.2 L340 221.6 L342.5 215.5 L345 210.6 L347.5 205.7 L350 207.3 L352.5 194.8 L355 181.2 L357.5 191.4 L360 197.8 L362.5 207.3 L365 206.7 L367.5 200.3 L370 199.5 L372.5 180.4 L375 191.9 L377.5 204.6 L380 191 L382.5 194.2 L385 195 L387.5 193.7 L390 181.4 L392.5 161.3 L395 156.7 L397.5 148.5 L400 143.5 L402.5 149.4 L405 151.1 L407.5 149.9 L410 144.8 L412.5 151.1 L415 161.2 L417.5 146.9 L420 146.9 L422.5 154.8 L425 154.8 L427.5 157 L430 144 L432.5 140.8 L435 122.4 L437.5 104.7 L440 125.8 L442.5 126.6 L445 120.2 L447.5 124.8 L450 131.9 L452.5 143.5 L455 142.6 L457.5 145.6 L460 151.6 L462.5 145.7 L465 146.3 L467.5 149.4 L470 146.4 L472.5 134.3 L475 121 L477.5 136.6 L480 139 L482.5 123.2 L485 124.3 L487.5 113.9 L490 106.5 L492.5 95.9 L495 89.7 L497.5 92.5 L500 68.9 L502.5 70 L505 88.4 L507.5 88.9 L510 92.4 L512.5 96 L515 103 L517.5 105.1 L520 100.6 L522.5 106.6 L525 105.5 L527.5 97.8 L530 103.8 L532.5 116.5 L535 129.8 L537.5 125.3 L540 136.7 L542.5 169.2 L545 167.1 L547.5 165.8 L550 163.3 L552.5 148.7 L555 141.6 L557.5 133.4 L560 148.5 L562.5 152.3 L565 142.3 L567.5 160.4 L570 174.2 L572.5 177.5 L575 177.9 L577.5 176.1 L580 180.4 L582.5 177.2 L585 178.4 L587.5 186.7 L590 176.8 L592.5 165.9 L595 161.3 L597.5 167.1 L600 165.7"/><path id="sun-day" d="M150 259 L152.5 257.1 L155 254.3 L157.5 251.2 L160 247.7 L162.5 243.5 L165 239.2 L167.5 235.2 L170 230.9 L172.5 225.6 L175 220.5 L177.5 216.3 L180 211.5 L182.5 205.4 L185 200.7 L187.5 199.9 L190 199.4 L192.5 191.8 L195 181.4 L197.5 175 L200 169.2 L202.5 161.8 L205 156.6 L207.5 154.5 L210 157.1 L212.5 166.2 L215 162.5 L217.5 153.2 L220 149.7 L222.5 144 L225 137.1 L227.5 128.9 L230 116.5 L232.5 103.7 L235 97.5 L237.5 95.4 L240 91.9 L242.5 93.4 L245 109.6 L247.5 130.5 L250 132.6 L252.5 115.3 L255 108.7 L257.5 103.7 L260 72.3 L262.5 53.4 L265 51.9 L267.5 52.3 L270 46.8 L272.5 41.9 L275 47.7 L277.5 58.7 L280 48 L282.5 36 L285 39.4 L287.5 47.3 L290 53.1 L292.5 57.5 L295 58.1 L297.5 51.1 L300 43.6 L302.5 58.1 L305 100.2 L307.5 114.9 L310 134.6 L312.5 144.1 L315 143.2 L317.5 139.5 L320 110.5 L322.5 66.7 L325 51.3 L327.5 48.5 L330 45.2 L332.5 47.2 L335 54.5 L337.5 62.8 L340 78.6 L342.5 84.7 L345 74.9 L347.5 71.5 L350 74.8 L352.5 89.8 L355 112.9 L357.5 127.2 L360 129.5 L362.5 142.7 L365 166.7 L367.5 157.1 L370 124.8 L372.5 113.5 L375 117.7 L377.5 121.1 L380 123.8 L382.5 130.3 L385 137.7 L387.5 141.7 L390 147.4 L392.5 161.2 L395 164.1 L397.5 166.6 L400 178.2 L402.5 192.1 L405 195.3 L407.5 190.5 L410 190.1 L412.5 195.4 L415 201.3 L417.5 205.6 L420 210.2 L422.5 216.1 L425 221.5 L427.5 225.7 L430 230.2 L432.5 236 L435 242.6 L437.5 246.9 L440 248.8 L442.5 251.4 L445 254.5 L447.5 257.1 L450 259"/>
-          <path id="battery-day" d="M0 259 L2.5 259 L5 259 L7.5 259 L10 259 L12.5 259 L15 259 L17.5 259 L20 259 L22.5 259 L25 259 L27.5 259 L30 259 L32.5 259 L35 259 L37.5 259 L40 259 L42.5 259 L45 259 L47.5 259 L50 259 L52.5 259 L55 259 L57.5 259 L60 259 L62.5 259 L65 259 L67.5 259 L70 259 L72.5 259 L75 259 L77.5 259.1 L80 259.4 L82.5 259.9 L85 260.6 L87.5 261.3 L90 262.1 L92.5 263 L95 264 L97.5 264.9 L100 265.8 L102.5 266.6 L105 267.4 L107.5 268 L110 268.5 L112.5 268.8 L115 269 L117.5 268.8 L120 268.4 L122.5 267.8 L125 267 L127.5 266.1 L130 265 L132.5 264 L135 262.9 L137.5 261.9 L140 261 L142.5 260.2 L145 259.6 L147.5 259.1 L150 259 L152.5 258.8 L155 258.4 L157.5 257.6 L160 256.6 L162.5 255.5 L165 254.3 L167.5 252.8 L170 251.3 L172.5 250 L175 248.7 L177.5 247 L180 245.6 L182.5 244.8 L185 243.6 L187.5 241.3 L190 239 L192.5 239.6 L195 241.7 L197.5 242.8 L200 244 L202.5 246.2 L205 247.8 L207.5 248.4 L210 247.4 L212.5 244 L215 245.1 L217.5 248.1 L220 248.6 L222.5 249.6 L225 250.5 L227.5 252 L230 255.5 L232.5 259.8 L235 262.1 L237.5 263.4 L240 265.5 L242.5 266.2 L245 261.7 L247.5 255.7 L250 256.5 L252.5 264.4 L255 268.3 L257.5 271.6 L260 284.2 L262.5 292 L265 293.3 L267.5 293.6 L270 295.5 L272.5 296.8 L275 294.2 L277.5 290.2 L280 294.5 L282.5 299.6 L285 299.5 L287.5 298 L290 297.4 L292.5 297.4 L295 298.7 L297.5 302.7 L300 306.8 L302.5 302.6 L305 288.3 L307.5 283.4 L310 276.6 L312.5 273.3 L315 273.8 L317.5 275.2 L320 285.8 L322.5 301.6 L325 307.3 L327.5 308.4 L330 309.8 L332.5 309.3 L335 306.9 L337.5 304.2 L340 298.8 L342.5 297.1 L345 301 L347.5 302.8 L350 302.3 L352.5 297.7 L355 290.2 L357.5 286 L360 286.3 L362.5 282.8 L365 275.5 L367.5 280.5 L370 293.8 L372.5 299.3 L375 298.7 L377.5 297.9 L380 297 L382.5 294.3 L385 291 L387.5 288.7 L390 285.6 L392.5 279.5 L395 277.3 L397.5 275.2 L400 269.9 L402.5 263.9 L405 261.9 L407.5 263.1 L410 263 L412.5 261.2 L415 259.6 L417.5 259.1 L420 259 L422.5 258.3 L425 257.2 L427.5 255.8 L430 253.9 L432.5 251.1 L435 247.9 L437.5 245.4 L440 243.9 L442.5 242.3 L445 240.7 L447.5 239.7 L450 239.3 L452.5 239.1 L455 238.3 L457.5 237.2 L460 235.7 L462.5 234.1 L465 232.3 L467.5 230.5 L470 228.7 L472.5 227 L475 225.6 L477.5 224.5 L480 223.7 L482.5 223.4 L485 223.6 L487.5 223.9 L490 224.3 L492.5 224.9 L495 225.6 L497.5 226.4 L500 227.2 L502.5 227.9 L505 228.6 L507.5 229.2 L510 229.7 L512.5 230 L515 230.1 L517.5 230.2 L520 230.5 L522.5 230.9 L525 231.5 L527.5 232.1 L530 232.8 L532.5 233.5 L535 234.2 L537.5 234.9 L540 235.4 L542.5 235.9 L545 236.1 L547.5 236.2 L550 236.5 L552.5 237 L555 237.9 L557.5 239.1 L560 240.5 L562.5 242.1 L565 243.9 L567.5 245.7 L570 247.6 L572.5 249.5 L575 251.4 L577.5 253.1 L580 254.7 L582.5 256.1 L585 257.3 L587.5 258.2 L590 258.8 L592.5 259 L595 259 L597.5 259 L600 259"/>
+
+<path id="wind-day" d="M0 184.4 L2.5 172.8 L5 184 L7.5 187.5 L10 179.1 L12.5 193.3 L15 187.5 L17.5 183.9 L20 191.1 L22.5 189.7 L25 190.5 L27.5 173 L30 168.7 L32.5 179.4 L35 175.1 L37.5 173.7 L40 171.8 L42.5 171.2 L45 175.3 L47.5 177.2 L50 187.6 L52.5 189 L55 183.1 L57.5 189.6 L60 187.6 L62.5 183.7 L65 164.4 L67.5 146.3 L70 152.7 L72.5 142.9 L75 147.4 L77.5 152.8 L80 137 L82.5 137.7 L85 138.7 L87.5 146.6 L90 151.7 L92.5 142.9 L95 144.2 L97.5 139.4 L100 128 L102.5 117.8 L105 102.1 L107.5 94 L110 91 L112.5 99 L115 117.6 L117.5 118.8 L120 123.9 L122.5 125.8 L125 120.8 L127.5 121.2 L130 102 L132.5 103.8 L135 113.3 L137.5 117.7 L140 140.2 L142.5 138 L145 131.9 L147.5 135.3 L150 138.3 L152.5 153.3 L155 159 L157.5 161.5 L160 166.9 L162.5 164.9 L165 166.9 L167.5 163.7 L170 155.5 L172.5 152.3 L175 148 L177.5 160.8 L180 167.9 L182.5 166.8 L185 175.8 L187.5 170.7 L190 184.6 L192.5 197.5 L195 195.1 L197.5 202.7 L200 195.8 L202.5 201.6 L205 207.2 L207.5 192.6 L210 187.7 L212.5 181.3 L215 181.2 L217.5 186.7 L220 183.3 L222.5 180.4 L225 171.3 L227.5 163.8 L230 165.5 L232.5 159 L235 156.5 L237.5 153.6 L240 158.3 L242.5 177.1 L245 177.9 L247.5 188.3 L250 187.1 L252.5 174.6 L255 189.9 L257.5 192.4 L260 193.2 L262.5 186.7 L265 174.9 L267.5 183.1 L270 180.1 L272.5 176.9 L275 179.8 L277.5 177.5 L280 183 L282.5 189.5 L285 196.6 L287.5 201.3 L290 195.4 L292.5 203.8 L295 215 L297.5 218.6 L300 222 L302.5 212.1 L305 213.5 L307.5 206.5 L310 199 L312.5 213.3 L315 201 L317.5 202.3 L320 220.2 L322.5 227.5 L325 232.4 L327.5 219.9 L330 218.2 L332.5 223.2 L335 218.7 L337.5 222.2 L340 221.6 L342.5 215.5 L345 210.6 L347.5 205.7 L350 207.3 L352.5 194.8 L355 181.2 L357.5 191.4 L360 197.8 L362.5 207.3 L365 206.7 L367.5 200.3 L370 199.5 L372.5 180.4 L375 191.9 L377.5 204.6 L380 191 L382.5 194.2 L385 195 L387.5 193.7 L390 181.4 L392.5 161.3 L395 156.7 L397.5 148.5 L400 143.5 L402.5 149.4 L405 151.1 L407.5 149.9 L410 144.8 L412.5 151.1 L415 161.2 L417.5 146.9 L420 146.9 L422.5 154.8 L425 154.8 L427.5 157 L430 144 L432.5 140.8 L435 122.4 L437.5 104.7 L440 125.8 L442.5 126.6 L445 120.2 L447.5 124.8 L450 131.9 L452.5 143.5 L455 142.6 L457.5 145.6 L460 151.6 L462.5 145.7 L465 146.3 L467.5 149.4 L470 146.4 L472.5 134.3 L475 121 L477.5 136.6 L480 139 L482.5 123.2 L485 124.3 L487.5 113.9 L490 106.5 L492.5 95.9 L495 89.7 L497.5 92.5 L500 68.9 L502.5 70 L505 88.4 L507.5 88.9 L510 92.4 L512.5 96 L515 103 L517.5 105.1 L520 100.6 L522.5 106.6 L525 105.5 L527.5 97.8 L530 103.8 L532.5 116.5 L535 129.8 L537.5 125.3 L540 136.7 L542.5 169.2 L545 167.1 L547.5 165.8 L550 163.3 L552.5 148.7 L555 141.6 L557.5 133.4 L560 148.5 L562.5 152.3 L565 142.3 L567.5 160.4 L570 174.2 L572.5 177.5 L575 177.9 L577.5 176.1 L580 180.4 L582.5 177.2 L585 178.4 L587.5 186.7 L590 176.8 L592.5 165.9 L595 161.3 L597.5 167.1 L600 165.7"/>
+<path id="sun-day" d="M150 259 L152.5 257.1 L155 254.3 L157.5 251.2 L160 247.7 L162.5 243.5 L165 239.2 L167.5 235.2 L170 230.9 L172.5 225.6 L175 220.5 L177.5 216.3 L180 211.5 L182.5 205.4 L185 200.7 L187.5 199.9 L190 199.4 L192.5 191.8 L195 181.4 L197.5 175 L200 169.2 L202.5 161.8 L205 156.6 L207.5 154.5 L210 157.1 L212.5 166.2 L215 162.5 L217.5 153.2 L220 149.7 L222.5 144 L225 137.1 L227.5 128.9 L230 116.5 L232.5 103.7 L235 97.5 L237.5 95.4 L240 91.9 L242.5 93.4 L245 109.6 L247.5 130.5 L250 132.6 L252.5 115.3 L255 108.7 L257.5 103.7 L260 72.3 L262.5 53.4 L265 51.9 L267.5 52.3 L270 46.8 L272.5 41.9 L275 47.7 L277.5 58.7 L280 48 L282.5 36 L285 39.4 L287.5 47.3 L290 53.1 L292.5 57.5 L295 58.1 L297.5 51.1 L300 43.6 L302.5 58.1 L305 100.2 L307.5 114.9 L310 134.6 L312.5 144.1 L315 143.2 L317.5 139.5 L320 110.5 L322.5 66.7 L325 51.3 L327.5 48.5 L330 45.2 L332.5 47.2 L335 54.5 L337.5 62.8 L340 78.6 L342.5 84.7 L345 74.9 L347.5 71.5 L350 74.8 L352.5 89.8 L355 112.9 L357.5 127.2 L360 129.5 L362.5 142.7 L365 166.7 L367.5 157.1 L370 124.8 L372.5 113.5 L375 117.7 L377.5 121.1 L380 123.8 L382.5 130.3 L385 137.7 L387.5 141.7 L390 147.4 L392.5 161.2 L395 164.1 L397.5 166.6 L400 178.2 L402.5 192.1 L405 195.3 L407.5 190.5 L410 190.1 L412.5 195.4 L415 201.3 L417.5 205.6 L420 210.2 L422.5 216.1 L425 221.5 L427.5 225.7 L430 230.2 L432.5 236 L435 242.6 L437.5 246.9 L440 248.8 L442.5 251.4 L445 254.5 L447.5 257.1 L450 259"/>
+
+<path id="battery-day" d="M0 259 L2.5 259 L5 259 L7.5 259 L10 259 L12.5 259 L15 259 L17.5 259 L20 259 L22.5 259 L25 259 L27.5 259 L30 259 L32.5 259 L35 259 L37.5 259 L40 259 L42.5 259 L45 259 L47.5 259 L50 259 L52.5 259 L55 259 L57.5 259 L60 259 L62.5 259 L65 259 L67.5 259 L70 259 L72.5 259 L75 259 L77.5 259.1 L80 259.4 L82.5 259.9 L85 260.6 L87.5 261.3 L90 262.1 L92.5 263 L95 264 L97.5 264.9 L100 265.8 L102.5 266.6 L105 267.4 L107.5 268 L110 268.5 L112.5 268.8 L115 269 L117.5 268.8 L120 268.4 L122.5 267.8 L125 267 L127.5 266.1 L130 265 L132.5 264 L135 262.9 L137.5 261.9 L140 261 L142.5 260.2 L145 259.6 L147.5 259.1 L150 259 L152.5 258.8 L155 258.4 L157.5 257.6 L160 256.6 L162.5 255.5 L165 254.3 L167.5 252.8 L170 251.3 L172.5 250 L175 248.7 L177.5 247 L180 245.6 L182.5 244.8 L185 243.6 L187.5 241.3 L190 239 L192.5 239.6 L195 241.7 L197.5 242.8 L200 244 L202.5 246.2 L205 247.8 L207.5 248.4 L210 247.4 L212.5 244 L215 245.1 L217.5 248.1 L220 248.6 L222.5 249.6 L225 250.5 L227.5 252 L230 255.5 L232.5 259.8 L235 262.1 L237.5 263.4 L240 265.5 L242.5 266.2 L245 261.7 L247.5 255.7 L250 256.5 L252.5 264.4 L255 268.3 L257.5 271.6 L260 284.2 L262.5 292 L265 293.3 L267.5 293.6 L270 295.5 L272.5 296.8 L275 294.2 L277.5 290.2 L280 294.5 L282.5 299.6 L285 299.5 L287.5 298 L290 297.4 L292.5 297.4 L295 298.7 L297.5 302.7 L300 306.8 L302.5 302.6 L305 288.3 L307.5 283.4 L310 276.6 L312.5 273.3 L315 273.8 L317.5 275.2 L320 285.8 L322.5 301.6 L325 307.3 L327.5 308.4 L330 309.8 L332.5 309.3 L335 306.9 L337.5 304.2 L340 298.8 L342.5 297.1 L345 301 L347.5 302.8 L350 302.3 L352.5 297.7 L355 290.2 L357.5 286 L360 286.3 L362.5 282.8 L365 275.5 L367.5 280.5 L370 293.8 L372.5 299.3 L375 298.7 L377.5 297.9 L380 297 L382.5 294.3 L385 291 L387.5 288.7 L390 285.6 L392.5 279.5 L395 277.3 L397.5 275.2 L400 269.9 L402.5 263.9 L405 261.9 L407.5 263.1 L410 263 L412.5 261.2 L415 259.6 L417.5 259.1 L420 259 L422.5 258.3 L425 257.2 L427.5 255.8 L430 253.9 L432.5 251.1 L435 247.9 L437.5 245.4 L440 243.9 L442.5 242.3 L445 240.7 L447.5 239.7 L450 239.3 L452.5 239.1 L455 238.3 L457.5 237.2 L460 235.7 L462.5 234.1 L465 232.3 L467.5 230.5 L470 228.7 L472.5 227 L475 225.6 L477.5 224.5 L480 223.7 L482.5 223.4 L485 223.6 L487.5 223.9 L490 224.3 L492.5 224.9 L495 225.6 L497.5 226.4 L500 227.2 L502.5 227.9 L505 228.6 L507.5 229.2 L510 229.7 L512.5 230 L515 230.1 L517.5 230.2 L520 230.5 L522.5 230.9 L525 231.5 L527.5 232.1 L530 232.8 L532.5 233.5 L535 234.2 L537.5 234.9 L540 235.4 L542.5 235.9 L545 236.1 L547.5 236.2 L550 236.5 L552.5 237 L555 237.9 L557.5 239.1 L560 240.5 L562.5 242.1 L565 243.9 L567.5 245.7 L570 247.6 L572.5 249.5 L575 251.4 L577.5 253.1 L580 254.7 L582.5 256.1 L585 257.3 L587.5 258.2 L590 258.8 L592.5 259 L595 259 L597.5 259 L600 259"/>
           <clipPath id="elapsed"><rect x="-4" y="-4" width="0" height="338"/></clipPath>
         </defs>
-        <path class="guide" d="M150 28V325 M300 26V325 M450 28V325"/>
-        <path class="zero" d="M0 259H600"/>
-        <path fill="url(#wind-shade)" d="M0 184.4 L2.5 172.8 L5 184 L7.5 187.5 L10 179.1 L12.5 193.3 L15 187.5 L17.5 183.9 L20 191.1 L22.5 189.7 L25 190.5 L27.5 173 L30 168.7 L32.5 179.4 L35 175.1 L37.5 173.7 L40 171.8 L42.5 171.2 L45 175.3 L47.5 177.2 L50 187.6 L52.5 189 L55 183.1 L57.5 189.6 L60 187.6 L62.5 183.7 L65 164.4 L67.5 146.3 L70 152.7 L72.5 142.9 L75 147.4 L77.5 152.8 L80 137 L82.5 137.7 L85 138.7 L87.5 146.6 L90 151.7 L92.5 142.9 L95 144.2 L97.5 139.4 L100 128 L102.5 117.8 L105 102.1 L107.5 94 L110 91 L112.5 99 L115 117.6 L117.5 118.8 L120 123.9 L122.5 125.8 L125 120.8 L127.5 121.2 L130 102 L132.5 103.8 L135 113.3 L137.5 117.7 L140 140.2 L142.5 138 L145 131.9 L147.5 135.3 L150 138.3 L152.5 153.3 L155 159 L157.5 161.5 L160 166.9 L162.5 164.9 L165 166.9 L167.5 163.7 L170 155.5 L172.5 152.3 L175 148 L177.5 160.8 L180 167.9 L182.5 166.8 L185 175.8 L187.5 170.7 L190 184.6 L192.5 197.5 L195 195.1 L197.5 202.7 L200 195.8 L202.5 201.6 L205 207.2 L207.5 192.6 L210 187.7 L212.5 181.3 L215 181.2 L217.5 186.7 L220 183.3 L222.5 180.4 L225 171.3 L227.5 163.8 L230 165.5 L232.5 159 L235 156.5 L237.5 153.6 L240 158.3 L242.5 177.1 L245 177.9 L247.5 188.3 L250 187.1 L252.5 174.6 L255 189.9 L257.5 192.4 L260 193.2 L262.5 186.7 L265 174.9 L267.5 183.1 L270 180.1 L272.5 176.9 L275 179.8 L277.5 177.5 L280 183 L282.5 189.5 L285 196.6 L287.5 201.3 L290 195.4 L292.5 203.8 L295 215 L297.5 218.6 L300 222 L302.5 212.1 L305 213.5 L307.5 206.5 L310 199 L312.5 213.3 L315 201 L317.5 202.3 L320 220.2 L322.5 227.5 L325 232.4 L327.5 219.9 L330 218.2 L332.5 223.2 L335 218.7 L337.5 222.2 L340 221.6 L342.5 215.5 L345 210.6 L347.5 205.7 L350 207.3 L352.5 194.8 L355 181.2 L357.5 191.4 L360 197.8 L362.5 207.3 L365 206.7 L367.5 200.3 L370 199.5 L372.5 180.4 L375 191.9 L377.5 204.6 L380 191 L382.5 194.2 L385 195 L387.5 193.7 L390 181.4 L392.5 161.3 L395 156.7 L397.5 148.5 L400 143.5 L402.5 149.4 L405 151.1 L407.5 149.9 L410 144.8 L412.5 151.1 L415 161.2 L417.5 146.9 L420 146.9 L422.5 154.8 L425 154.8 L427.5 157 L430 144 L432.5 140.8 L435 122.4 L437.5 104.7 L440 125.8 L442.5 126.6 L445 120.2 L447.5 124.8 L450 131.9 L452.5 143.5 L455 142.6 L457.5 145.6 L460 151.6 L462.5 145.7 L465 146.3 L467.5 149.4 L470 146.4 L472.5 134.3 L475 121 L477.5 136.6 L480 139 L482.5 123.2 L485 124.3 L487.5 113.9 L490 106.5 L492.5 95.9 L495 89.7 L497.5 92.5 L500 68.9 L502.5 70 L505 88.4 L507.5 88.9 L510 92.4 L512.5 96 L515 103 L517.5 105.1 L520 100.6 L522.5 106.6 L525 105.5 L527.5 97.8 L530 103.8 L532.5 116.5 L535 129.8 L537.5 125.3 L540 136.7 L542.5 169.2 L545 167.1 L547.5 165.8 L550 163.3 L552.5 148.7 L555 141.6 L557.5 133.4 L560 148.5 L562.5 152.3 L565 142.3 L567.5 160.4 L570 174.2 L572.5 177.5 L575 177.9 L577.5 176.1 L580 180.4 L582.5 177.2 L585 178.4 L587.5 186.7 L590 176.8 L592.5 165.9 L595 161.3 L597.5 167.1 L600 165.7 V259H0Z"/>
+
+<path class="guide" d="M150 28V325 M300 26V325 M450 28V325"/>
+
+<path class="zero" d="M0 259H600"/>
+
+<path fill="url(#wind-shade)" d="M0 184.4 L2.5 172.8 L5 184 L7.5 187.5 L10 179.1 L12.5 193.3 L15 187.5 L17.5 183.9 L20 191.1 L22.5 189.7 L25 190.5 L27.5 173 L30 168.7 L32.5 179.4 L35 175.1 L37.5 173.7 L40 171.8 L42.5 171.2 L45 175.3 L47.5 177.2 L50 187.6 L52.5 189 L55 183.1 L57.5 189.6 L60 187.6 L62.5 183.7 L65 164.4 L67.5 146.3 L70 152.7 L72.5 142.9 L75 147.4 L77.5 152.8 L80 137 L82.5 137.7 L85 138.7 L87.5 146.6 L90 151.7 L92.5 142.9 L95 144.2 L97.5 139.4 L100 128 L102.5 117.8 L105 102.1 L107.5 94 L110 91 L112.5 99 L115 117.6 L117.5 118.8 L120 123.9 L122.5 125.8 L125 120.8 L127.5 121.2 L130 102 L132.5 103.8 L135 113.3 L137.5 117.7 L140 140.2 L142.5 138 L145 131.9 L147.5 135.3 L150 138.3 L152.5 153.3 L155 159 L157.5 161.5 L160 166.9 L162.5 164.9 L165 166.9 L167.5 163.7 L170 155.5 L172.5 152.3 L175 148 L177.5 160.8 L180 167.9 L182.5 166.8 L185 175.8 L187.5 170.7 L190 184.6 L192.5 197.5 L195 195.1 L197.5 202.7 L200 195.8 L202.5 201.6 L205 207.2 L207.5 192.6 L210 187.7 L212.5 181.3 L215 181.2 L217.5 186.7 L220 183.3 L222.5 180.4 L225 171.3 L227.5 163.8 L230 165.5 L232.5 159 L235 156.5 L237.5 153.6 L240 158.3 L242.5 177.1 L245 177.9 L247.5 188.3 L250 187.1 L252.5 174.6 L255 189.9 L257.5 192.4 L260 193.2 L262.5 186.7 L265 174.9 L267.5 183.1 L270 180.1 L272.5 176.9 L275 179.8 L277.5 177.5 L280 183 L282.5 189.5 L285 196.6 L287.5 201.3 L290 195.4 L292.5 203.8 L295 215 L297.5 218.6 L300 222 L302.5 212.1 L305 213.5 L307.5 206.5 L310 199 L312.5 213.3 L315 201 L317.5 202.3 L320 220.2 L322.5 227.5 L325 232.4 L327.5 219.9 L330 218.2 L332.5 223.2 L335 218.7 L337.5 222.2 L340 221.6 L342.5 215.5 L345 210.6 L347.5 205.7 L350 207.3 L352.5 194.8 L355 181.2 L357.5 191.4 L360 197.8 L362.5 207.3 L365 206.7 L367.5 200.3 L370 199.5 L372.5 180.4 L375 191.9 L377.5 204.6 L380 191 L382.5 194.2 L385 195 L387.5 193.7 L390 181.4 L392.5 161.3 L395 156.7 L397.5 148.5 L400 143.5 L402.5 149.4 L405 151.1 L407.5 149.9 L410 144.8 L412.5 151.1 L415 161.2 L417.5 146.9 L420 146.9 L422.5 154.8 L425 154.8 L427.5 157 L430 144 L432.5 140.8 L435 122.4 L437.5 104.7 L440 125.8 L442.5 126.6 L445 120.2 L447.5 124.8 L450 131.9 L452.5 143.5 L455 142.6 L457.5 145.6 L460 151.6 L462.5 145.7 L465 146.3 L467.5 149.4 L470 146.4 L472.5 134.3 L475 121 L477.5 136.6 L480 139 L482.5 123.2 L485 124.3 L487.5 113.9 L490 106.5 L492.5 95.9 L495 89.7 L497.5 92.5 L500 68.9 L502.5 70 L505 88.4 L507.5 88.9 L510 92.4 L512.5 96 L515 103 L517.5 105.1 L520 100.6 L522.5 106.6 L525 105.5 L527.5 97.8 L530 103.8 L532.5 116.5 L535 129.8 L537.5 125.3 L540 136.7 L542.5 169.2 L545 167.1 L547.5 165.8 L550 163.3 L552.5 148.7 L555 141.6 L557.5 133.4 L560 148.5 L562.5 152.3 L565 142.3 L567.5 160.4 L570 174.2 L572.5 177.5 L575 177.9 L577.5 176.1 L580 180.4 L582.5 177.2 L585 178.4 L587.5 186.7 L590 176.8 L592.5 165.9 L595 161.3 L597.5 167.1 L600 165.7 V259H0Z"/>
         <use href="#sun-day" fill="url(#solar-shade)"/>
         <use href="#battery-day" class="battery-fill"/>
-        <path class="clear-sky" d="M150 259 L152.5 257.1 L155 254.3 L157.5 251 L160 247.3 L162.5 243.4 L165 239.1 L167.5 234.7 L170 230.1 L172.5 225.3 L175 220.4 L177.5 215.4 L180 210.2 L182.5 205 L185 199.7 L187.5 194.3 L190 188.9 L192.5 183.4 L195 177.9 L197.5 172.4 L200 166.9 L202.5 161.4 L205 155.9 L207.5 150.4 L210 145 L212.5 139.6 L215 134.3 L217.5 129 L220 123.7 L222.5 118.6 L225 113.5 L227.5 108.5 L230 103.6 L232.5 98.9 L235 94.2 L237.5 89.6 L240 85.2 L242.5 80.9 L245 76.8 L247.5 72.7 L250 68.9 L252.5 65.1 L255 61.6 L257.5 58.2 L260 55 L262.5 51.9 L265 49 L267.5 46.4 L270 43.8 L272.5 41.5 L275 39.4 L277.5 37.5 L280 35.7 L282.5 34.2 L285 32.8 L287.5 31.7 L290 30.8 L292.5 30 L295 29.5 L297.5 29.2 L300 29.1 L302.5 29.2 L305 29.5 L307.5 30 L310 30.8 L312.5 31.7 L315 32.8 L317.5 34.2 L320 35.7 L322.5 37.5 L325 39.4 L327.5 41.5 L330 43.8 L332.5 46.4 L335 49 L337.5 51.9 L340 55 L342.5 58.2 L345 61.6 L347.5 65.1 L350 68.9 L352.5 72.7 L355 76.8 L357.5 80.9 L360 85.2 L362.5 89.6 L365 94.2 L367.5 98.9 L370 103.6 L372.5 108.5 L375 113.5 L377.5 118.6 L380 123.7 L382.5 129 L385 134.3 L387.5 139.6 L390 145 L392.5 150.4 L395 155.9 L397.5 161.4 L400 166.9 L402.5 172.4 L405 177.9 L407.5 183.4 L410 188.9 L412.5 194.3 L415 199.7 L417.5 205 L420 210.2 L422.5 215.4 L425 220.4 L427.5 225.3 L430 230.1 L432.5 234.7 L435 239.1 L437.5 243.4 L440 247.3 L442.5 251 L445 254.3 L447.5 257.1 L450 259"/>
+
+<path class="clear-sky" d="M150 259 L152.5 257.1 L155 254.3 L157.5 251 L160 247.3 L162.5 243.4 L165 239.1 L167.5 234.7 L170 230.1 L172.5 225.3 L175 220.4 L177.5 215.4 L180 210.2 L182.5 205 L185 199.7 L187.5 194.3 L190 188.9 L192.5 183.4 L195 177.9 L197.5 172.4 L200 166.9 L202.5 161.4 L205 155.9 L207.5 150.4 L210 145 L212.5 139.6 L215 134.3 L217.5 129 L220 123.7 L222.5 118.6 L225 113.5 L227.5 108.5 L230 103.6 L232.5 98.9 L235 94.2 L237.5 89.6 L240 85.2 L242.5 80.9 L245 76.8 L247.5 72.7 L250 68.9 L252.5 65.1 L255 61.6 L257.5 58.2 L260 55 L262.5 51.9 L265 49 L267.5 46.4 L270 43.8 L272.5 41.5 L275 39.4 L277.5 37.5 L280 35.7 L282.5 34.2 L285 32.8 L287.5 31.7 L290 30.8 L292.5 30 L295 29.5 L297.5 29.2 L300 29.1 L302.5 29.2 L305 29.5 L307.5 30 L310 30.8 L312.5 31.7 L315 32.8 L317.5 34.2 L320 35.7 L322.5 37.5 L325 39.4 L327.5 41.5 L330 43.8 L332.5 46.4 L335 49 L337.5 51.9 L340 55 L342.5 58.2 L345 61.6 L347.5 65.1 L350 68.9 L352.5 72.7 L355 76.8 L357.5 80.9 L360 85.2 L362.5 89.6 L365 94.2 L367.5 98.9 L370 103.6 L372.5 108.5 L375 113.5 L377.5 118.6 L380 123.7 L382.5 129 L385 134.3 L387.5 139.6 L390 145 L392.5 150.4 L395 155.9 L397.5 161.4 L400 166.9 L402.5 172.4 L405 177.9 L407.5 183.4 L410 188.9 L412.5 194.3 L415 199.7 L417.5 205 L420 210.2 L422.5 215.4 L425 220.4 L427.5 225.3 L430 230.1 L432.5 234.7 L435 239.1 L437.5 243.4 L440 247.3 L442.5 251 L445 254.3 L447.5 257.1 L450 259"/>
         <defs><g id="power-lines">
         <use class="trace trace-wind" href="#wind-day"/>
         <use class="trace trace-solar" href="#sun-day"/>
@@ -98,117 +110,258 @@
 </figure>
 </div></section>
 
-<section id="about" class="campus" aria-labelledby="about-heading">
-  <div class="campus-header"><div class="wrap">
-    <h2 id="about-heading">About the Lab</h2>
-    <p>Established November 2024</p>
-  </div></div>
-  <div class="wrap space">
-    <div class="intro">
-      <p class="statement">Led by <a href="data/people/profile.html?id=faculty-zydong&amp;from=about">Professor Zhao Yang Dong</a>, the JC STEM Lab of Future Energy Systems is based in the Department of Electrical Engineering at City University of Hong Kong.</p>
-      <p class="description">The Lab was established with support from The Hong Kong Jockey Club Charities Trust. We study how power systems can accommodate more renewable generation, keep electricity flowing through extreme weather and make better use of energy storage. Our researchers bring together power engineering, artificial intelligence, data science and energy economics.</p>
-      <details class="more"><summary><span>More about the lab</span><span>Show less</span></summary>
-        <p>Its four core research thrusts are renewable energy systems grid connection, smart grid, smart cities, and computational methods for power system operations and planning.</p>
+
+<section id="about" aria-labelledby="about-heading">
+<div class="mount">
+<div class="reel" tabindex="0" role="group" aria-label="CityUHK campus photographs">
+<div class="wash" aria-hidden="true"></div>
+<div class="window"><div class="track">
+<div class="scene" aria-hidden="false"><img draggable="false" alt="" src="assets/home/campus-cityu.webp"></div>
+<div class="scene" aria-hidden="true"><img draggable="false" alt="" src="assets/home/campus-shaw.webp"></div>
+<div class="scene" aria-hidden="true"><img draggable="false" alt="" src="assets/home/campus-yeung.webp"></div></div></div>
+<div class="slide-tools"><button class="prev" aria-label="Previous photo"><svg class="pen rail" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 20H36M23 8Q28 16 37 20Q28 24 23 32"/></svg></button><div class="stops"><button class="stop" type="button"></button><button class="stop" type="button"></button><button class="stop" type="button"></button></div><button class="next" aria-label="Next photo"><svg class="pen rail" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 20H36M23 8Q28 16 37 20Q28 24 23 32"/></svg></button></div>
+<div class="view-name" aria-live="polite" translate="no"></div>
+</div></div>
+
+<article class="note">
+<p class="date">Established November 2024</p>
+<h2 id="about-heading">About the Lab</h2><p class="statement">Led by <a href="data/people/profile.html?id=faculty-zydong&amp;from=about">Professor Zhao Yang Dong</a>, the JC STEM Lab of Future Energy Systems is based in the Department of Electrical Engineering at City University of Hong Kong.</p>
+
+<div id="more-copy" hidden><div class="essay"><p class="description">The Lab was established with support from The Hong Kong Jockey Club Charities Trust. We study how power systems can accommodate more renewable generation, keep electricity flowing through extreme weather and make better use of energy storage. Our researchers bring together power engineering, artificial intelligence, data science and energy economics.</p>
+      <p>Its four core research thrusts are renewable energy systems grid connection, smart grid, smart cities, and computational methods for power system operations and planning.</p>
         <p>Across these areas, the Lab investigates intelligent and resilient grid infrastructure, zero-carbon electrified transport, heterogeneous energy storage and prosumer-centred electricity markets. Explainable AI, physics-informed learning, optimisation and data analytics connect forecasting, state estimation, system control and decision-making, addressing the challenges of renewable energy integration and the low-carbon energy transition.</p>
         <p>The Lab has delivered research outputs for multiple government departments and enterprises. Through academic and industry collaboration, it seeks to translate research into practical solutions for energy system planning, operation and market design, contributing to urban energy conservation, cost reduction, reliability and efficiency.</p>
-      </details>
-    </div>
-    <div class="marks"><a href="https://www.cityu.edu.hk/"><img src="assets/home/logo.png" width="1320" height="141" alt="City University of Hong Kong · JC STEM Lab of Future Energy Systems"></a></div>
-  </div>
+      </div></div>
+<button aria-expanded="false" aria-controls="more-copy" class="expand"><span>More about the lab</span><span hidden>Show less</span><svg class="pen ring" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="17.5" opacity=".55"/>
+<path d="M13 17l7 7 7-7"/></svg></button>
+<div class="marks"><a href="https://www.cityu.edu.hk/"><img src="assets/home/logo.png" width="1320" height="141" alt="City University of Hong Kong · JC STEM Lab of Future Energy Systems"></a></div>
+</article>
 </section>
-
 <section id="research" class="wrap areas space"><div class="ruled"><h2>Research Thrusts</h2></div>
-<div class="fields"><a class="field offshore" title="Renewable Energy Integration" href="pages/research-details.html?category=renewable-integration">
-<div class="area-image"><img src="assets/home/thrust-wind-platform.jpg" alt="Wind turbines and the offshore electrical substation that connects them to the grid"></div><h3>Renewable Energy Integration</h3><p>Solar and wind forecasting, grid support and energy storage.</p></a>
-<a class="field operator" title="Smart Grid" href="pages/research-details.html?category=smart-grid">
-<div class="area-image"><img src="assets/home/thrust-operator.jpg" alt="An ERCOT dispatcher monitoring network conditions at a grid control centre"></div><h3>Smart Grid</h3><p>Grid monitoring, voltage control and service restoration.</p></a>
-<a class="field chargers" title="Smart Cities" href="pages/research-details.html?category=smart-cities">
-<div class="area-image"><img src="assets/home/thrust-street.jpg" alt="A row of public electric vehicle chargers along an urban street"></div><h3>Smart Cities</h3><p>Electric vehicles, buildings and data centre energy use.</p></a>
-<a class="field network" title="Computational Methods for Power System Operations and Planning" href="pages/research-details.html?category=power-system-methods">
-<div class="area-image"><img src="assets/home/thrust-power-model.png" alt="European transmission network and generating capacity from the PyPSA-Eur model"></div><h3>Power System Computation</h3><p>Optimisation for grid operations, planning and electricity markets.</p></a></div></section>
+<div class="fields">
+<article class="sg s-wind" id="renewable-integration"><a href="pages/research-details.html?category=renewable-integration"><div class="vista"><img loading="lazy" src="assets/home/thrust-wind-platform.jpg" alt="Wind turbines and the offshore electrical substation that connects them to the grid"><svg class="feeder" aria-hidden="true" viewBox="0 0 290 205"><g class="lines" fill="none">
+<path pathLength="1" d="M26 69L103 45" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 69L103 82" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 69L103 118" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 69L103 155" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 100L103 45" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 100L103 82" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 100L103 118" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 100L103 155" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 131L103 45" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 131L103 82" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 131L103 118" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M26 131L103 155" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 45L175 45" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 45L175 82" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 45L175 118" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 45L175 155" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 82L175 45" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 82L175 82" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 82L175 118" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 82L175 155" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 118L175 45" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 118L175 82" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 118L175 118" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 118L175 155" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 155L175 45" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 155L175 82" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 155L175 118" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M103 155L175 155" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 45L255 30" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 45L255 58" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 45L255 86" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 45L255 114" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 45L255 142" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 45L255 170" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 82L255 30" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 82L255 58" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 82L255 86" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 82L255 114" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 82L255 142" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 82L255 170" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 118L255 30" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 118L255 58" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 118L255 86" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 118L255 114" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 118L255 142" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 118L255 170" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 155L255 30" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 155L255 58" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 155L255 86" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 155L255 114" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 155L255 142" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/>
+<path pathLength="1" d="M175 155L255 170" stroke="#ffffff" stroke-width="0.91" opacity="0.74"/></g><g class="nodes"><circle cx="26" cy="69" r="9" stroke="#8ccbe9" fill="#17285f" stroke-width="1.8"/><circle cx="26" cy="69" r="2" stroke="#8ccbe9" fill="#8ccbe9" stroke-width="1.8"/><circle cx="26" cy="100" r="9" stroke="#8ccbe9" fill="#17285f" stroke-width="1.8"/><circle cx="26" cy="100" r="2" stroke="#8ccbe9" fill="#8ccbe9" stroke-width="1.8"/><circle cx="26" cy="131" r="9" stroke="#8ccbe9" fill="#17285f" stroke-width="1.8"/><circle cx="26" cy="131" r="2" stroke="#8ccbe9" fill="#8ccbe9" stroke-width="1.8"/><circle cx="103" cy="45" r="9" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="103" cy="45" r="2" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="103" cy="82" r="9" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="103" cy="82" r="2" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="103" cy="118" r="9" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="103" cy="118" r="2" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="103" cy="155" r="9" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="103" cy="155" r="2" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="175" cy="45" r="9" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="175" cy="45" r="2" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="175" cy="82" r="9" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="175" cy="82" r="2" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="175" cy="118" r="9" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="175" cy="118" r="2" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="175" cy="155" r="9" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="175" cy="155" r="2" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="255" cy="30" r="9" stroke="#fcd63b" fill="#17285f" stroke-width="1.8"/><circle cx="255" cy="30" r="2" stroke="#fcd63b" fill="#fcd63b" stroke-width="1.8"/><circle cx="255" cy="58" r="9" stroke="#fcd63b" fill="#17285f" stroke-width="1.8"/><circle cx="255" cy="58" r="2" stroke="#fcd63b" fill="#fcd63b" stroke-width="1.8"/><circle cx="255" cy="86" r="9" stroke="#fcd63b" fill="#17285f" stroke-width="1.8"/><circle cx="255" cy="86" r="2" stroke="#fcd63b" fill="#fcd63b" stroke-width="1.8"/><circle cx="255" cy="114" r="9" stroke="#fcd63b" fill="#17285f" stroke-width="1.8"/><circle cx="255" cy="114" r="2" stroke="#fcd63b" fill="#fcd63b" stroke-width="1.8"/><circle cx="255" cy="142" r="9" stroke="#fcd63b" fill="#17285f" stroke-width="1.8"/><circle cx="255" cy="142" r="2" stroke="#fcd63b" fill="#fcd63b" stroke-width="1.8"/><circle cx="255" cy="170" r="9" stroke="#fcd63b" fill="#17285f" stroke-width="1.8"/><circle cx="255" cy="170" r="2" stroke="#fcd63b" fill="#fcd63b" stroke-width="1.8"/></g></svg><div class="proof" aria-hidden="true"><small>Fig. 3</small><span>Local forecasting model</span></div></div><div class="slip"><h3>Renewable Energy Integration</h3><svg aria-hidden="true" viewBox="0 0 32 32" class="go" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg><p>Solar and wind forecasting, grid support and energy storage.</p></div></a><button class="toggle" type="button" aria-pressed="false" aria-label="Show research illustration">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+<path d="M2 12H22M7 6V18M17 6V18M14 6H20M4 18H10"/><g fill="currentColor"><circle cx="7" cy="6" r="1.3"/><circle cx="17" cy="18" r="1.3"/><circle cx="7" cy="12" r="1.3"/><circle cx="17" cy="12" r="1.3"/></g></svg></button></article>
+<article class="sg" id="smart-grid">
+<a href="pages/research-details.html?category=smart-grid">
+<div class="vista"><img loading="lazy" src="assets/research/kowloon.jpg" alt="Wong Tai Sin district in Kowloon">
+<svg class="feeder" aria-hidden="true" viewBox="0 0 1150 777" fill="currentColor" font-family="Source Sans 3,sans-serif" text-anchor="middle" font-size="23" font-weight="500">
+<g class="lines" fill="none" stroke="currentColor" stroke-width="4">
+<path pathLength="1" d="M40 396L152 396L350 396L640 396L814 396L974 396L1105 396"/>
+<path pathLength="1" d="M40 396L40 470"/>
+<path pathLength="1" d="M40 396L40 320"/>
+<path pathLength="1" d="M152 396L152 320L152 242"/>
+<path pathLength="1" d="M152 396L152 512L152 620L152 728"/>
+<path pathLength="1" d="M152 620L86 620"/>
+<path pathLength="1" d="M152 620L220 620"/>
+<path pathLength="1" d="M152 512L274 512L380 512L380 620"/>
+<path pathLength="1" d="M350 396L350 310L350 205L350 96L350 32"/>
+<path pathLength="1" d="M290 96L350 96L412 96"/>
+<path pathLength="1" d="M227 310L292 310L350 310L410 310"/>
+<path pathLength="1" d="M410 246L410 310L410 365"/>
+<path pathLength="1" d="M350 205L466 205L542 205L542 265"/>
+<path pathLength="1" d="M542 310L640 310L640 205"/>
+<path pathLength="1" d="M640 310L640 396L640 512L640 620"/>
+<path pathLength="1" d="M814 396L814 512L814 620L814 728"/>
+<path pathLength="1" d="M974 310L974 396L974 483"/></g>
+<g class="links" fill="none" stroke="currentColor" stroke-dasharray=".026 .018" stroke-width="3">
+<path pathLength="1" d="M797 36L1000 36L1080 110L1000 185L910 185L797 185L743 110L797 36"/>
+<path pathLength="1" d="M797 36L1080 110L910 110L797 36"/>
+<path pathLength="1" d="M743 110L910 110L910 185"/>
+<path pathLength="1" d="M797 185L910 110"/></g>
+<g class="subnet"><g transform="translate(910,185)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E1</text></g><g transform="translate(1080,110)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E2</text></g><g transform="translate(1000,185)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E3</text></g><g transform="translate(797,185)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E4</text></g><g transform="translate(743,110)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E5</text></g><g transform="translate(910,110)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E6</text></g><g transform="translate(797,36)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E7</text></g><g transform="translate(1000,36)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E8</text></g></g><g class="nodes"><g transform="translate(350,396)"><circle r="8"/></g><g transform="translate(640,396)"><circle r="8"/></g><g transform="translate(814,396)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E2</text></g><g transform="translate(974,396)"><circle r="8"/></g><g transform="translate(1105,396)"><circle r="8"/></g><g transform="translate(640,310)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="35" y="-22">E6</text></g><g transform="translate(542,310)">
+<path class="pv" d="M0 -15L15 0 0 15 -15 0Z"/></g><g transform="translate(640,205)"><circle r="8"/></g><g transform="translate(640,512)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E1</text></g><g transform="translate(640,620)"><circle r="8"/></g><g transform="translate(814,512)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="35" y="-22">E3</text></g><g transform="translate(814,620)"><circle r="8"/></g><g transform="translate(814,728)">
+<path class="pv" d="M0 -15L15 0 0 15 -15 0Z"/></g><g transform="translate(974,483)"><circle r="8"/></g><g transform="translate(974,310)"><circle r="8"/></g><g transform="translate(152,396)"><circle r="8"/></g><g transform="translate(152,512)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="35" y="-22">E4</text></g><g transform="translate(152,620)"><circle r="8"/></g><g transform="translate(152,728)">
+<path class="pv" d="M0 -15L15 0 0 15 -15 0Z"/></g><g transform="translate(40,396)"><circle r="8"/></g><g transform="translate(40,470)"><circle r="8"/></g><g transform="translate(40,320)"><circle r="8"/></g><g transform="translate(152,320)"><circle r="8"/></g><g transform="translate(152,242)"><circle r="8"/></g><g transform="translate(274,512)"><circle r="8"/></g><g transform="translate(380,512)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E5</text></g><g transform="translate(380,620)"><circle r="8"/></g><g transform="translate(220,620)"><circle r="8"/></g><g transform="translate(86,620)"><circle r="8"/></g><g transform="translate(350,310)"><circle r="8"/></g><g transform="translate(350,205)"><circle r="8"/></g><g transform="translate(350,96)"><circle r="8"/></g><g transform="translate(412,96)"><circle r="8"/></g><g transform="translate(410,310)"><circle r="8"/></g><g transform="translate(410,246)"><circle r="8"/></g><g transform="translate(410,365)"><circle r="8"/></g><g transform="translate(292,310)"><circle r="8"/></g><g transform="translate(227,310)"><circle r="8"/></g><g transform="translate(466,205)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E7</text></g><g transform="translate(542,205)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E8</text></g><g transform="translate(542,265)">
+<path class="pv" d="M0 -15L15 0 0 15 -15 0Z"/></g><g transform="translate(350,32)"><circle r="8"/></g><g transform="translate(290,96)"><circle r="8"/></g></g></svg>
+<div class="proof" aria-hidden="true"><small translate="no">Fig. 11</small><span>43-bus distribution network</span></div>
+</div>
+<div class="slip"><h3>Smart Grid</h3>
+<svg class="go" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+<path d="M3 29C15 24 21 17 28 5M10 7Q20 7 29 4Q26 14 27 23"/></svg>
+<p>Grid monitoring, voltage control and service restoration.</p></div>
+</a><button class="toggle" type="button" aria-pressed="false" aria-label="Show network diagram">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+<path d="M2 12H22M7 6V18M17 6V18M14 6H20M4 18H10"/><g fill="currentColor"><circle cx="7" cy="6" r="1.3"/><circle cx="17" cy="18" r="1.3"/><circle cx="7" cy="12" r="1.3"/><circle cx="17" cy="12" r="1.3"/></g></svg></button></article>
+<article class="sg s-charge" id="smart-cities"><a href="pages/research-details.html?category=smart-cities"><div class="vista"><img loading="lazy" src="assets/home/thrust-street.jpg" alt="A row of public electric vehicle chargers along an urban street"><svg class="feeder" aria-hidden="true" viewBox="0 0 290 205"><g class="lines" fill="none">
+<path pathLength="1" d="M9 68V120M9 94H158M50 94V135M128 94V31M144 94V171H203M183 171V72M183 131H236M183 94H277M203 94V14M260 94V149" stroke="#ffffff" stroke-width="1.45" opacity="1"/></g><g class="nodes"><circle cx="22" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="36" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="50" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="65" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="80" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="128" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="144" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="158" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="183" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="203" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="234" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="260" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="277" cy="94" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="50" cy="135" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="128" cy="31" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="128" cy="52" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="128" cy="73" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="183" cy="72" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="183" cy="131" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="183" cy="151" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="183" cy="171" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="203" cy="171" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="144" cy="171" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="218" cy="131" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="236" cy="131" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="203" cy="14" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="203" cy="34" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="203" cy="54" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="203" cy="74" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="260" cy="149" r="2" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/><circle cx="111" cy="94" r="5" stroke="#8ccbe9" fill="#17285f" stroke-width="1.8"/><circle cx="111" cy="94" r="1" stroke="#8ccbe9" fill="#8ccbe9" stroke-width="1.8"/><text x="111" y="114" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">850</text><circle cx="166" cy="171" r="5" stroke="#8ccbe9" fill="#17285f" stroke-width="1.8"/><circle cx="166" cy="171" r="1" stroke="#8ccbe9" fill="#8ccbe9" stroke-width="1.8"/><text x="166" y="190" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">830</text><circle cx="203" cy="54" r="5" stroke="#fcd63b" fill="#17285f" stroke-width="1.8"/><circle cx="203" cy="54" r="1" stroke="#fcd63b" fill="#fcd63b" stroke-width="1.8"/><text x="221" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#fcd63b">844</text><circle cx="260" cy="121" r="5" stroke="#fcd63b" fill="#17285f" stroke-width="1.8"/><circle cx="260" cy="121" r="1" stroke="#fcd63b" fill="#fcd63b" stroke-width="1.8"/><text x="278" y="125" text-anchor="middle" font-size="11" font-weight="600" fill="#fcd63b">862</text><text x="111" y="129" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">SCS</text><text x="221" y="39" text-anchor="middle" font-size="11" font-weight="600" fill="#fcd63b">FCS</text></g></svg><div class="proof" aria-hidden="true"><small>Charging sites</small><span>Fast and slow charging</span></div></div><div class="slip"><h3>Smart Cities</h3><svg aria-hidden="true" viewBox="0 0 32 32" class="go" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg><p>Electric vehicles, buildings and data centre energy use.</p></div></a><button class="toggle" type="button" aria-pressed="false" aria-label="Show research illustration">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+<path d="M2 12H22M7 6V18M17 6V18M14 6H20M4 18H10"/><g fill="currentColor"><circle cx="7" cy="6" r="1.3"/><circle cx="17" cy="18" r="1.3"/><circle cx="7" cy="12" r="1.3"/><circle cx="17" cy="12" r="1.3"/></g></svg></button></article>
+<article class="sg s-ren" id="power-system-methods"><a href="pages/research-details.html?category=power-system-methods"><div class="vista"><img loading="lazy" src="assets/research/castle.jpg" alt="Castle Peak Power Station"><svg class="feeder" aria-hidden="true" viewBox="0 0 290 205"><g class="lines" fill="none">
+<path pathLength="1" d="M8 32H266" stroke="#ffffff" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M269 26V38M273 26V38" stroke="currentColor" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M8 76H266" stroke="#ffffff" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M269 70V82M273 70V82" stroke="currentColor" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M8 120H266" stroke="#ffffff" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M269 114V126M273 114V126" stroke="currentColor" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M8 164H266" stroke="#ffffff" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M269 158V170M273 158V170" stroke="currentColor" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M128 32V76" stroke="currentColor" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M128 70v12m-6 -6h12" stroke="#fcd63b" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M151 76V120" stroke="currentColor" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M151 114v12m-6 -6h12" stroke="#fcd63b" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M174 120V164" stroke="currentColor" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M174 158v12m-6 -6h12" stroke="#fcd63b" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M198 164V32" stroke="currentColor" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M198 26v12m-6 -6h12" stroke="#fcd63b" stroke-width="1.35" opacity="1"/>
+<path pathLength="1" d="M16 183V188H253V183" stroke="#8ccbe9" stroke-width="1.35" opacity="1"/></g><g class="nodes"><rect x="29" y="21" width="28" height="22" fill="#17285f" stroke="#8ccbe9"/><text x="43" y="36" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">Rᵧ</text><rect x="79" y="21" width="28" height="22" fill="#17285f" stroke="#8ccbe9"/><text x="93" y="36" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">Rᶻ</text><rect x="213" y="21" width="28" height="22" fill="#17285f" stroke="#fcd63b"/><text x="227" y="36" text-anchor="middle" font-size="11" font-weight="600" fill="#fcd63b">Rᵧ</text><rect x="29" y="65" width="28" height="22" fill="#17285f" stroke="#8ccbe9"/><text x="43" y="80" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">Rᵧ</text><rect x="79" y="65" width="28" height="22" fill="#17285f" stroke="#8ccbe9"/><text x="93" y="80" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">Rᶻ</text><rect x="213" y="65" width="28" height="22" fill="#17285f" stroke="#fcd63b"/><text x="227" y="80" text-anchor="middle" font-size="11" font-weight="600" fill="#fcd63b">Rᵧ</text><rect x="29" y="109" width="28" height="22" fill="#17285f" stroke="#8ccbe9"/><text x="43" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">Rᵧ</text><rect x="79" y="109" width="28" height="22" fill="#17285f" stroke="#8ccbe9"/><text x="93" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">Rᶻ</text><rect x="213" y="109" width="28" height="22" fill="#17285f" stroke="#fcd63b"/><text x="227" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#fcd63b">Rᵧ</text><rect x="29" y="153" width="28" height="22" fill="#17285f" stroke="#8ccbe9"/><text x="43" y="168" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">Rᵧ</text><rect x="79" y="153" width="28" height="22" fill="#17285f" stroke="#8ccbe9"/><text x="93" y="168" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">Rᶻ</text><rect x="213" y="153" width="28" height="22" fill="#17285f" stroke="#fcd63b"/><text x="227" y="168" text-anchor="middle" font-size="11" font-weight="600" fill="#fcd63b">Rᵧ</text><circle cx="128" cy="32" r="2.1" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="128" cy="76" r="6" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/>
+<path d="M128 70v12m-6 -6h12" stroke="#ffffff"/><circle cx="151" cy="76" r="2.1" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="151" cy="120" r="6" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/>
+<path d="M151 114v12m-6 -6h12" stroke="#ffffff"/><circle cx="174" cy="120" r="2.1" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="174" cy="164" r="6" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/>
+<path d="M174 158v12m-6 -6h12" stroke="#ffffff"/><circle cx="198" cy="164" r="2.1" stroke="#ffffff" fill="#ffffff" stroke-width="1.8"/><circle cx="198" cy="32" r="6" stroke="#ffffff" fill="#17285f" stroke-width="1.8"/>
+<path d="M198 26v12m-6 -6h12" stroke="#ffffff"/><text x="135" y="199" text-anchor="middle" font-size="11" font-weight="600" fill="#8ccbe9">× N</text></g></svg><div class="proof" aria-hidden="true"><small>Fig. 2</small><span>Hybrid learning model</span></div></div><div class="slip"><h3>Power System Computation</h3><svg aria-hidden="true" viewBox="0 0 32 32" class="go" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg><p>Optimisation for grid operations, planning and electricity markets.</p></div></a><button class="toggle" type="button" aria-pressed="false" aria-label="Show research illustration">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true">
+<path d="M2 12H22M7 6V18M17 6V18M14 6H20M4 18H10"/><g fill="currentColor"><circle cx="7" cy="6" r="1.3"/><circle cx="17" cy="18" r="1.3"/><circle cx="7" cy="12" r="1.3"/><circle cx="17" cy="12" r="1.3"/></g></svg></button></article></div></section><div class="continuum">
+<section class="folio wrap" id="team" aria-labelledby="team-heading"><div class="team-title"><h2 id="team-heading">Our Team</h2></div><div class="monograph"><div class="imprint" aria-hidden="true"></div><a class="director-portrait" href="data/people/profile.html?id=faculty-zydong&amp;from=team"><div class="print"><img loading="lazy" alt="Professor Zhao Yang Dong" src="assets/slides/Prof-2.jpg"></div><aside><small>Lab Director</small><h3><span>Professor Zhao Yang Dong</span></h3><p>Fellow of the Hong Kong Academy of Engineering</p></aside></a><div class="anthology">
+<template id="group-template">
+<details class="wind-row" name="wind-member"><summary><b class="pin" aria-hidden="true"></b><strong></strong><svg class="fan" aria-hidden="true" viewBox="0 0 29 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M2 5c5.9 0 10.2 2.9 11.3 7.2l1.3 6.1C16.5 11.4 20.7 7 27 5"/></svg></summary><div class="members"></div></details></template>
+<div class="wind-index"><svg class="silk" aria-hidden="true" fill="none" stroke-linecap="round"><g></g>
+<path class="current"/>
+<path class="trail"/></svg></div></div></div><div class="invitation"><a class="to-team" href="pages/team.html"><svg xmlns="http://www.w3.org/2000/svg" class="gather" viewBox="0 0 44 32" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  <g class="colleagues">
+    <circle cx="8.8" cy="12" r="3.8"/>
+    <circle cx="35.2" cy="12" r="3.8"/>
 
-<section class="wrap space" id="team">
-<div class="ruled"><h2>Our Team</h2></div>
-<div class="people">
-<a class="director" href="data/people/profile.html?id=faculty-zydong"><div><img loading="eager" width="1919" height="981" src="assets/slides/Prof-2.jpg" alt="Prof. DONG, Zhao Yang"></div>
-<small>Lab Director</small><h3>Professor Zhao Yang Dong</h3><p>Fellow of the Hong Kong Academy of Engineering</p></a>
-<div class="groups">
-<p role="status">Loading team members…</p>
-</div></div>
-<div class="allpeople"><a class="meet" href="pages/team.html">
-<svg viewBox="0 0 32 26" width="31" height="25" fill="currentColor" aria-hidden="true"><circle cx="16" cy="6" r="4.8"/><circle cx="5.7" cy="5.1" r="3.3"/><circle cx="26.3" cy="5.1" r="3.3"/><path d="M7 24v-3.2C7 16.1 11 13 16 13s9 3.1 9 7.8V24c0 .7-.5 1-1 1H8c-.5 0-1-.3-1-1M.6 17.3v-2.2c0-3 2.5-5 5.7-5 2.1 0 3.5.6 4.4 1.9a10.6 10.6 0 0 0-5.4 6H1.4c-.5 0-.8-.3-.8-.7m30.8 0v-2.2c0-3-2.5-5-5.7-5-2.1 0-3.5.6-4.4 1.9a10.6 10.6 0 0 1 5.4 6h3.9c.5 0 .8-.3.8-.7"/></svg>Meet Our Team</a></div>
-</section>
+<path d="M2 24.7c.6-5.2 6-7.6 10.5-4.5m19 0c4.5-3.1 9.9-.7 10.5 4.5"/>
+  </g>
+  <circle cx="22" cy="7.9" r="5"/>
 
-<section id="latest-news" class="wrap space">
-<div class="ruled"><h2>Latest News</h2><a class="plain" href="pages/all-news.html">All news</a></div>
-<div class="newsgrid">
-  <p role="status">Loading news…</p>
+<path class="wave" d="M4 28.5c10 0 7.6-11.3 18-11.3s8 11.3 18 11.3"/>
+</svg><span>Meet Our Team</span></a></div></section>
+<section class="folio wrap" id="latest-news"><div class="ruled"><h2>Latest News</h2><a class="editor-link" href="pages/all-news.html"><span>All news</span><svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a></div><div class="newsgrid"></div></section>
+<section class="folio" id="publications"><div class="wrap">
+<div class="ruled"><h2>Selected Publications</h2><a class="editor-link" href="https://scholar.google.com/citations?user=7FORgWsAAAAJ&amp;hl=en"><span>Google Scholar</span><svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a></div>
+
+<div class="papers">
+<article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Smart Grid</em></div>
+<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TSG.2026.3676791">Optimal Power Allocation Strategy for Hydrogen Production System of ALK-PEM Electrolyzer Considering Second-Level Response Characteristics<svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a></h3>
+<details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Yumin Zhang, Nianshang Zhang, Xingquan Ji, Zhaoyang Dong, Xiaoming Dong, Fushuan Wen</p></details></div></article>
+<article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Consumer Electronics</em></div>
+<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TCE.2026.3703813">Meteorology-Driven Self-Correcting LLM Priors for Smart Grid Outage Prediction and Bayesian Fault-Chain Risk Analysis<svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a></h3>
+<details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Tong Li, Zhao Yang Dong, Zuqing Zheng, Yuechuan Tao, Haoliang Li, Hongjun Gao, Zuliang Huang, Shuying Lai</p></details></div></article>
+<article class="paper"><div class="journal"><time>2026</time><em lang="en">Applied Energy</em></div>
+<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1016/j.apenergy.2026.127371">Energy optimization for data centers via carbon-aware multi-energy market coordination<svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a></h3>
+<details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Dafeng Zhu, Sicheng Liu, Bo Yang, Haoran Deng, Yu Wu, Zhao Yang Dong</p></details></div></article>
+<article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Smart Grid</em></div>
+<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TSG.2026.3725044">Virtual Power Plants Bidding Strategy Using Shared Idle Capacity of Electric Vehicles Considering Participation Willingness and Default Risk<svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a></h3>
+<details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Zuliang Huang, Zhao Yang Dong, Yuechuan Tao, Zuqing Zheng, Tianjing Wang, Shuying Lai, Yan Li, Hongjun Gao, Jing Qiu, Junhua Zhao</p></details></div></article></div>
 </div></section>
 
-<section class="ink" id="publications"><div class="wrap space">
-<div class="ruled"><h2>Selected Publications</h2><a class="plain" href="https://scholar.google.com/citations?user=7FORgWsAAAAJ&amp;hl=en">Google Scholar</a></div>
-<div class="papers"><article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Smart Grid</em></div>
-<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TSG.2026.3676791">Optimal Power Allocation Strategy for Hydrogen Production System of ALK-PEM Electrolyzer Considering Second-Level Response Characteristics</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Yumin Zhang, Nianshang Zhang, Xingquan Ji, Zhaoyang Dong, Xiaoming Dong, Fushuan Wen</p></details></div></article><article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Consumer Electronics</em></div>
-<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TCE.2026.3703813">Meteorology-Driven Self-Correcting LLM Priors for Smart Grid Outage Prediction and Bayesian Fault-Chain Risk Analysis</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Tong Li, Zhao Yang Dong, Zuqing Zheng, Yuechuan Tao, Haoliang Li, Hongjun Gao, Zuliang Huang, Shuying Lai</p></details></div></article><article class="paper"><div class="journal"><time>2026</time><em lang="en">Applied Energy</em></div>
-<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1016/j.apenergy.2026.127371">Energy optimization for data centers via carbon-aware multi-energy market coordination</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Dafeng Zhu, Sicheng Liu, Bo Yang, Haoran Deng, Yu Wu, Zhao Yang Dong</p></details></div></article><article class="paper"><div class="journal"><time>2026</time><em lang="en">IEEE Transactions on Smart Grid</em></div>
-<div class="citation"><h3 lang="en"><a href="https://doi.org/10.1109/TSG.2026.3725044">Virtual Power Plants Bidding Strategy Using Shared Idle Capacity of Electric Vehicles Considering Participation Willingness and Default Risk</a></h3><details class="by"><summary><span>Authors</span><span>Hide authors</span></summary><p lang="en">Zuliang Huang, Zhao Yang Dong, Yuechuan Tao, Zuqing Zheng, Tianjing Wang, Shuying Lai, Yan Li, Hongjun Gao, Jing Qiu, Junhua Zhao</p></details></div></article></div>
-</div></section>
 
-<section id="join-us" class="join" aria-labelledby="join-heading"><div class="wrap space"><div class="vacancy">
-<h2 id="join-heading">Join the Lab</h2>
-<p>We welcome applications for PhD and MPhil study, postdoctoral positions and research assistant roles. Undergraduate students and visiting researchers are also welcome.</p>
-<a class="join-highlight" href="pages/ra.html">
-  <svg aria-hidden="true" viewBox="0 0 340 180" preserveAspectRatio="none" stroke="#76d8ff" fill="none" stroke-width="1.1">
-    <path d="M0 155 Q70 20 135 129 T265 95 T395 73"/>
-    <path d="M0 159 Q70 29 135 133 T265 101 T395 82"/>
-    <path d="M0 163 Q70 38 135 137 T265 107 T395 91"/>
-    <path d="M0 167 Q70 47 135 141 T265 113 T395 100"/>
-    <path d="M0 171 Q70 56 135 145 T265 119 T395 109"/>
-    <path d="M0 175 Q70 65 135 149 T265 125 T395 118"/>
-    <path d="M0 179 Q70 74 135 153 T265 131 T395 127"/>
-    <path d="M0 183 Q70 83 135 157 T265 137 T395 136"/>
-    <path d="M0 187 Q70 92 135 161 T265 143 T395 145"/>
-  </svg>
+<section class="folio wrap" id="join-us"><div class="ruled"><h2>Join the Lab</h2></div><div class="recruit"><div class="call"><p>We welcome applications for PhD and MPhil study, postdoctoral positions and research assistant roles. Undergraduate students and visiting researchers are also welcome.</p><a class="notice" href="pages/ra.html">
+
   <span class="opening-meta"><span class="opening-status">Now hiring</span>Research Assistant · Multiple positions</span>
   <strong>Advanced control of power electronic converters and renewable energy integration</strong>
-  <span class="opening-link">View job details</span>
-</a>
-<div class="join-opportunities">
-  <a class="join-opportunity" href="pages/mphil.html">
+  <span class="opening-link"><span>View job details</span><svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></span>
+</a></div><div class="paths"><a class="pathway" href="pages/mphil.html">
     <h3 translate="no">MPhil</h3>
     <span>Master of Philosophy</span>
-  </a>
-  <a class="join-opportunity" href="pages/phd.html">
+  <svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a><a class="pathway" href="pages/phd.html">
     <h3 translate="no">PhD</h3>
     <span>Doctor of Philosophy</span>
-  </a>
-  <a class="join-opportunity" href="pages/ra.html">
+  <svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a><a class="pathway" href="pages/ra.html">
     <h3 translate="no">RA</h3>
     <span>Research Assistant</span>
-  </a>
-  <a class="join-opportunity" href="pages/postdoc.html">
+  <svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a><a class="pathway" href="pages/postdoc.html">
     <h3 translate="no">Postdoc</h3>
     <span>Postdoctoral Researcher</span>
-  </a>
-</div>
-<p>For recruitment, research funding and project investment enquiries, please contact <a href="data/people/profile.html?id=lab-manager-shelley-liu&amp;from=join-us">Shelley Liu</a>.</p>
-<div class="join-contacts">
+  <svg aria-hidden="true" viewBox="0 0 32 32" class="pen-tip" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M3 26Q16 23 27 5M13 6L28 4Q25 11 26 19"/></svg></a></div></div><div class="desk"><p>For recruitment, research funding and project investment enquiries, please contact <a href="data/people/profile.html?id=lab-manager-shelley-liu&amp;from=join-us">Shelley Liu</a>.</p><div class="join-contacts">
 <a class="plain" href="mailto:shelley.liu@cityu.edu.hk">shelley.liu@cityu.edu.hk</a>
 <a class="plain" href="tel:+85234427718">3442 7718</a>
-</div>
-</div></div></section>
+</div></div></section></div>
 
 </main>
-<footer id="contact"><div class="wrap">
-<div class="contacts">
+
+<footer id="contact"><div class="wrap"><div class="contacts">
 <div><h3>Visit the Lab</h3><p>Room G7761, Green Zone, Yeung Kin Man Academic Building<br>City University of Hong Kong, Kowloon Tong</p></div>
 <div><h3>Contact</h3><p><a href="mailto:shelley.liu@cityu.edu.hk">shelley.liu@cityu.edu.hk</a><br><a href="tel:+85234427718">+852 3442 7718</a></p></div>
 <div><h3>Office Hours</h3><p>Mon–Fri, Hong Kong working days<br>9:30 am – 5:30 pm</p></div>
 <div><h3>Funded by</h3><img loading="lazy" class="funding-logo" src="assets/sponsor/JC.png" alt="The Hong Kong Jockey Club"></div></div>
-<div class="fineprint"><span>© 2026 JC STEM Lab of Future Energy Systems</span><details class="credits"><summary>Photo credits</summary><p>Photographs cropped for display.<br><a href="https://commons.wikimedia.org/wiki/File:REpower_5_Megawatt_Offshore_Wind_Turbines_and_Energy_Substation_(12815633564).jpg">Gary Norton / U.S. Department of Energy</a>, public domain.<br><a href="https://commons.wikimedia.org/wiki/File:ERCOTOperator_2.jpg">Dpysh w · ERCOT</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.<br><a href="https://unsplash.com/photos/electric-vehicle-charging-stations-along-a-city-street-Ul1tSmfdW0c">Bernd Dittrich</a>, <a href="https://unsplash.com/license">Unsplash</a>.<br><a href="https://commons.wikimedia.org/wiki/File:European_power_system_infrastructure.png">Fabian Hofmann · PyPSA-Eur</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.<br>Grid map cropped and shown with an alternate display palette.<br><a href="https://commons.wikimedia.org/wiki/File:Renewable_energy_park.jpg">hpgruesen · Wind and solar</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.<br><a href="https://commons.wikimedia.org/wiki/File:Desert_Sunlight_(52290008686).jpg">Bureau of Land Management California · Desert Sunlight</a>, public domain.</p></details></div>
+</div><div class="wrap end"><a href="#top" translate="no">© 2026 JC STEM Lab of Future Energy Systems</a>
+<details class="credits"><summary>Photo credits</summary><p><a href="https://commons.wikimedia.org/wiki/File:REpower_5_Megawatt_Offshore_Wind_Turbines_and_Energy_Substation_(12815633564).jpg">Gary Norton / U.S. Department of Energy</a>, public domain.<br>
+<a href="https://commons.wikimedia.org/wiki/File:2024-12-28_View_of_Wong_Tai_Sin_District_from_Fei_Ngo_Shan_Road.jpg">Alexkom000 · Wong Tai Sin</a> · <span>Adapted</span> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.<br>
+<a href="https://doi.org/10.1109/ACCESS.2019.2962717">Y. Zhang et al. (2020), Fig. 11</a> · <span>Adapted</span> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.<br>
+<a href="https://unsplash.com/photos/electric-vehicle-charging-stations-along-a-city-street-Ul1tSmfdW0c">Bernd Dittrich</a>, <a href="https://unsplash.com/license">Unsplash</a>.<br>
+<a href="https://commons.wikimedia.org/wiki/File:European_power_system_infrastructure.png">Fabian Hofmann · PyPSA-Eur</a> · <span>Adapted</span> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.<br>
+<a href="https://commons.wikimedia.org/wiki/File:Renewable_energy_park.jpg">hpgruesen · Wind and solar</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.<br>
+<a href="https://commons.wikimedia.org/wiki/File:Desert_Sunlight_(52290008686).jpg">Bureau of Land Management California · Desert Sunlight</a>, public domain.<br>
+<a href="https://commons.wikimedia.org/wiki/File:Run_Run_Shaw_Creative_Media_Centre.JPG">Kevink1103 · Run Run Shaw Creative Media Centre</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · <span>Adapted</span>.<br>
+<a href="https://commons.wikimedia.org/wiki/File:Yeung_Kin_Man_Academic_Building_%28HK_2023%29.jpg">Kaap bij Sneeuw · Yeung Kin Man Academic Building</a>, CC0.<br>
+<a href="https://commons.wikimedia.org/wiki/File:Castle_Peak_Power_Station_(Hong_Kong).jpg">Malcolm Koo · Castle Peak Power Station</a> · <span>Adapted</span> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.<br>
+<a href="https://doi.org/10.1016/j.egyai.2024.100463">H. Liu &amp; Z. Zhang (2025)</a> · Fig. 3 · <span>Adapted</span> · CC BY-NC 4.0; <a href="https://doi.org/10.1016/j.ijepes.2024.110097">X. Li, C. Yip, Z. Y. Dong, C. Zhang &amp; B. Wang (2024)</a>; <a href="https://doi.org/10.1109/TASE.2024.3486070">C. Ren, Z. Y. Dong, M. Skoglund, Y. Gao, T. Wang &amp; R. Zhang (2026)</a> · Fig. 2 · <span>Adapted</span> · CC BY 4.0.</p></details>
+
 <details class="credits visitors"><summary>Visitor map</summary><script async id="clstr_globe"
                         src="//clustrmaps.com/globe.js?d=HpSbav9lXBG3sLnfRtwdw0R3n9GyHPV-KBoGVoMnwsE"></script></details>
-</div></footer>
+</div></footer><a href="#top" class="topmark" aria-label="Back to top"><svg width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 28 28">
+<path d="M4 3H24M6 14L14 7L22 14M14 7V26"/></svg></a>
 
 </body>
 </html>

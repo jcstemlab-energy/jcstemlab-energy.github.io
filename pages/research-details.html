@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script defer src="../js/research.js?v=recruitment"></script>
+<script defer src="../js/research.js?v=lab-v5"></script>
 <title>Research Thrusts · JC STEM Lab of Future Energy Systems</title>
 <link rel="icon" href="../assets/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../research-studies.css?v=recruitment">
-<link rel="stylesheet" href="../js/i18n.css?v=blue-1">
+<link rel="stylesheet" href="../research-studies.css?v=lab-v5">
+<link rel="stylesheet" href="../js/i18n.css?v=lab-v5">
+  <link rel="stylesheet" href="../assets/brand.css?v=lab-v5">
 </head>
 <body class="research-detail">
 <header>
@@ -24,9 +24,9 @@
       <a data-site="contact" data-cn="联系我们" data-hk="聯絡我們">Contact</a>
     </nav>
     <div class="language-switch" role="group" aria-label="Language / 语言 / 語言">
-      <button data-lang="zh-Hans" aria-pressed="false" lang="zh-Hans" aria-label="简体中文">简体</button>
-      <button data-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button>
       <button data-lang="zh-Hant" aria-pressed="false" lang="zh-Hant" aria-label="繁體中文">繁體</button>
+      <button data-lang="en" aria-pressed="true" lang="en" aria-label="English">EN</button>
+      <button data-lang="zh-Hans" aria-pressed="false" lang="zh-Hans" aria-label="简体中文">简体</button>
     </div>
     <button class="menu" aria-label="Menu" aria-controls="global" aria-expanded="false"><svg width="22" height="22" aria-hidden="true" viewBox="0 0 22 22"><path d="M1 5H21M1 11H21M1 17H21" stroke="currentColor" stroke-width="1.8"/></svg></button>
   </div>
@@ -66,6 +66,7 @@
 </div>
 <small class="place"><span data-cn="香港机电工程署总部" data-hk="香港機電工程署總部">EMSD Headquarters, Hong Kong</span></small>
 </section>
+<section class="spread wind"><div class="wrap"><div class="chapter"><span data-cn="出力预测" data-hk="出力預測">Power forecasting</span><span></span>Energy and AI &nbsp; / &nbsp; 2025</div><h2><span data-cn="明天的光伏出力会落在哪个范围？" data-hk="明天的光伏出力會落在哪個範圍？">How much solar power can we count on tomorrow?</span></h2><p class="intro"><span data-cn="单个预测值很难反映光伏出力可能出现的波动。研究中，各场站保留本地的发电记录，共同训练模型，再分别估计次日各时段的出力范围。" data-hk="單個預測值很難反映光伏出力可能出現的波動。研究中，各場站保留本地的發電紀錄，共同訓練模型，再分別估計翌日各時段的出力範圍。">A single forecast cannot show how far solar output might depart from the expected value. Here, power plants train a shared model while keeping their production records on site. Each plant estimates a range of likely outputs for the following day.</span></p><div class="pair"><figure><h3><i>03</i><span data-cn="场站概率模型" data-hk="場站概率模型">Local probability model</span></h3><button class="plate" type="button" data-src="../assets/research/papers/wind-plate-3.png" aria-haspopup="dialog"><img loading="lazy" src="../assets/research/papers/wind-plate-3.png" alt="Local probability model" data-cn="场站概率模型" data-hk="場站概率模型"><span class="details"><span data-cn="查看原图 · 图 3" data-hk="查看原圖 · 圖 3">View original · Fig. 3</span> ↗</span></button><figcaption><span data-cn="场站的本地网络根据本站特征，估计光伏出力概率分布的参数。" data-hk="場站的本地網絡根據本站特徵，估計光伏出力概率分佈的參數。">The local network takes features from one plant and estimates the parameters of its output distribution.</span></figcaption></figure><figure><h3><i>06</i><span data-cn="光伏出力预测区间" data-hk="光伏出力預測區間">Solar prediction intervals</span></h3><button class="plate" type="button" data-src="../assets/research/papers/wind-plate-6.png" aria-haspopup="dialog"><img loading="lazy" src="../assets/research/papers/wind-plate-6.png" alt="Solar prediction intervals" data-cn="光伏出力预测区间" data-hk="光伏出力預測區間"><span class="details"><span data-cn="查看原图 · 图 6" data-hk="查看原圖 · 圖 6">View original · Fig. 6</span> ↗</span></button><figcaption><span data-cn="每列展示一个时段，蓝色色带对应 50% 至 90% 的预测区间。中间一行是论文提出的 DIFL 方法。" data-hk="每列展示一個時段，藍色色帶對應 50% 至 90% 的預測區間。中間一行是論文提出的 DIFL 方法。">Each column shows a different time window. The blue bands span prediction intervals from 50% to 90%. The middle row shows the proposed DIFL method.</span></figcaption></figure></div><p class="byline"><a href="https://doi.org/10.1016/j.egyai.2024.100463">H. Liu &amp; Z. Zhang</a> · <em>Energy and AI</em> (2025) &nbsp; / &nbsp; <a href="https://scholars.cityu.edu.hk/ws/portalfiles/portal/268779526/263699224.pdf#page=7"><span data-cn="图 3" data-hk="圖 3">Fig. 3</span></a> · <a href="https://scholars.cityu.edu.hk/ws/portalfiles/portal/268779526/263699224.pdf#page=13"><span data-cn="图 6" data-hk="圖 6">Fig. 6</span></a> · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY NC 4.0</a></p></div></section>
 <article class="wrap">
 <section class="study first">
 <div class="story">
@@ -157,7 +158,6 @@
 </section>
 <section id="papers" class="papers">
 <h2 data-cn="代表性论文" data-hk="代表性論文">Selected publications</h2>
-<p class="note" data-cn="现任成员姓名以粗体标示，部分论文发表于作者加入实验室之前。" data-hk="現任成員姓名以粗體標示，部分論文發表於作者加入實驗室之前。">Current members appear in bold. Some studies predate their authors’ time at the lab.</p>
 <details class="category" open>
   <summary><span data-cn="让电网接纳更多风电和光伏发电" data-hk="讓電網接納更多風電和光伏發電">Making Room for Wind and Solar Power</span><small>2</small></summary>
 <div class="paper" id="tii-2025-3641372" lang="en">
@@ -213,8 +213,7 @@
 </section>
 </div>
 <div class="study-credits">
-<p><span data-cn="题图（按屏幕比例裁切）：" data-hk="題圖（按螢幕比例裁切）：">Cover photograph (cropped for display): </span><a href="https://commons.wikimedia.org/wiki/File:Electrical_and_Mechanical_Services_Department_Headquarters_Photovoltaics.jpg">WiNG · Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p>
-<p data-cn="各图下方列有图源论文和使用许可。原图按页面尺寸缩放，图中文字保留原文。" data-hk="各圖下方列有圖源論文和使用許可。原圖按頁面尺寸縮放，圖中文字保留原文。">Each figure links to its source paper and licence. Figures are scaled for display with their original labels.</p>
+<p><span data-cn="题图：" data-hk="題圖：">Cover: </span><a href="https://commons.wikimedia.org/wiki/File:Electrical_and_Mechanical_Services_Department_Headquarters_Photovoltaics.jpg">WiNG · Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</p>
 </div>
 </template>
 <template data-category="smart-grid" data-name="Smart grid">
@@ -228,7 +227,34 @@
     <small class="place" data-cn="香港黄大仙 · 飞鹅山道远眺" data-hk="香港黃大仙 · 飛鵝山道遠眺">Wong Tai Sin, Hong Kong</small>
   </section>
 
-  <article class="wrap">
+  <section class="spread" id="voltage">
+<div class="wrap">
+<div class="chapter"><span data-cn="电压调节" data-hk="電壓調節">Voltage regulation</span><span></span>IEEE Access &nbsp; / &nbsp; 2020</div>
+<h2><span data-cn="一条馈线上的八套储能如何协同运行？" data-hk="一條饋線上的八套儲能如何協同運行？">How do eight batteries coordinate on a single feeder?</span></h2>
+<p class="intro"><span data-cn="屋顶光伏出力增加时，馈线电压也可能升高。在这个 43 节点配电网算例中，八套储能的控制器与相邻控制器交换信息，每五分钟调整一次出力。" data-hk="天台光伏出力增加時，饋線電壓也可能升高。在這個 43 節點配電網算例中，八套儲能的控制器與相鄰控制器交換資訊，每五分鐘調整一次出力。">As rooftop solar output rises, so can feeder voltages. In this 43-bus simulation, eight battery controllers exchange information with their neighbours and adjust their power every five minutes.</span></p>
+<div class="pair">
+<figure>
+<h3><i>11</i><span data-cn="配电网模型" data-hk="配電網模型">Network model</span></h3>
+<button class="plate" type="button" data-src="../assets/research/papers/grid-paper-001.png" aria-haspopup="dialog">
+<svg class="feeder" aria-hidden="true" viewBox="0 0 1150 777" fill="currentColor" font-family="Source Sans 3,sans-serif" text-anchor="middle" font-size="23" font-weight="500">
+<g class="lines" fill="none" stroke="currentColor" stroke-width="3"><path pathLength="1" d="M40 396L152 396L350 396L640 396L814 396L974 396L1105 396"/><path pathLength="1" d="M40 396L40 470"/><path pathLength="1" d="M40 396L40 320"/><path pathLength="1" d="M152 396L152 320L152 242"/><path pathLength="1" d="M152 396L152 512L152 620L152 728"/><path pathLength="1" d="M152 620L86 620"/><path pathLength="1" d="M152 620L220 620"/><path pathLength="1" d="M152 512L274 512L380 512L380 620"/><path pathLength="1" d="M350 396L350 310L350 205L350 96L350 32"/><path pathLength="1" d="M290 96L350 96L412 96"/><path pathLength="1" d="M227 310L292 310L350 310L410 310"/><path pathLength="1" d="M410 246L410 310L410 365"/><path pathLength="1" d="M350 205L466 205L542 205L542 265"/><path pathLength="1" d="M542 310L640 310L640 205"/><path pathLength="1" d="M640 310L640 396L640 512L640 620"/><path pathLength="1" d="M814 396L814 512L814 620L814 728"/><path pathLength="1" d="M974 310L974 396L974 483"/></g>
+<g class="links" fill="none" stroke="currentColor" stroke-dasharray=".026 .018" stroke-width="3"><path pathLength="1" d="M797 36L1000 36L1080 110L1000 185L910 185L797 185L743 110L797 36"/><path pathLength="1" d="M797 36L1080 110L910 110L797 36"/><path pathLength="1" d="M743 110L910 110L910 185"/><path pathLength="1" d="M797 185L910 110"/></g>
+<g class="subnet"><g transform="translate(910,185)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E1</text></g><g transform="translate(1080,110)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E2</text></g><g transform="translate(1000,185)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E3</text></g><g transform="translate(797,185)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E4</text></g><g transform="translate(743,110)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E5</text></g><g transform="translate(910,110)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E6</text></g><g transform="translate(797,36)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E7</text></g><g transform="translate(1000,36)"><rect x="-27" y="-15" width="54" height="30" rx="2"/><text y="7">E8</text></g></g><g class="nodes"><g transform="translate(350,396)"><circle r="8"/></g><g transform="translate(640,396)"><circle r="8"/></g><g transform="translate(814,396)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E2</text></g><g transform="translate(974,396)"><circle r="8"/></g><g transform="translate(1105,396)"><circle r="8"/></g><g transform="translate(640,310)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="35" y="-22">E6</text></g><g transform="translate(542,310)"><path class="pv" d="M0 -15L15 0 0 15 -15 0Z"/></g><g transform="translate(640,205)"><circle r="8"/></g><g transform="translate(640,512)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E1</text></g><g transform="translate(640,620)"><circle r="8"/></g><g transform="translate(814,512)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="35" y="-22">E3</text></g><g transform="translate(814,620)"><circle r="8"/></g><g transform="translate(814,728)"><path class="pv" d="M0 -15L15 0 0 15 -15 0Z"/></g><g transform="translate(974,483)"><circle r="8"/></g><g transform="translate(974,310)"><circle r="8"/></g><g transform="translate(152,396)"><circle r="8"/></g><g transform="translate(152,512)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="35" y="-22">E4</text></g><g transform="translate(152,620)"><circle r="8"/></g><g transform="translate(152,728)"><path class="pv" d="M0 -15L15 0 0 15 -15 0Z"/></g><g transform="translate(40,396)"><circle r="8"/></g><g transform="translate(40,470)"><circle r="8"/></g><g transform="translate(40,320)"><circle r="8"/></g><g transform="translate(152,320)"><circle r="8"/></g><g transform="translate(152,242)"><circle r="8"/></g><g transform="translate(274,512)"><circle r="8"/></g><g transform="translate(380,512)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E5</text></g><g transform="translate(380,620)"><circle r="8"/></g><g transform="translate(220,620)"><circle r="8"/></g><g transform="translate(86,620)"><circle r="8"/></g><g transform="translate(350,310)"><circle r="8"/></g><g transform="translate(350,205)"><circle r="8"/></g><g transform="translate(350,96)"><circle r="8"/></g><g transform="translate(412,96)"><circle r="8"/></g><g transform="translate(410,310)"><circle r="8"/></g><g transform="translate(410,246)"><circle r="8"/></g><g transform="translate(410,365)"><circle r="8"/></g><g transform="translate(292,310)"><circle r="8"/></g><g transform="translate(227,310)"><circle r="8"/></g><g transform="translate(466,205)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E7</text></g><g transform="translate(542,205)"><rect class="battery" x="-11" y="-11" width="22" height="22"/><text class="key" x="-35" y="-22">E8</text></g><g transform="translate(542,265)"><path class="pv" d="M0 -15L15 0 0 15 -15 0Z"/></g><g transform="translate(350,32)"><circle r="8"/></g><g transform="translate(290,96)"><circle r="8"/></g></g><g><text x="350" y="432">1</text><text x="661" y="426">2</text><text x="835" y="426">3</text><text x="995" y="426">4</text><text x="1105" y="432">5</text><text x="616" y="339">6</text><text x="542" y="346">7</text><text x="640" y="184">8</text><text x="670" y="519">9</text><text x="670" y="627">10</text><text x="844" y="519">11</text><text x="844" y="627">12</text><text x="844" y="735">13</text><text x="1004" y="490">14</text><text x="1004" y="317">15</text><text x="126" y="428">16</text><text x="173" y="542">17</text><text x="126" y="652">18</text><text x="182" y="735">19</text><text x="14" y="428">20</text><text x="10" y="477">21</text><text x="10" y="327">22</text><text x="122" y="327">23</text><text x="122" y="249">24</text><text x="274" y="491">25</text><text x="354" y="544">26</text><text x="410" y="627">27</text><text x="250" y="627">28</text><text x="86" y="653">29</text><text x="324" y="342">30</text><text x="320" y="212">31</text><text x="324" y="128">32</text><text x="442" y="103">33</text><text x="384" y="342">34</text><text x="382" y="254">35</text><text x="442" y="371">36</text><text x="292" y="346">37</text><text x="227" y="346">38</text><text x="466" y="241">39</text><text x="572" y="212">40</text><text x="572" y="272">41</text><text x="320" y="39">42</text><text x="260" y="103">43</text></g></svg>
+<span class="legend"><b>■</b> <span data-cn="储能" data-hk="儲能">Battery</span> <b>◆</b> <span data-cn="光伏" data-hk="光伏">Solar PV</span> <b>┄</b> <span data-cn="通信链路" data-hk="通訊鏈路">Communication</span></span>
+<span class="details"><span data-cn="查看原图 · 图 11" data-hk="查看原圖 · 圖 11">View original · Fig. 11</span> ↗</span></button>
+<figcaption><span data-cn="四处光伏接入配电网。右上角的虚线图表示各储能控制器之间的直接通信关系。" data-hk="四處光伏接入配電網。右上角的虛線圖表示各儲能控制器之間的直接通訊關係。">Four solar installations feed into the network. The inset shows which battery controllers communicate directly.</span></figcaption>
+</figure>
+<figure>
+<h3><i>12</i><span data-cn="两小时储能出力" data-hk="兩小時儲能出力">Battery output over two hours</span></h3>
+<button class="plate" type="button" data-src="../assets/research/papers/sg-fig12.png" aria-haspopup="dialog">
+<img loading="lazy" src="../assets/research/papers/sg-fig12.png" alt="Output power of eight batteries over 120 minutes" data-cn="八套储能在 120 分钟内的出力曲线" data-hk="八套儲能在 120 分鐘內的出力曲線">
+<span class="details"><span data-cn="查看原图 · 图 12" data-hk="查看原圖 · 圖 12">View original · Fig. 12</span> ↗</span></button>
+<figcaption><span data-cn="各套储能的出力大小和持续时间不同。第二段出力期间，3 号储能的功率达到 0.75 MW。" data-hk="各套儲能的出力大小和持續時間不同。第二段出力期間，3 號儲能的功率達到 0.75 MW。">The batteries respond at different power levels and for different lengths of time. Unit 3 reaches 0.75 MW in the second interval.</span></figcaption>
+</figure>
+</div>
+<p class="byline"><a href="https://doi.org/10.1109/ACCESS.2019.2962717">Y. Zhang, K. Meng, F. Luo, H. Yang, J. Zhu &amp; Z. Y. Dong</a> · <em>IEEE Access</em> 8 (2020), 7331 &nbsp; / &nbsp; <a href="https://scholars.cityu.edu.hk/ws/portalfiles/portal/192460285/191674319.pdf#page=10"><span data-cn="图 11 据原图重绘 · 图 12 原图" data-hk="圖 11 據原圖重繪 · 圖 12 原圖">Fig. 11 redrawn · Fig. 12 original</span></a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</div></section>
+<article class="wrap">
     <section class="study first">
       <div class="story">
         <p class="kicker" data-cn="量测与感知" data-hk="量測與感知">Grid observability</p>
@@ -319,17 +345,16 @@
     </section>
     <section id="papers" class="papers">
       <h2 data-cn="代表性论文" data-hk="代表性論文">Selected publications</h2>
-<p class="note" data-cn="现任成员姓名以粗体标示，部分论文发表于作者加入实验室之前。† 曾任实验室博士后。" data-hk="現任成員姓名以粗體標示，部分論文發表於作者加入實驗室之前。† 曾任實驗室博士後。">Current members appear in bold. Some studies predate their authors’ time at the lab. † Former postdoctoral researcher.</p>
 <details class="category" open><summary><span data-cn="电网监测与状态估计" data-hk="電網監測與狀態估計">Grid monitoring and state estimation</span><small>3</small></summary>
 <div class="paper" id="state" lang="en"><time datetime="2025">2025</time><div><h3><a href="https://doi.org/10.1109/TSG.2025.3552958">A Gaussian Process-Regularized Graphical Learning Method for Distribution System State Estimation Using Extremely Scarce State Variable Labels</a></h3><p><strong><a data-profile="phd26-hujiaxiang">Jiaxiang Hu</a></strong>, Qianwen Xu</p><p><em>IEEE Transactions on Smart Grid</em> 16(4), 3359–3376.</p></div></div>
 <div class="paper" id="supply" lang="en"><time datetime="2025">2025</time><div><h3><a href="https://doi.org/10.1109/TSG.2024.3396462">Transformer-Customer Connectivity Relationship Identification for Low-Voltage Distribution System With High Penetration of Household PV Systems</a></h3><p>Liang Li, Jian Zhao, Xiaoyu Wang, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Yinjie Zhu</p><p><em>IEEE Transactions on Smart Grid</em> 16(1), 356–368.</p></div></div>
-<div class="paper" id="sensor" lang="en"><time datetime="2026">2026</time><div><h3><a href="https://doi.org/10.1109/TCE.2026.3680386">Risk-Aware AIoT-Based Fault Detection for Power Line Monitoring in Consumer Energy Systems</a></h3><p>Tianjing Wang<sup>†</sup>, Sunhua Huang, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, <strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p><p><em>IEEE Transactions on Consumer Electronics</em> 72(2), 4018–4028.</p></div></div>
+<div class="paper" id="sensor" lang="en"><time datetime="2026">2026</time><div><h3><a href="https://doi.org/10.1109/TCE.2026.3680386">Risk-Aware AIoT-Based Fault Detection for Power Line Monitoring in Consumer Energy Systems</a></h3><p><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a>, Sunhua Huang, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, <strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p><p><em>IEEE Transactions on Consumer Electronics</em> 72(2), 4018–4028.</p></div></div>
 </details>
 <details class="category"><summary><span data-cn="主动配电网控制" data-hk="主動配電網控制">Active distribution networks</span><small>4</small></summary>
 <div class="paper" id="graph" lang="en"><time datetime="2026">2026</time><div><h3><a href="https://doi.org/10.1109/TSG.2026.3653973">Extended Graph-Enabled Deep Reinforcement Learning for Robust Distribution System Voltage Control Using Inaccurate Topology Information</a></h3><p><strong><a data-profile="phd26-hujiaxiang">Jiaxiang Hu</a></strong>, Di Cao, Qianwen Xu, Weihao Hu</p><p><em>IEEE Transactions on Smart Grid</em> 17(4), 2777–2796.</p></div></div>
 <div class="paper" id="guide" lang="en"><time datetime="2024">2024</time><div><h3><a href="https://doi.org/10.1109/TSG.2023.3337843">Optimal Volt/Var Control for Unbalanced Distribution Networks With Human-in-the-Loop Deep Reinforcement Learning</a></h3><p>Xianzhuo Sun, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Jing Qiu, Huichuan Liu, Huayi Wu, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong></p><p><em>IEEE Transactions on Smart Grid</em> 15(3), 2639–2651.</p></div></div>
 <div class="paper" id="mobile" lang="en"><time datetime="2024">2024</time><div><h3><a href="https://doi.org/10.1109/TSG.2023.3339617">When Mobile Energy Meets Active Distribution Networks: A Security–Economic Coordination Perspective</a></h3><p><strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Christine Yip</p><p><em>IEEE Transactions on Smart Grid</em> 15(3), 3126–3140.</p></div></div>
-<div class="paper" id="prevent" lang="en"><time datetime="2026">2026</time><div><h3><a href="https://doi.org/10.1109/TR.2026.3709772">AI-Driven Adaptive and Preventive Management of Distribution Networks Using Dynamic Contingency-Aware Graph Attention Network</a></h3><p>Shuying Lai, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Jiawei Zhang, Jing Qiu, Tianjing Wang<sup>†</sup>, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, Junhua Zhao</p><p><em>IEEE Transactions on Reliability</em> 75, 2638–2652.</p></div></div>
+<div class="paper" id="prevent" lang="en"><time datetime="2026">2026</time><div><h3><a href="https://doi.org/10.1109/TR.2026.3709772">AI-Driven Adaptive and Preventive Management of Distribution Networks Using Dynamic Contingency-Aware Graph Attention Network</a></h3><p>Shuying Lai, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Jiawei Zhang, Jing Qiu, <a data-profile="postdoc-tianjing-wang">Tianjing Wang</a>, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, Junhua Zhao</p><p><em>IEEE Transactions on Reliability</em> 75, 2638–2652.</p></div></div>
 </details>
 <details class="category"><summary><span data-cn="极端天气与电网韧性" data-hk="極端天氣與電網韌性">Extreme weather and grid resilience</span><small>2</small></summary>
 <div class="paper" id="climate" lang="en"><time datetime="2025">2025</time><div><h3><a href="https://doi.org/10.1109/TSG.2025.3585277">Meteorological-Electrical Integrated Real-Time Resilience Assessment for Power Systems Based on Deep Learning Methods</a></h3><p>Zhengyang Hu, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Xianzhuo Sun, Jiaqi Ruan, Xinyi Yang, Tong Qian, Wenzhuo Shi</p><p><em>IEEE Transactions on Smart Grid</em> 16(5), 3700–3713.</p></div></div>
@@ -337,7 +362,7 @@
 </details>
 <details class="category"><summary><span data-cn="微电网与供电恢复" data-hk="微電網與供電恢復">Microgrids and service restoration</span><small>5</small></summary>
 <div class="paper" id="sharing" lang="en"><time datetime="2024">2024</time><div><h3><a href="https://doi.org/10.1109/TSG.2024.3353733">An Autonomous Finite-Time Backstepping Control for Decentralized Automatic Power Sharing of Hybrid Energy Storage Systems in DC Microgrids</a></h3><p>Xiangke Li, Minghao Wang, Wentao Jiang, Chaoyu Dong, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Xiaohua Wu</p><p><em>IEEE Transactions on Smart Grid</em> 15(4), 3348–3360.</p></div></div>
-<div class="paper" id="consensus" lang="en"><time datetime="2026">2026</time><div><h3><a href="https://doi.org/10.1109/TIA.2026.3717533">Distributed Control of DC Microgrids Using Virtual Power Tracking and Privacy-Preserving Dynamic Average Consensus</a></h3><p><strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Shuying Lai, Tianjing Wang<sup>†</sup>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, <strong><a data-profile="phd24-litong">Tong Li</a></strong></p><p><em>IEEE Transactions on Industry Applications</em> · Online publication.</p></div></div>
+<div class="paper" id="consensus" lang="en"><time datetime="2026">2026</time><div><h3><a href="https://doi.org/10.1109/TIA.2026.3717533">Distributed Control of DC Microgrids Using Virtual Power Tracking and Privacy-Preserving Dynamic Average Consensus</a></h3><p><strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Shuying Lai, <a data-profile="postdoc-tianjing-wang">Tianjing Wang</a>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, <strong><a data-profile="phd24-litong">Tong Li</a></strong></p><p><em>IEEE Transactions on Industry Applications</em> · Online publication.</p></div></div>
 <div class="paper" id="radio" lang="en"><time datetime="2025">2025</time><div><h3><a href="https://doi.org/10.1109/TCE.2025.3593601">Resilience Enhancement for Electricity and Cellular Wireless Networks Using Mobile Energy Storage Systems</a></h3><p>Shuying Lai, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Renjie Mao, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, Jing Qiu, Xianzhuo Sun, Junhua Zhao</p><p><em>IEEE Transactions on Consumer Electronics</em> 71(3), 7622–7635.</p></div></div>
 <div class="paper" id="island" lang="en"><time datetime="2026">2026</time><div><h3><a href="https://doi.org/10.1109/TIA.2026.3679644">Robust Energy Management and Workload Allocation in Islanded Data Center Microgrids With Data-Driven Risk-Tunable Approach</a></h3><p><strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Guo Chen, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Shuying Lai, <strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="phd24-litong">Tong Li</a></strong></p><p><em>IEEE Transactions on Industry Applications</em> 62(5), 8452–8464.</p></div></div>
 <div class="paper" id="secondary" lang="en"><time datetime="2025">2025</time><div><h3><a href="https://doi.org/10.1109/TASE.2025.3624598">Distributed Secondary Control of DC Microgrids Under Unreliable Communication Networks</a></h3><p>Haihua Guo, Xiaoran Dai, Siqi Bu, <strong><a data-profile="faculty-zijunzhang">Zijun Zhang</a></strong></p><p><em>IEEE Transactions on Automation Science and Engineering</em> 22, 22900–22911.</p></div></div>
@@ -345,8 +370,7 @@
     </section>
   </div>
 <div class="study-credits">
-<p data-cn="各图下方列有图源论文和使用许可。原图按页面尺寸缩放，图中文字保留原文。" data-hk="各圖下方列有圖源論文和使用許可。原圖按頁面尺寸縮放，圖中文字保留原文。">Each figure links to its source paper and licence. Figures are scaled for display with their original labels.</p>
-    <p><span data-cn="题图（按屏幕比例裁切）：" data-hk="題圖（按螢幕比例裁切）：">Cover photograph (cropped for display): </span><a href="https://commons.wikimedia.org/wiki/File:2024-12-28_View_of_Wong_Tai_Sin_District_from_Fei_Ngo_Shan_Road.jpg">Alexkom000 · Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    <p><span data-cn="题图：" data-hk="題圖：">Cover: </span><a href="https://commons.wikimedia.org/wiki/File:2024-12-28_View_of_Wong_Tai_Sin_District_from_Fei_Ngo_Shan_Road.jpg">Alexkom000 · Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
 </div>
 </template>
 <template data-category="smart-cities" data-name="Smart cities">
@@ -359,6 +383,7 @@
 </div>
 <small class="place"><span data-cn="香港太平山顶" data-hk="香港太平山頂">Victoria Peak, Hong Kong</span></small>
 </section>
+<section class="spread charge"><div class="wrap"><div class="chapter"><span data-cn="电动交通" data-hk="電動交通">Electric mobility</span><span></span>Int. J. Electr. Power Energy Syst. &nbsp; / &nbsp; 2024</div><h2><span data-cn="电动汽车在哪里充电，何时充电？" data-hk="電動汽車在哪裏充電，何時充電？">Where and when should electric vehicles charge?</span></h2><p class="intro"><span data-cn="同一条馈线上的充电站，接入位置不同，运行条件也会不同。研究考察了快充站和慢充站如何调整充电计划，使三相不平衡的配电网能够接入更多屋顶光伏。" data-hk="同一條饋線上的充電站，接入位置不同，運行條件也會不同。研究考察了快充站和慢充站如何調整充電計劃，使三相不平衡的配電網能夠接入更多天台光伏。">Two stations on the same feeder can face very different conditions. This study looks at how fast and slow chargers can adjust their schedules to help an unbalanced distribution network accommodate more rooftop solar.</span></p><div class="pair"><figure><h3><i>02</i><span data-cn="充电站接入模型" data-hk="充電站接入模型">Charging station locations</span></h3><button class="plate" type="button" data-src="../assets/research/papers/charge-plate-2.png" aria-haspopup="dialog"><img loading="lazy" src="../assets/research/papers/charge-plate-2.png" alt="Charging station locations" data-cn="充电站接入模型" data-hk="充電站接入模型"><span class="details"><span data-cn="查看原图 · 图 2" data-hk="查看原圖 · 圖 2">View original · Fig. 2</span> ↗</span></button><figcaption><span data-cn="改造后的 IEEE 34 节点馈线图标出了算例中的光伏接入点、快充站和慢充站。" data-hk="改造後的 IEEE 34 節點饋線圖標出了算例中的光伏接入點、快充站和慢充站。">The modified IEEE 34-bus feeder shows the solar installations and the fast and slow chargers used in the simulations.</span></figcaption></figure><figure><h3><i>06</i><span data-cn="三相充电功率" data-hk="三相充電功率">Three-phase charging power</span></h3><button class="plate" type="button" data-src="../assets/research/papers/charge-plate-6.png" aria-haspopup="dialog"><img loading="lazy" src="../assets/research/papers/charge-plate-6.png" alt="Three-phase charging power" data-cn="三相充电功率" data-hk="三相充電功率"><span class="details"><span data-cn="查看原图 · 图 6" data-hk="查看原圖 · 圖 6">View original · Fig. 6</span> ↗</span></button><figcaption><span data-cn="在算例 3 中，橙色圆点和绿色三角分别表示节点 850 的慢充站与节点 862 的快充站。每排对应一个相别。" data-hk="在算例 3 中，橙色圓點和綠色三角分別表示節點 850 的慢充站與節點 862 的快充站。每排對應一個相別。">In Case 3, the orange circles show the slow charger at bus 850. The green triangles show the fast charger at bus 862. Each row represents one phase.</span></figcaption></figure></div><p class="byline"><a href="https://doi.org/10.1016/j.ijepes.2024.110097">X. Li, C. Yip, Z. Y. Dong, C. Zhang &amp; B. Wang</a> · <em>Int. J. Electr. Power Energy Syst.</em> (2024) &nbsp; / &nbsp; <a href="https://scholars.cityu.edu.hk/ws/portalfiles/portal/249594259/234581059.pdf#page=7"><span data-cn="图 2" data-hk="圖 2">Fig. 2</span></a> · <a href="https://scholars.cityu.edu.hk/ws/portalfiles/portal/249594259/234581059.pdf#page=9"><span data-cn="图 6" data-hk="圖 6">Fig. 6</span></a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY NC-ND 4.0</a></p></div></section>
 <article class="wrap">
 <section class="study first">
 <div class="story">
@@ -450,13 +475,12 @@
 </section>
 <section id="papers" class="papers">
 <h2 data-cn="代表性论文" data-hk="代表性論文">Selected publications</h2>
-<p class="note" data-cn="现任成员姓名以粗体标示，部分论文发表于作者加入实验室之前。† 曾任实验室博士后。" data-hk="現任成員姓名以粗體標示，部分論文發表於作者加入實驗室之前。† 曾任實驗室博士後。">Current members appear in bold. Some studies predate their authors’ time at the lab. † Former postdoctoral researcher.</p>
 <details class="category" open>
   <summary><span data-cn="沿城市出行路线规划充电设施" data-hk="沿城市出行路線規劃充電設施">Planning Charging Along Urban Routes</span><small>2</small></summary>
 <div class="paper" id="tits-2026-3670971" lang="en">
   <time datetime="2026">2026</time>
   <div><h3><a href="https://doi.org/10.1109/TITS.2026.3670971">Spatio-Temporal Graph-Based Grid Integration of Large-Scale Electric Vehicle With Heterogeneous Charging Flexibility Aggregation</a></h3>
-  <p>Shuying Lai, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Jing Qiu, Tianjing Wang<sup>†</sup>, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, Xianzhuo Sun, Junhua Zhao</p>
+  <p>Shuying Lai, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Jing Qiu, <a data-profile="postdoc-tianjing-wang">Tianjing Wang</a>, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, Xianzhuo Sun, Junhua Zhao</p>
   <p><em>IEEE Transactions on Intelligent Transportation Systems</em> 27(7), 7961–7973.</p></div></div>
 <div class="paper" id="tsg-2024-3355183" lang="en">
   <time datetime="2024">2024</time>
@@ -506,8 +530,7 @@
 </section>
 </div>
 <div class="study-credits">
-<p><span data-cn="题图（按屏幕比例裁切）：" data-hk="題圖（按螢幕比例裁切）：">Cover photograph (cropped for display): </span><a href="https://commons.wikimedia.org/wiki/File:Night_cityscape_from_Victoria_Peak,_Hong_Kong_2016-05-15.jpg">Benjamin Moore · Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</p>
-<p data-cn="各图下方列有图源论文和使用许可。原图按页面尺寸缩放，图中文字保留原文。" data-hk="各圖下方列有圖源論文和使用許可。原圖按頁面尺寸縮放，圖中文字保留原文。">Each figure links to its source paper and licence. Figures are scaled for display with their original labels.</p>
+<p><span data-cn="题图：" data-hk="題圖：">Cover: </span><a href="https://commons.wikimedia.org/wiki/File:Night_cityscape_from_Victoria_Peak,_Hong_Kong_2016-05-15.jpg">Benjamin Moore · Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</p>
 </div>
 </template>
 <template data-category="power-system-methods" data-name="Computational methods for power system operations and planning">
@@ -520,6 +543,7 @@
 </div>
 <small class="place"><span data-cn="青山发电厂" data-hk="青山發電廠">Castle Peak Power Station</span> · Malcolm Koo · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
 </section>
+<section class="spread ren"><div class="wrap"><div class="chapter"><span data-cn="动态安全评估" data-hk="動態安全評估">Dynamic security assessment</span><span></span>IEEE Trans. Autom. Sci. Eng. &nbsp; / &nbsp; 2026</div><h2><span data-cn="多个电网能否协同学习，评估故障风险？" data-hk="多個電網能否協同學習，評估故障風險？">Can power grids learn to assess risk together?</span></h2><p class="intro"><span data-cn="电网发生故障后，系统还能否保持安全运行？在这项仿真研究中，各参与方使用自身电网的数据训练本地模型，再由服务器汇总模型更新，供各方共同学习。" data-hk="電網發生故障後，系統還能否保持安全運行？在這項仿真研究中，各參與方使用自身電網的數據訓練本地模型，再由伺服器匯總模型更新，供各方共同學習。">Will the grid remain secure after a fault? In this simulation, each participant trains a local model on its own grid data. A server combines model updates so that the participants can learn from one another.</span></p><div class="pair"><figure><h3><i>02</i><span data-cn="混合模型结构" data-hk="混合模型結構">Hybrid model architecture</span></h3><button class="plate" type="button" data-src="../assets/research/papers/ren-plate-2.png" aria-haspopup="dialog"><img loading="lazy" src="../assets/research/papers/ren-plate-2.png" alt="Hybrid model architecture" data-cn="混合模型结构" data-hk="混合模型結構"><span class="details"><span data-cn="查看原图 · 图 2" data-hk="查看原圖 · 圖 2">View original · Fig. 2</span> ↗</span></button><figcaption><span data-cn="本地模型将量子线路与经典神经网络相结合。右侧放大图展示了单条量子线路的内部结构。" data-hk="本地模型將量子線路與經典神經網絡相結合。右側放大圖展示了單條量子線路的內部結構。">The local model combines quantum circuits with a classical neural network. The enlarged panel on the right shows a single circuit in detail.</span></figcaption></figure><figure><h3><i>07</i><span data-cn="准确率与损失" data-hk="準確率與損失">Accuracy and loss</span></h3><button class="plate" type="button" data-src="../assets/research/papers/ren-plate-7.png" aria-haspopup="dialog"><img loading="lazy" src="../assets/research/papers/ren-plate-7.png" alt="Accuracy and loss" data-cn="准确率与损失" data-hk="準確率與損失"><span class="details"><span data-cn="查看原图 · 图 7" data-hk="查看原圖 · 圖 7">View original · Fig. 7</span> ↗</span></button><figcaption><span data-cn="四幅子图给出算例 3 中的训练与测试结果。最右侧为论文提出的模型，左侧依次是三种经典模型的对照结果。" data-hk="四幅子圖給出算例 3 中的訓練與測試結果。最右側為論文提出的模型，左側依次是三種經典模型的對照結果。">The four panels compare training and testing in Case 3. Read the proposed model on the far right against the three classical baselines to its left.</span></figcaption></figure></div><p class="byline"><a href="https://doi.org/10.1109/TASE.2024.3486070">C. Ren, Z. Y. Dong, M. Skoglund, Y. Gao, T. Wang &amp; R. Zhang</a> · <em>IEEE Trans. Autom. Sci. Eng.</em> (2026) &nbsp; / &nbsp; <a href="https://scholars.cityu.edu.hk/ws/portalfiles/portal/523795668/257451401.pdf#page=7"><span data-cn="图 2" data-hk="圖 2">Fig. 2</span></a> · <a href="https://scholars.cityu.edu.hk/ws/portalfiles/portal/523795668/257451401.pdf#page=11"><span data-cn="图 7" data-hk="圖 7">Fig. 7</span></a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></div></section>
 <article class="wrap">
 <section class="study first">
 <div class="story">
@@ -611,7 +635,6 @@
 </section>
 <section id="papers" class="papers">
 <h2 data-cn="代表性论文" data-hk="代表性論文">Selected publications</h2>
-<p class="note" data-cn="现任成员姓名以粗体标示，部分论文发表于作者加入实验室之前。† 曾任实验室博士后。" data-hk="現任成員姓名以粗體標示，部分論文發表於作者加入實驗室之前。† 曾任實驗室博士後。">Current members appear in bold. Some studies predate their authors’ time at the lab. † Former postdoctoral researcher.</p>
 <details class="category" open>
   <summary><span data-cn="开关断开后的潮流计算" data-hk="開關斷開後的潮流計算">Power Flow After a Switch Opens</span><small>2</small></summary>
 <div class="paper" id="tsg-2026-3719122" lang="en">
@@ -656,7 +679,7 @@
 <div class="paper" id="tsg-2026-3725044" lang="en">
   <time datetime="2026">2026</time>
   <div><h3><a href="https://doi.org/10.1109/TSG.2026.3725044">Virtual Power Plants Bidding Strategy Using Shared Idle Capacity of Electric Vehicles Considering Participation Willingness and Default Risk</a></h3>
-  <p><strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, Tianjing Wang<sup>†</sup>, Shuying Lai, Yan Li, Hongjun Gao, Jing Qiu, Junhua Zhao</p>
+  <p><strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, <a data-profile="postdoc-tianjing-wang">Tianjing Wang</a>, Shuying Lai, Yan Li, Hongjun Gao, Jing Qiu, Junhua Zhao</p>
   <p><em>IEEE Transactions on Smart Grid</em> · Online publication.</p></div></div>
 <div class="paper" id="tpwrs-2023-3266388" lang="en">
   <time datetime="2024">2024</time>
@@ -672,8 +695,7 @@
 </section>
 </div>
 <div class="study-credits">
-<p><span data-cn="题图（按屏幕比例裁切）：" data-hk="題圖（按螢幕比例裁切）：">Cover photograph (cropped for display): </span><a href="https://commons.wikimedia.org/wiki/File:Castle_Peak_Power_Station_(Hong_Kong).jpg">Malcolm Koo · Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
-<p data-cn="各图下方列有图源论文和使用许可。原图按页面尺寸缩放，图中文字保留原文。" data-hk="各圖下方列有圖源論文和使用許可。原圖按頁面尺寸縮放，圖中文字保留原文。">Each figure links to its source paper and licence. Figures are scaled for display with their original labels.</p>
+<p><span data-cn="题图：" data-hk="題圖：">Cover: </span><a href="https://commons.wikimedia.org/wiki/File:Castle_Peak_Power_Station_(Hong_Kong).jpg">Malcolm Koo · Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
 </div>
 </template>
 </body>

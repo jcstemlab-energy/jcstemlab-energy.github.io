@@ -203,7 +203,7 @@
         switcher.dataset.languageSwitch = '';
         switcher.setAttribute('role', 'group');
         switcher.setAttribute('aria-label', 'Language / 语言 / 語言');
-        const options = [['zh-Hans', '简体', '简体中文'], ['en', 'EN', 'English'], ['zh-Hant', '繁體', '繁體中文']];
+        const options = [['zh-Hant', '繁體', '繁體中文'], ['en', 'EN', 'English'], ['zh-Hans', '简体', '简体中文']];
         for (const [code, label, description] of options) {
             const button = document.createElement('button');
             button.type = 'button';

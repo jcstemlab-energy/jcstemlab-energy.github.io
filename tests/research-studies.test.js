@@ -19,7 +19,12 @@ for (const [name, { slug }] of Object.entries(areas)) {
         const { body } = page;
         assert.equal((body.match(/<h1\b/g) || []).length, 1);
         assert.equal((body.match(/class="story"/g) || []).length, 4);
-        assert.equal((body.match(/<figure>/g) || []).length, 4);
+        const spread = body.match(/<section class="spread[^]*?<\/section>/)[0];
+        assert.equal((spread.match(/class="plate"/g) || []).length, 2);
+        assert.equal((spread.match(/<figcaption>/g) || []).length, 2);
+        assert.ok(spread.includes('https://doi.org/10.'));
+        assert.ok(spread.includes('creativecommons.org/licenses/'));
+        assert.equal((body.replace(spread, '').match(/<figure>/g) || []).length, 4);
         assert.equal((body.match(/<details class="category"/g) || []).length, 4);
         for (const [, img] of body.matchAll(/(?:data-)?src="([^"]+)"/g)) {
             assert.ok(fs.existsSync(path.join(root, 'pages', img)), img);
@@ -50,18 +55,19 @@ for (const [name, { slug }] of Object.entries(areas)) {
 test('Research detail typography follows the home page in all three languages', () => {
     const shared = fs.readFileSync(path.join(root, 'js/i18n.css'), 'utf8');
     const css = fs.readFileSync(path.join(root, 'research-studies.css'), 'utf8');
-    assert.ok(html.includes('fonts.googleapis.com/css2?family=Inter:'));
+    assert.ok(html.includes('assets/brand.css'));
     assert.ok(html.includes('js/i18n.css'));
-    assert.ok(shared.includes('--sans: Inter, "Segoe UI", Arial, sans-serif'));
-    assert.ok(shared.includes(':lang(zh-Hans) { --sans: Inter, "PingFang SC", "Microsoft YaHei"'));
-    assert.ok(shared.includes(':lang(zh-Hant) { --sans: Inter, "PingFang TC", "Microsoft JhengHei"'));
+    assert.ok(shared.includes('--sans: "Source Sans 3", "Segoe UI", Arial, sans-serif'));
+    assert.ok(shared.includes(':lang(zh-Hans) { --sans: "Source Sans 3", "PingFang SC", "Microsoft YaHei"'));
+    assert.ok(shared.includes(':lang(zh-Hant) { --sans: "Source Sans 3", "PingFang TC", "Microsoft JhengHei"'));
     assert.match(css, /body\s*\{[^}]*font:[^;]*var\(--sans\)/);
-    assert.doesNotMatch(css, /Georgia|Times New Roman|SimSun|Songti|--serif/i);
+    assert.match(css, /--serif:\s*"Source Serif 4"/);
 });
 
 for (const [slug, {body}] of templates) {
     test(slug + ': complete figures with linked paper credit and translated descriptions', () => {
-        for (const [, figure] of body.matchAll(/<figure>([\s\S]+?)<\/figure>/g)) {
+        const topics = body.slice(body.indexOf('<article class="wrap">'));
+        for (const [, figure] of topics.matchAll(/<figure>([\s\S]+?)<\/figure>/g)) {
             const src = figure.match(/<img [^>]*src="([^"]+)"/)?.[1];
             assert.ok(src && !src.endsWith('.svg'), src);
             assert.ok(figure.includes('data-src="' + src + '"'));
