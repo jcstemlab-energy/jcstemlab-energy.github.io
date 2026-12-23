@@ -10,6 +10,23 @@
     --sans: Inter, "Segoe UI", Arial, sans-serif;
     font-family: var(--sans);
 }
+header .container > .section-return { margin-top: 6.5rem; }
+header .section-return + .header-content .profile-info { padding-top: 1rem; }
+#main-nav + main > .section:has(.section-return),
+#main-nav + main > .seminar-container { padding-top: 6.5rem; }
+
+/* A consistent return control before the page heading. */
+a.section-return {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    min-height: 44px;
+    font: 600 1rem/1.4 var(--sans);
+    color: var(--primary-dark);
+    text-decoration: none;
+}
+a.section-return::before { content: '←'; font-size: 1.25em; }
+a.section-return:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: 4px; }
 :root:lang(zh-Hans) { --sans: Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
 :root:lang(zh-Hant) { --sans: Inter, "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif; }
 

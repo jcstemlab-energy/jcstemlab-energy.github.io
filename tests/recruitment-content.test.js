@@ -16,13 +16,11 @@ test('Join the Lab has four distinct role enquiries in the requested order and i
         ['RA', 'Research Assistant', '研究助理', '研究助理'],
         ['Postdoc', 'Postdoctoral Researcher', '博士后研究员', '博士後研究員']
     ];
-    const cards = [...joinSection.matchAll(/<a\b[^>]*href="(mailto:[^"]+\?subject=[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+    const cards = [...joinSection.matchAll(/<a class="join-opportunity" href="([^"]+)">([\s\S]*?)<\/a>/g)];
     assert.equal(cards.length, roles.length);
     cards.forEach(([, href, card], index) => {
         const [role, english, simplified, traditional] = roles[index];
-        const mail = new URL(href);
-        assert.equal(mail.pathname, 'shelley.liu@cityu.edu.hk');
-        assert.equal(mail.searchParams.get('subject'), role + ' enquiry');
+        assert.equal(href, 'pages/' + role.toLowerCase() + '.html');
         assert.equal(card.match(/<h3\b[^>]*>([^<]+)<\/h3>/)?.[1], role);
         assert.ok(card.includes('>' + english + '<'), role);
         assert.equal(translate(english, 'zh-Hans'), simplified);
@@ -33,9 +31,51 @@ test('Join the Lab has four distinct role enquiries in the requested order and i
 test('Join Us advertises all four recruitment types with the existing contact details', () => {
     const introduction = joinSection.match(/<p>(We welcome[^<]+)<\/p>/)[1];
     assert.match(introduction, /PhD and MPhil study, postdoctoral positions and research assistant roles/);
-    assert.match(joinSection, /href="data\/people\/profile.html\?id=lab-manager-shelley-liu"[^>]*>Shelley Liu<\/a>/);
+    assert.match(joinSection, /href="data\/people\/profile.html\?id=lab-manager-shelley-liu&amp;from=join-us"[^>]*>Shelley Liu<\/a>/);
     assert.match(joinSection, /href="mailto:shelley\.liu@cityu\.edu\.hk">shelley\.liu@cityu\.edu\.hk<\/a>/);
     assert.match(joinSection, /href="tel:\+85234427718">3442 7718<\/a>/);
+});
+
+test('role pages have a local return path and only RA advertises specific requirements', () => {
+    for (const role of ['ra','mphil','phd','postdoc']) {
+        const file = path.join(__dirname, '..', 'pages', role + '.html');
+        assert.ok(fs.existsSync(file), role);
+        const html = fs.readFileSync(file, 'utf8');
+        const main = html.match(/<main\b[^>]*>([\s\S]+?)<\/main>/)[1];
+        assert.match(main, /class="section-return" href="\.\.\/index.html#join-us"/);
+        assert.match(main, /mailto:shelley\.liu@cityu\.edu\.hk"/);
+        assert.match(main, /Shelley Liu/);
+        if (role === 'ra') {
+            for (const term of ['INPC','ANPC','DPWM','PCS','MATLAB/Simulink','HIL','FPGA']) assert.ok(main.includes(term),term);
+            assert.match(main, /master’s degree or higher/i);
+            assert.match(main, /one or more/i);
+        } else {
+            assert.match(main, /tel:\+85234427718/);
+            assert.doesNotMatch(main, /requirements|master’s degree/i);
+        }
+        for (const [, str] of main.matchAll(/>([^<>]+)</g)) {
+            if (!/[a-z]/i.test(str) || /@|https:/.test(str)) continue;
+            const decoded = str.replaceAll('&amp;', '&');
+            for (const lang of ['zh-Hans','zh-Hant']) assert.notEqual(translate(decoded, lang), decoded, decoded);
+        }
+    }
+});
+
+test('detail pages offer section returns and member links distinguish sources', () => {
+    for (const [file, hash] of Object.entries({
+        'pages/team.html':'team', 'pages/publications.html':'publications',
+        'pages/all-news.html':'latest-news', 'data/people/profile.html':'team',
+        'pages/seminar-detail.html':'latest-news', 'pages/research-index.html':'research'
+    })) {
+        const html = fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
+        assert.ok(html.includes('class="section-return" href="' + (file.startsWith('data')?'../../':'../') + 'index.html#' + hash + '"'), file);
+    }
+    assert.match(homepage, /faculty-zydong&amp;from=about/);
+    assert.match(homepage, /lab-manager-shelley-liu&amp;from=join-us/);
+    const study = fs.readFileSync(path.join(__dirname, '../pages/research-details.html'), 'utf8');
+    const sections = study.split('<template data-category=');
+    assert.equal(sections.length, 5); // fallback and four study pages
+    for (const section of sections) assert.match(section, /class="back"[^>]*>Back to Research Thrusts/);
 });
 
 test('the added recruitment titles are translated to both Chinese variants', () => {

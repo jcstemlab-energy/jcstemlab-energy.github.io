@@ -3,6 +3,36 @@
  * 用于动态加载团队成员档案页面
  */
 
+// Resolve only known local pages. Direct links keep the static team fallback.
+const source = new URLSearchParams(location.search);
+const returnLink = document.querySelector('.profile-return a');
+const memberAnchor = '#member-' + encodeURIComponent(source.get('id') || '');
+switch (source.get('from')) {
+    case 'directory':
+        returnLink.href = '../../pages/team.html' + memberAnchor;
+        returnLink.textContent = 'Back to the team directory';
+        break;
+    case 'team':
+        returnLink.href = '../../index.html' + memberAnchor;
+        break;
+    case 'about':
+        returnLink.href = '../../index.html#about';
+        returnLink.textContent = 'Back to About the Lab';
+        break;
+    case 'join-us':
+        returnLink.href = '../../index.html#join-us';
+        returnLink.textContent = 'Back to recruitment';
+        break;
+    case 'study': {
+        const study = new URL('../../pages/research-details.html', location.href);
+        study.searchParams.set('category', source.get('study') || '');
+        study.hash = source.get('paper') || '';
+        returnLink.href = study.href;
+        returnLink.textContent = 'Back to the research article';
+        break;
+    }
+}
+
 // 主函数
 document.addEventListener('DOMContentLoaded', function() {
     loadMemberProfile();

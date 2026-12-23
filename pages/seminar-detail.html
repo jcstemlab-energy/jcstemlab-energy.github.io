@@ -7,8 +7,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <title>Seminar Details | JC STEM Lab of Future Energy Systems</title>
     <link rel="stylesheet" href="../styles.css?v=blue-1">
-    <link rel="stylesheet" href="../js/i18n.css?v=blue-1">
-    <script defer src="../js/i18n-content.js"></script>
+    <link rel="stylesheet" href="../js/i18n.css?v=recruitment">
+    <script defer src="../js/i18n-content.js?v=recruitment"></script>
     <script defer src="../js/i18n.js?v=blue-2"></script>
 </head>
 <body>
@@ -25,7 +25,7 @@
                     <li><a href="../index.html#research">Research</a></li>
                     <li><a href="../index.html#team">Team</a></li>
                     <li><a href="../index.html#latest-news">News</a></li>
-                    <li><a href="../index.html#seminar" class="active">Seminars</a></li>
+                    <li><a href="../index.html#latest-news" class="active">Seminars</a></li>
                     <li><a href="../index.html#publications">Publications</a></li>
                 </ul>
             </div>
@@ -37,6 +37,7 @@
 
     <main>
         <div class="seminar-container">
+            <a class="section-return" href="../index.html#latest-news">Back to Latest News</a>
             <div class="seminar-header">
                 <h1 id="seminar-title">Seminar Title</h1>
                 <div class="seminar-speaker-info">
@@ -63,7 +64,7 @@
                 </div>
             </div>
 
-            <div style="text-align: center;"><div class="back-to-home"><a href="../index.html#seminar" class="btn btn-primary"><i class="fas fa-arrow-left"></i> Back to all seminars</a></div></div>
+            <div style="text-align: center;"><div class="back-to-home"><a href="../index.html#latest-news" class="btn btn-primary"><i class="fas fa-arrow-left"></i> Back to Latest News</a></div></div>
         </div>
     </main>
 
@@ -92,7 +93,7 @@
             const seminarId = getUrlParameter('id');
             if (!seminarId) {
                 // If no ID is provided, redirect to main page
-                window.location.href = '../index.html#seminar';
+                window.location.href = '../index.html#latest-news';
                 return;
             }
 
@@ -103,7 +104,7 @@
                     const seminar = seminars.find(s => s.id === seminarId);
                     if (!seminar) {
                         // If seminar not found, redirect to main page
-                        window.location.href = '../index.html#seminar';
+                        window.location.href = '../index.html#latest-news';
                         return;
                     }
 
@@ -172,7 +173,7 @@
                 })
                 .catch(error => {
                     console.error('Error loading seminar data:', error);
-                    window.location.href = '../index.html#seminar';
+                    window.location.href = '../index.html#latest-news';
                 });
         });
     </script>

@@ -138,13 +138,21 @@ time,.director small{display:block;font-size:.9rem;color:var(--primary);font-wei
   border:1px solid var(--line);
 }
 .join-opportunity h3{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:clamp(1.125rem,1.48vw,1.4rem)}
-.join-opportunity h3::after{
-  content:"";
-  width:19px;
-  height:19px;
-  flex:none;
-  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='1.7' stroke-linejoin='round'%3E%3Crect x='2' y='4.5' width='20' height='15' rx='2'/%3E%3Cpath d='m3 6 9 7 9-7'/%3E%3C/svg%3E");
-}
+.join-opportunity h3::after{content:"→";color:var(--primary);font-weight:500}
+.recruitment main{padding:clamp(20px,3.5vw,56px) 0 80px;overflow-wrap:anywhere}
+.recruitment article{max-width:54rem;margin:clamp(16px,3vw,40px) auto}
+.recruitment article h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:630;line-height:1.2;letter-spacing:-.025em}
+.recruitment article h1:lang(zh){font-size:clamp(1.5rem,7.4vw,3.2rem)}
+.recruitment article :is(h1,h3,.focus){text-wrap:balance}
+.recruitment article h2{border-top:1px solid var(--line);padding-top:26px;margin:40px 0 16px;font-size:clamp(1.4rem,2.2vw,1.8rem)}
+.recruitment article h3{font-size:1.18rem;line-height:1.45;margin:22px 0 8px;color:var(--primary-dark)}
+.recruitment article p,.recruitment article li{line-height:1.78;margin:0 0 12px}
+.recruitment article .focus{font-size:1.22rem;line-height:1.5;font-weight:500}
+.recruitment .openings{color:var(--muted)}
+.recruitment article :is(ul,ol){padding-inline-start:1.4em;margin-block:12px}
+.recruitment li::marker{color:var(--primary-dark)}
+.recruitment address{font-style:normal;display:grid;justify-items:start;gap:8px;margin-top:18px;font-size:1.1rem}
+.recruitment article a{color:var(--primary-dark);text-decoration:underline;text-underline-offset:4px}
 .join-opportunity span{display:block;margin-top:5px;color:var(--muted);line-height:1.4;font-size:.96rem;text-wrap:balance}
 .join-opportunity:is(:hover,:focus-visible){border-color:var(--primary);color:var(--primary)}
 .join-contacts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:16px}

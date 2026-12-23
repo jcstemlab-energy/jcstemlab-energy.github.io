@@ -20,8 +20,10 @@ nav a{color:var(--ink);text-decoration:none;padding:12px 0}
 .front{padding:56px 0 62px}
 .back,.kicker{font:600 13px/1.45 var(--sans);letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:14px}
 .back{width:fit-content;text-decoration:none}
-.back:hover{color:white;text-decoration:underline}
-.back::before,.kicker::before{content:"";width:33px;height:1.5px;background:currentColor}
+.back:hover{color:inherit;text-decoration:underline}
+.back::before{content:"←";font-size:1.4em}
+.back{min-height:44px}
+.kicker::before{content:"";width:33px;height:1.5px;background:currentColor}
 h1,h2{font-weight:700;text-wrap:balance}
 h1{font-size:clamp(3.5rem,5.6vw,5.25rem);line-height:1.04;letter-spacing:-.036em;margin:23px 0 22px}
 .front p{font-size:clamp(19px,1.53vw,24px);line-height:1.5;max-width:28em;text-wrap:pretty;letter-spacing:.002em}

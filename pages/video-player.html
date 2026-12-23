@@ -6,8 +6,8 @@
     <title>JC STEM Lab of Future Energy Systems - Video Player</title>
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="../styles.css?v=blue-1">
-    <link rel="stylesheet" href="../js/i18n.css?v=blue-1">
-    <script defer src="../js/i18n-content.js"></script>
+    <link rel="stylesheet" href="../js/i18n.css?v=recruitment">
+    <script defer src="../js/i18n-content.js?v=recruitment"></script>
     <script defer src="../js/i18n.js?v=blue-2"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -116,7 +116,7 @@
             .back-button {
                 top: 10px;
                 left: 10px;
-                padding: 10px 16px;
+                padding: 10px 12px;
                 font-size: 0.9rem;
             }
             
@@ -133,10 +133,7 @@
 </head>
 <body>
     <div class="video-player-container">
-        <button class="back-button" onclick="goBack()">
-            <i class="fas fa-arrow-left"></i>
-            Back to Home
-        </button>
+        <a class="back-button" href="../index.html#about"><i class="fas fa-arrow-left"></i> Back to About</a>
         
         <div class="video-info">
             <h1>JC STEM Lab Inauguration Ceremony</h1>
@@ -152,12 +149,7 @@
 
     <script>
         function goBack() {
-            // Try to go back in browser history, otherwise go to home page
-            if (document.referrer && document.referrer.includes(window.location.host)) {
-                window.history.back();
-            } else {
-                window.location.href = '../index.html';
-            }
+            location.assign(document.querySelector('.back-button').href);
         }
         
         // Handle video events

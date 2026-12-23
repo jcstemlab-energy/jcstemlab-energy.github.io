@@ -44,10 +44,18 @@
             document.title = one('h1').textContent + ' | JC STEM Lab of Future Energy Systems';
             nodes('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === code)));
             nodes('[data-site]').forEach(a => a.href = '../index.html?lang=' + code + '#' + a.dataset.site);
-            nodes('[data-profile]').forEach(a => {
-                a.href = '../data/people/profile.html?id=' + a.dataset.profile + '&lang=' + code;
-            });
-            one('.endlinks a:last-child').href = '../data/people/profile.html?id=faculty-zydong&lang=' + code;
+            for (const a of nodes('[data-profile], .endlinks a:last-child')) {
+                const profile = new URL('../data/people/profile.html', location.href);
+                profile.searchParams.set('id', a.dataset.profile || 'faculty-zydong');
+                profile.searchParams.set('lang', code);
+                if (template) {
+                    profile.searchParams.set('from', 'study');
+                    profile.searchParams.set('study', template.dataset.category);
+                    const paper = a.closest('.paper');
+                    if (paper?.id) profile.searchParams.set('paper', paper.id);
+                }
+                a.href = profile.href;
+            }
             for (const a of nodes('.alternative')) {
                 const url = new URL(a.href);
                 url.searchParams.set('lang', code);

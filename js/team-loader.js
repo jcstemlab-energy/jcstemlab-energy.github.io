@@ -34,6 +34,7 @@
     function profile(member) {
         const url = new URL('data/people/profile.html', root);
         url.searchParams.set('id', member.id);
+        url.searchParams.set('from', directory ? 'directory' : 'team');
         return url.href;
     }
 
@@ -82,7 +83,11 @@
         if (!directory) {
             const details = node('details', 'roster');
             const names = node('div');
-            for (const member of group.members) names.append(link(profile(member), member.title));
+            for (const member of group.members) {
+                const name = link(profile(member), member.title);
+                name.id = 'member-' + member.id;
+                names.append(name);
+            }
             details.append(node('summary', '', group.name), names);
             return details;
         }
@@ -111,8 +116,12 @@
                     if (picker.value) location.hash = picker.value;
                     picker.selectedIndex = 0;
                 };
-                const selected = document.getElementById(location.hash.slice(1));
-                if (selected && directory.contains(selected)) selected.scrollIntoView({behavior:'instant'});
+            }
+            const selected = document.getElementById(location.hash.slice(1));
+            if (selected && target.contains(selected)) {
+                const roster = selected.closest('details');
+                if (roster) roster.open = true;
+                selected.scrollIntoView({behavior:'instant', block: roster ? 'center' : 'start'});
             }
         } catch (error) {
             console.error('Team:', error);
