@@ -104,7 +104,7 @@
 
     async function load() {
         try {
-            const response = await fetch(new URL('data/team-members.json?v=qujiaqi', root));
+            const response = await fetch(new URL('data/team-members.json?v=bai26fall', root));
             if (!response.ok) throw Error(response.status);
             const {categories} = await response.json();
             const groups = categories.flatMap(c => c.subcategories)
