@@ -83,6 +83,7 @@
             // Names without a confirmed translation remain in English.
             ['Prof. YUAN, Liang', '袁亮教授', '袁亮教授'],
             ['Prof. WANG, Jian', '王健教授', '王健教授'],
+            ['Dr. QU, Jiaqi', '曲佳琪博士', '曲佳琪博士'],
             ['Dr. MENG, Xiangyu', '孟祥宇博士', '孟祥宇博士'],
             ['Prof. DONG, Zhao Yang', '董朝阳教授', '董朝陽教授'],
             ['Prof. JIANG, Chaoqiang', '江朝强教授', '江朝強教授'],
@@ -358,6 +359,16 @@
             ['Southwest Jiaotong University', '西南交通大学', '西南交通大學'],
             ['Lanzhou Jiaotong University', '兰州交通大学', '蘭州交通大學'],
             ['School of Electrical Engineering, Central South University', '中南大学电气工程学院', '中南大學電氣工程學院'],
+            ['Hong Kong Scholar, Associate Professor', '香江学者、副教授', '香江學者、副教授'],
+            ['School of Electrical Engineering, Hebei University of Technology', '河北工业大学电气工程学院', '河北工業大學電氣工程學院'],
+            ['Renewable power forecasting', '可再生能源发电功率预测', '可再生能源發電功率預測'],
+            ['Optimal operation of microgrids', '微电网运行优化', '微電網運行優化'],
+            ['Energy management of energy storage systems', '储能系统能量管理', '儲能系統能量管理'],
+            ['Beihang University', '北京航空航天大学', '北京航空航天大學'],
+            ['China Jiliang University', '中国计量大学', '中國計量大學'],
+            ['PhD in Measuring and Testing Technologies and Instruments', '测试计量技术及仪器博士', '測試計量技術及儀器博士'],
+            ['MS in Instrument Science and Technology', '仪器科学与技术硕士', '儀器科學與技術碩士'],
+            ['BEng in Measurement and Control Technology and Instruments', '测控技术与仪器工学学士', '測控技術與儀器工學學士'],
             ['University of New South Wales', '新南威尔士大学', '新南威爾士大學'],
             ['Nanjing University of Science and Technology', '南京理工大学', '南京理工大學'],
             ['Hefei University of Technology', '合肥工业大学', '合肥工業大學'],
@@ -621,6 +632,11 @@
                 fingerprint: 'e34ad0e8',
                 'zh-Hans': ["王健教授现任香港城市大学能源及环境学院副教授，带领动态电化学能源过程（DEEP）研究团队。他主要研究可持续的电、热与化学能转换及储存技术，涵盖燃料电池、电解槽和电池。","他已发表 SCI 期刊论文逾 120 篇，总引用次数超过 10,000 次，h 指数为 51。他以通讯作者身份发表论文的期刊包括 Nature Catalysis、Nature Communications、Energy & Environmental Science、Chem、Advanced Materials、Advanced Energy Materials、ACS Energy Letters 和 Applied Energy。","他以项目协调人或负责人身份主持了 20 多项竞争性科研项目，包括国家自然科学基金青年科学基金项目（B 类）及香港研究资助局青年学者协作研究金项目。他曾获 2025 年 iCANX 青年科学家奖及 2026 年日内瓦国际发明展金奖。"],
                 'zh-Hant': ["王健教授現任香港城市大學能源及環境學院副教授，帶領動態電化學能源過程（DEEP）研究團隊。他主要研究可持續的電、熱與化學能轉換及儲存技術，涵蓋燃料電池、電解槽和電池。","他已發表 SCI 期刊論文逾 120 篇，總引用次數超過 10,000 次，h 指數為 51。他以通訊作者身分發表論文的期刊包括 Nature Catalysis、Nature Communications、Energy & Environmental Science、Chem、Advanced Materials、Advanced Energy Materials、ACS Energy Letters 和 Applied Energy。","他以項目統籌人或負責人身分主持了 20 多項競爭性科研項目，包括國家自然科學基金青年科學基金項目（B 類）及香港研究資助局青年學者協作研究金項目。他曾獲 2025 年 iCANX 青年科學家獎及 2026 年日內瓦國際發明展金獎。"]
+            },
+            'faculty-qujiaqi': {
+                fingerprint: 'c12ea1fd',
+                'zh-Hans': ['曲佳琪博士现任河北工业大学电气工程学院副教授，是该校元光学者，入选2026年「香江学者计划」。她主要研究新能源发电功率与电力负荷预测、光储微电网运行状态监测与优化，以及人工智能在电力系统中的应用。她以第一作者身份在 Applied Energy、Energy 和 IEEE Transactions on Industrial Informatics 等期刊发表论文7篇，其中多篇入选 ESI 高被引论文。'],
+                'zh-Hant': ['曲佳琪博士現任河北工業大學電氣工程學院副教授，是該校元光學者，入選2026年「香江學者計劃」。她主要研究新能源發電功率與電力負荷預測、光儲微電網運行狀態監測與優化，以及人工智能在電力系統中的應用。她以第一作者身分在 Applied Energy、Energy 和 IEEE Transactions on Industrial Informatics 等期刊發表論文7篇，其中多篇入選 ESI 高被引論文。']
             },
             'phd25-wangjialiang': {
                 fingerprint: 'd7261ecc',

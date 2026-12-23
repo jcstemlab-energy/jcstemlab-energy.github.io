@@ -285,6 +285,33 @@
               "last_name": "li"
             },
             {
+              "id": "faculty-qujiaqi",
+              "title": "Dr. QU, Jiaqi",
+              "role": [
+                { "text": "Hong Kong Scholar, Associate Professor", "highlighted": true },
+                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false },
+                { "text": "School of Electrical Engineering, Hebei University of Technology", "highlighted": false }
+              ],
+              "avatar": "data/people/qujiaqi.png",
+              "avatarPosition": "center 15%",
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:qujiaqi@hebut.edu.cn", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.com/citations?user=jbw1geAAAAAJ&hl=zh-CN&oi=ao", "icon": "fas fa-graduation-cap", "title": "Google Scholar" }
+              ],
+              "interests": [
+                "Renewable power forecasting",
+                "Optimal operation of microgrids",
+                "Energy management of energy storage systems"
+              ],
+              "education": [
+                { "degree": "PhD in Measuring and Testing Technologies and Instruments", "institution": "Beihang University", "year": "2020-2024" },
+                { "degree": "MS in Instrument Science and Technology", "institution": "Beihang University", "year": "2017-2020" },
+                { "degree": "BEng in Measurement and Control Technology and Instruments", "institution": "China Jiliang University", "year": "2013-2017" }
+              ],
+              "biography": "Dr. Jiaqi Qu is an associate professor and a Yuanguang Scholar at Hebei University of Technology. She was selected for the 2026 Hong Kong Scholars Program. Her research focuses on forecasting renewable power generation and electricity demand, monitoring and optimizing the operation of microgrids that integrate photovoltaics and energy storage, and applying artificial intelligence to power systems. She has published seven first-author papers in journals including Applied Energy, Energy, and IEEE Transactions on Industrial Informatics. Several of these papers have been designated ESI Highly Cited Papers.",
+              "last_name": "qu"
+            },
+            {
               "id": "faculty-qunsong",
               "title": "Prof. SONG, Qun",
               "role": [
