@@ -708,8 +708,8 @@
                 { "text": "Postdoctoral Research Fellow", "highlighted": true },
                 { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
               ],
-              "avatar": "data/people/mengxiangyu.jpg",
-              "avatarPending": true,
+              "avatar": "data/people/mengxiangyu.png",
+              "avatarPosition": "center top",
               "socialLinks": [
                 { "type": "envelope", "url": "mailto:xmeng76@cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
                 { "type": "google-scholar", "url": "https://scholar.google.com.hk/citations?hl=zh-CN&pli=1&user=dpZjdEgAAAAJ", "icon": "fas fa-graduation-cap", "title": "Google Scholar" }

@@ -108,7 +108,7 @@ test('new profiles use their listed appointments and show only supplied portrait
         ['faculty-yuanliang', 'Faculty', 'Associate Professor'],
         ['faculty-wangjian', 'Faculty', 'Associate Professor'],
         ['postdoc-qianlin-zhao', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
-        ['postdoc-xiangyu-meng', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow', true],
+        ['postdoc-xiangyu-meng', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['postdoc-boxin-liu', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['postdoc-zhongjie-mi', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['phd26-duanzehao', 'Current PhD Students', 'PhD Student @ 26 Fall'],
