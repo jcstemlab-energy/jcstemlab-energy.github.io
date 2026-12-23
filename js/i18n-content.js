@@ -386,7 +386,7 @@
             ['Department of Electrical Engineering, City University of Hong Kong', '香港城市大学电机工程学系', '香港城市大學電機工程學系'],
             ['Department of Electrical Engineering', '电机工程学系', '電機工程學系'],
             ['Faculty', '教研人员', '教研人員'],
-            ['Laboratory Supervisor and Industry-Academia-Research Manager', '实验室主管、产学研经理', '實驗室主管、產學研經理'],
+            ['Lab Manager', '实验室主管、产学研经理', '實驗室主管、產學研經理'],
             ['Associate Professor', '副教授', '副教授'],
             ['Assistant Professor', '助理教授', '助理教授'],
             ['Research Assistant Professor', '研究助理教授', '研究助理教授'],

@@ -10,7 +10,7 @@
     const anchors = {
         'Lab Director': 'director',
         'Faculty': 'faculty',
-        'Laboratory Supervisor and Industry-Academia-Research Manager': 'lab-manager',
+        'Lab Manager': 'lab-manager',
         'Postdoctoral Researchers': 'postdocs',
         'Current PhD Students': 'phd',
         'Current MPhil Students': 'mphil',

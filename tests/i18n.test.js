@@ -102,7 +102,7 @@ test('the section after Faculty matches Shelley Liu’s role in each language', 
     const shelley = group.members.find(m => m.id === 'lab-manager-shelley-liu');
     const intro = shelley.biography.split('\n\n')[0];
     for (const [lang, heading] of [
-        ['en', 'Laboratory Supervisor and Industry-Academia-Research Manager'],
+        ['en', 'Lab Manager'],
         ['zh-Hans', '实验室主管、产学研经理'],
         ['zh-Hant', '實驗室主管、產學研經理']
     ]) {
