@@ -52,7 +52,6 @@
             ["Hybrid learning model","混合学习模型","混合學習模型"],
             ["Show network diagram","切换配电网模型","切換配電網模型"],
             ["43-bus distribution network","43 节点配电网","43 節點配電網"],
-            ["Adapted","改编","改編"],
             ["Reload news","重新加载新闻","重新載入新聞"],
             ["Seminar unavailable","未找到讲座","未找到講座"],
             // Section navigation and recruitment.
@@ -159,9 +158,6 @@
             ["Mon–Fri, Hong Kong working days","星期一至五（香港工作日）","星期一至五（香港工作日）"],
             ["The Hong Kong Jockey Club","香港赛马会","香港賽馬會"],
             ["© 2026 JC STEM Lab of Future Energy Systems","© 2026 赛马会未来能源系统创科实验室","© 2026 賽馬會未來能源系統創科實驗室"],
-            ["Photo credits","图片来源","圖片來源"],
-            [", public domain.",", 公有领域.",", 公有領域."],
-            ["hpgruesen · Wind and solar","hpgruesen · 风电与光伏","hpgruesen · 風電與光伏"],
             ["Room G7761, Green Zone, Yeung Kin Man Academic Building","杨建文学术楼绿区 G7761 室","楊建文學術樓綠區 G7761 室"],
             ["City University of Hong Kong, Kowloon Tong","香港九龙塘香港城市大学","香港九龍塘香港城市大學"],
             ["Visit the Lab","实验室地址","實驗室地址"],

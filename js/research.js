@@ -21,7 +21,6 @@
         if (template) {
             document.body.dataset.study = template.dataset.category;
             article.replaceChildren(template.content);
-            one('#credits').append(one('.study-credits'));
         } else if (key) {
             one('#research-error').hidden = false;
         }

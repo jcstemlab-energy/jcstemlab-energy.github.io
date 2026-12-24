@@ -55,8 +55,7 @@ h3 a{text-decoration:underline;text-decoration-color:#ccd0dc}
 .paper p{font-size:15.5px;color:var(--dim)}
 footer{padding:34px 0;background:#17285f;color:#dadde5;font-size:14px}
 footer a:hover{color:white}
-.endlinks{font-size:16px;display:flex;align-items:start;justify-content:space-between;gap:12px;color:white;flex-wrap:wrap;border-bottom:1px solid #485581;padding-bottom:23px;margin-bottom:20px}
-footer p+p{margin-top:5px}
+.endlinks{font-size:16px;display:flex;align-items:start;justify-content:space-between;gap:12px;color:white;flex-wrap:wrap}
 body:has(dialog[open]){overflow:hidden}
 dialog{border:0;color:var(--ink);max-width:min(94vw,1400px);max-height:95dvh;padding:54px 3vw 20px}
 dialog::backdrop{background:#17285fe8}
@@ -210,7 +209,6 @@ html:not([lang=en]) .front p{max-width:22em}
 /* The home cards use longer formal names than the Smart Grid title. */
 .fallback {padding-block: 3rem}
 .fallback h1 {font-size: 2.5rem}
-.place a:hover {color:white}
 [data-study=renewable-integration] .scene {object-position:55% 70%}
 [data-study=power-system-methods] .scene {object-position:35% 63%}
 [data-study=power-system-methods] .cover::after, [data-study=renewable-integration] .cover::after {
@@ -220,7 +218,6 @@ html:not([lang=en]) .front p{max-width:22em}
 [data-study=renewable-integration] h1 {font-size:clamp(3rem,5.15vw,5rem);max-width:19ch}
 html:not([lang=en]) [data-study=power-system-methods] h1 {max-width:10em;line-height:1.2}
 [data-study=power-system-methods] .front p {max-width:30em}
-.study-credits a,.place a {overflow-wrap:anywhere}
 html:not([lang=en]) .category summary {font-size:1.15rem}
 .category small {font-variant-numeric:tabular-nums}
 summary:focus-visible {outline-offset:1px}

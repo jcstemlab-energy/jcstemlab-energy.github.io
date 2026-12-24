@@ -205,9 +205,7 @@ time,.director small{display:block;font-size:.9rem;color:var(--primary);font-wei
 .contacts p{font-size:1rem;color:#494949}
 .contacts img{width:100%;max-width:242px}
 .fineprint{border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:.875rem;padding:22px 0 38px;color:#494949}
-.credits{text-align:right}
-.credits p{margin-top:15px;font-size:.85rem}
-.credits a{text-decoration:underline}
+.visitors{text-align:right}
 @media(max-width:1320px){:root{--pad:5vw}.field h3{font-size:1.22rem}}
 @media(max-width:1140px){:root{--pad:5vw;scroll-padding-top:72px}nav{display:none}.hamb{display:grid;align-content:center;justify-content:center;gap:5px}.hamb span{display:block;width:24px;height:2px;background:var(--ink)}.contacts{grid-template-columns:1.35fr 1fr;gap:32px}.places{bottom:23px}}
 @media(max-width:1000px){.fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}.area-image{aspect-ratio:1.85}.field p{max-width:none}.mast{min-height:475px}.title h1{font-size:5.9vw}.title h1:lang(zh){font-size:5.65vw}
@@ -238,7 +236,7 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
 .ink .ruled{flex-wrap:wrap;justify-content:space-between}.ink .ruled:after{display:none}
 .paper{display:block;padding:20px 0}.journal{display:flex;gap:12px;align-items:baseline;margin-bottom:9px}.journal em{font-size:.92rem}.paper h3{font-size:1.1rem}
 .people{display:block}.director>div{aspect-ratio:1.45}.groups{margin-top:26px;border-top:1px solid var(--line)}.roster summary{padding:15px 0}.roster a{padding:5px 0}.roster>div{gap:6px}
-.contacts{grid-template-columns:1fr 1fr;gap:26px 22px;padding-block:40px}.contacts h3{margin-bottom:8px}.contacts a{overflow-wrap:anywhere}.fineprint{display:block}.credits{text-align:left;margin-top:14px}
+.contacts{grid-template-columns:1fr 1fr;gap:26px 22px;padding-block:40px}.contacts h3{margin-bottom:8px}.contacts a{overflow-wrap:anywhere}.fineprint{display:block}.visitors{text-align:left;margin-top:14px}
 }
 @media(max-width:510px){
 .fields{grid-template-columns:1fr;gap:29px}.field h3{font-size:1.32rem}.area-image{aspect-ratio:1.95}.field p{margin-top:4px}

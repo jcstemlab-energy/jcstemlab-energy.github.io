@@ -1,0 +1,48 @@
+Third-party media licences
+
+The licences below apply to the identified works, not to the site as a
+whole. Crops and web versions of ShareAlike works use the same licence
+as their originals.
+
+Campus and research images
+
+Run Run Shaw Creative Media Centre — Kevink1103 (adapted)
+https://commons.wikimedia.org/wiki/File:Run_Run_Shaw_Creative_Media_Centre.JPG
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+Electrical and Mechanical Services Department Headquarters Photovoltaics — WiNG
+https://commons.wikimedia.org/wiki/File:Electrical_and_Mechanical_Services_Department_Headquarters_Photovoltaics.jpg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+
+View of Wong Tai Sin District from Fei Ngo Shan Road, 2024-12-28 — Alexkom000 (adapted)
+https://commons.wikimedia.org/wiki/File:2024-12-28_View_of_Wong_Tai_Sin_District_from_Fei_Ngo_Shan_Road.jpg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Night cityscape from Victoria Peak, Hong Kong, 2016-05-15 — Benjamin Moore
+https://commons.wikimedia.org/wiki/File:Night_cityscape_from_Victoria_Peak,_Hong_Kong_2016-05-15.jpg
+CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
+
+Castle Peak Power Station (Hong Kong) — Malcolm Koo (adapted)
+https://commons.wikimedia.org/wiki/File:Castle_Peak_Power_Station_(Hong_Kong).jpg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+European power system infrastructure — Fabian Hofmann, PyPSA-Eur (adapted)
+https://commons.wikimedia.org/wiki/File:European_power_system_infrastructure.png
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Research illustrations on the homepage
+
+Y. Zhang et al. (2020), Fig. 11, adapted
+https://doi.org/10.1109/ACCESS.2019.2962717
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+H. Liu and Z. Zhang (2025), Fig. 3, adapted
+https://doi.org/10.1016/j.egyai.2024.100463
+CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/
+
+X. Li, C. Yip, Z. Y. Dong, C. Zhang and B. Wang (2024)
+https://doi.org/10.1016/j.ijepes.2024.110097
+
+C. Ren, Z. Y. Dong, M. Skoglund, Y. Gao, T. Wang and R. Zhang (2026), Fig. 2, adapted
+https://doi.org/10.1109/TASE.2024.3486070
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

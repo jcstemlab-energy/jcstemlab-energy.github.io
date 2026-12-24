@@ -52,9 +52,7 @@ h2,#about h2{font-size:clamp(40px,4vw,65px);letter-spacing:-.035em}
 #research .field.network img{width:100%}
 footer{background:#17285f;color:white;padding:0}
 footer .end{display:flex;justify-content:space-between;gap:18px;padding-block:27px;font-size:16px;flex-wrap:wrap}
-footer .credits{font-size:.91rem;color:#e8eaef;position:static}
-footer .credits p{position:static;color:inherit;background:none;box-shadow:none;width:auto;max-width:680px;padding:1em 0}
-footer .credits a{color:inherit;text-decoration:underline}
+footer .visitors{font-size:.91rem;color:#e8eaef;position:static}
 @media(max-width:1320px){header .bar nav{font-size:1rem}.campus-view{width:90%}}
 @media(max-width:1000px){
  .story-grid{padding-inline:2.5%;grid-template-columns:47% 1fr;gap:0 4%}
@@ -695,7 +693,7 @@ footer#contact{background:#17285f}
 #contact .contacts p,#contact .contacts a{color:#dadde5;line-height:1.55;font-size:clamp(16px,1.2vw,20px)}
 #contact .contacts a:hover{text-decoration:underline;text-underline-offset:4px}
 #contact .end{border-top:1px solid #ffffff45;color:#dadde5}
-#contact .end .credits{max-width:min(620px,100%)}
+#contact .end .visitors{max-width:min(620px,100%)}
 #contact .funding-logo{width:min(100%,210px)}
 .topmark{position:fixed;z-index:8;right:clamp(12px,1.6vw,32px);bottom:24px;display:grid;place-items:center;width:44px;height:44px;background:#17285feb;color:#fff;border:1px solid #dadde5;border-radius:100%;box-shadow:0 3px 9px #17285f21;transition:transform calc(.35s * var(--hover-scale, 1)),visibility .3s,opacity .3s;visibility:hidden;opacity:0}
 .topmark.visible{opacity:1;visibility:visible}
