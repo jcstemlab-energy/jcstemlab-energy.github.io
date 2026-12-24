@@ -3,6 +3,11 @@
     'use strict';
     const content = {
         strings: [
+            ["Fig. 2","图 2","圖 2"],
+            ["Fig. 3","图 3","圖 3"],
+            ["JC STEM Lab Logo","赛马会创科实验室标志","賽馬會創科實驗室標誌"],
+            ["© 2024 JC STEM Lab of Future Energy Systems","© 2024 赛马会未来能源系统创科实验室","© 2024 賽馬會未來能源系統創科實驗室"],
+            ["9:30 am – 5:30 pm","上午9:30至下午5:30","上午9:30至下午5:30"],
             ["CityUHK campus photographs","香港城市大学校园照片","香港城市大學校園照片"],
             ["Previous photo","上一张","上一張"],
             ["Next photo","下一张","下一張"],
@@ -46,21 +51,21 @@
             ["Peipei Dai","代培培","代培培"],
             ["Zhenyu Zhang","张振宇","張振宇"],
             ["Tianjing Wang","王甜婧","王甜婧"],
-            ["Back to news","返回新闻栏目","返回新聞欄目"],
+            ["Back to news","返回最新动态","返回最新動態"],
             ["Show research illustration","切换研究图示","切換研究圖示"],
             ["Local forecasting model","场站预测模型","場站預測模型"],
             ["Charging sites","充电站点","充電站點"],
             ["Fast and slow charging","快充与慢充","快充與慢充"],
             ["Castle Peak Power Station","青山发电厂","青山發電廠"],
             ["Hybrid learning model","混合学习模型","混合學習模型"],
-            ["Show network diagram","切换配电网模型","切換配電網模型"],
+            ["Show network diagram","查看配电网示意图","查看配電網示意圖"],
             ["43-bus distribution network","43 节点配电网","43 節點配電網"],
             ["Reload news","重新加载新闻","重新載入新聞"],
             ["Seminar unavailable","未找到讲座","未找到講座"],
             // Section navigation and recruitment.
             ["Back to recruitment","返回招生与招聘","返回招生與招聘"],
             ["Back to Our Team","返回团队介绍","返回團隊介紹"],
-            ["Back to the team directory","返回成员目录","返回成員目錄"],
+            ["Back to the team directory","返回团队成员列表","返回團隊成員名單"],
             ["Back to About","返回实验室简介","返回實驗室簡介"],
             ["Back to About the Lab","返回实验室简介","返回實驗室簡介"],
             ["Back to Latest News","返回最新动态","返回最新動態"],
@@ -69,7 +74,7 @@
             ["Research Assistant openings","研究助理（RA）招聘启事","研究助理（RA）招聘啟事"],
             ["Advanced control of power electronic converters and renewable energy integration","电力电子变流器先进控制与新能源并网技术","電力電子變流器先進控制與新能源併網技術"],
             ["Now hiring","正在招聘","正在招聘"],
-            ["Research Assistant · Multiple positions","研究助理（RA） · 多名","研究助理（RA） · 多名"],
+            ["Research Assistant · Multiple positions","研究助理（RA）· 招聘多名","研究助理（RA）· 招聘多名"],
             ["View job details","查看招聘启事","查看招聘啟事"],
             ["Multiple positions","招聘人数：多名","招聘人數：多名"],
             ["Research directions","研究方向","研究方向"],
@@ -79,7 +84,7 @@
             ["Develop high-bandwidth current control, digital control algorithms and active damping methods for three-phase, three-level grid-connected converters. Investigate wideband impedance modelling and shaping, and the stability of converters operating in parallel.","基于三相三电平并网变流器，开展高带宽电流控制、数字控制算法设计、主动阻尼、宽频阻抗建模与塑形，以及多机并联运行稳定性等研究。","基於三相三電平併網變流器，開展高頻寬電流控制、數碼控制演算法設計、主動阻尼、寬頻阻抗建模與塑形，以及多機並聯運行穩定性等研究。"],
             ["Grid-forming converter control and system stability","构网型变流器控制与系统稳定性","構網型變流器控制與系統穩定性"],
             ["Investigate grid-forming control of high-power energy storage converters (PCS) in strong and weak grids. Topics include transient stability, fault ride-through, transitions between grid-following and grid-forming modes, grid-connected and islanded operation, black start and coordinated control of parallel converters.","面向大功率储能变流器（PCS），开展构网型控制（Grid-Forming Control）、强弱电网适应性、暂态稳定性、故障穿越、跟网与构网模式切换、并离网运行、黑启动及多机并联协调控制等研究。","面向大功率儲能變流器（PCS），開展構網型控制（Grid-Forming Control）、強弱電網適應性、暫態穩定性、故障穿越、跟網與構網模式切換、併離網運行、黑啟動及多機並聯協調控制等研究。"],
-            ["Role responsibilities","岗位职责","崗位職責"],
+            ["Role responsibilities","岗位职责","職責"],
             ["Analyse power electronic converters, model systems and investigate advanced control algorithms.","开展电力电子变流器的理论分析、系统建模及先进控制算法研究。","開展電力電子變流器的理論分析、系統建模及先進控制演算法研究。"],
             ["Simulate control algorithms, implement them on digital platforms and validate them experimentally.","完成控制算法的仿真分析、数字化实现及实验验证。","完成控制演算法的模擬分析、數碼化實現及實驗驗證。"],
             ["Contribute to technology development, prototype testing and debugging, system integration and performance optimisation.","参与科研项目的技术开发、样机调试、系统集成及性能优化。","參與科研項目的技術開發、樣機調試、系統整合及性能優化。"],
@@ -97,10 +102,10 @@
             ["Experience with physical converter prototypes, hardware-in-the-loop (HIL) simulation, experimental testing and debugging, or related engineering R&D is preferred.","具有电力电子变流器实物样机开发、硬件在环（HIL）仿真、实验调试或相关工程研发经验者优先。","具有電力電子變流器實物樣機開發、硬件在環（HIL）模擬、實驗調試或相關工程研發經驗者優先。"],
             ["Strong independent research and practical engineering skills, the ability to read and write scientific and technical material in English, and good communication and teamwork skills.","具备良好的独立研究能力、工程实践能力、英文科技文献阅读与写作能力，以及沟通和团队协作能力。","具備良好的獨立研究能力、工程實踐能力、英文科技文獻閱讀與寫作能力，以及溝通和團隊協作能力。"],
             ["How to apply","申请方式","申請方式"],
-            ["Please email your CV, a summary of your main research and project experience, and examples of your research outputs to:","请将个人简历、主要科研及项目经历，以及相关代表性研究成果发送至：","請將個人履歷、主要科研及項目經歷，以及相關代表性研究成果發送至："],
-            ["You may select a research direction that matches your background and interests. Specific assignments will reflect your technical strengths and the Lab’s research needs.","应聘者可根据自身专业背景及研究兴趣选择相应的研究方向，具体研究任务将结合个人技术特长及实验室科研需求进行安排。","應徵者可根據自身專業背景及研究興趣選擇相應的研究方向，具體研究任務將結合個人技術專長及實驗室科研需要安排。"],
-            ["The JC STEM Lab of Future Energy Systems at City University of Hong Kong was established in November 2024 with funding from The Hong Kong Jockey Club Charities Trust. It is led by Prof. Zhao Yang Dong, Chair Professor and Head of the Department of Electrical Engineering.","香港城市大学赛马会未来能源系统创科实验室成立于2024年11月，由香港赛马会慈善信托基金资助，香港城市大学电机工程学系系主任、讲座教授董朝阳教授担任实验室主任。","香港城市大學賽馬會未來能源系統創科實驗室成立於2024年11月，由香港賽馬會慈善信託基金資助，香港城市大學電機工程學系系主任、講座教授董朝陽教授擔任實驗室主任。"],
-            ["The Lab studies renewable energy integration, smart grids, smart cities, and power system operation and planning. Its researchers combine power electronics, power systems and artificial intelligence, linking fundamental research to engineering practice through academic exchange, industry collaboration and technology transfer. The aim is to make future energy systems more efficient, reliable and sustainable.","实验室主要围绕新能源并网、智能电网、智慧城市及电力系统运行与规划等方向开展前沿科学研究与关键技术开发，致力于推动电力电子、电力系统与人工智能等领域的交叉融合。实验室注重基础理论研究与工程实践相结合，积极开展学术交流、产学研合作及科研成果转化，推动未来能源系统的高效、可靠与可持续发展。","實驗室主要圍繞新能源併網、智能電網、智慧城市及電力系統運行與規劃等方向開展前沿科學研究與關鍵技術開發，致力於推動電力電子、電力系統與人工智能等領域的交叉融合。實驗室注重基礎理論研究與工程實踐相結合，積極開展學術交流、產學研合作及科研成果轉化，推動未來能源系統的高效、可靠與可持續發展。"],
+            ["Please email your CV, a summary of your main research and project experience, and examples of your research outputs to:","请将个人简历、主要科研与项目经历及代表性成果发送至：","請將個人履歷、主要科研及項目經驗與代表性成果電郵至："],
+            ["You may select a research direction that matches your background and interests. Specific assignments will reflect your technical strengths and the Lab’s research needs.","申请人可根据专业背景和研究兴趣选择方向。实验室将结合个人专长和项目需要安排具体工作。","申請人可按專業背景及研究興趣選擇方向。實驗室將因應個人專長及項目需要安排具體工作。"],
+            ["The JC STEM Lab of Future Energy Systems at City University of Hong Kong was established in November 2024 with funding from The Hong Kong Jockey Club Charities Trust. It is led by Prof. Zhao Yang Dong, Chair Professor and Head of the Department of Electrical Engineering.","香港城市大学赛马会未来能源系统创科实验室于2024年11月在香港赛马会慈善信托基金的资助下成立，由城大电机工程学系讲座教授兼系主任董朝阳教授领导。","香港城市大學賽馬會未來能源系統創科實驗室於2024年11月獲香港賽馬會慈善信託基金資助成立，由城大電機工程學系講座教授兼系主任董朝陽教授領導。"],
+            ["The Lab studies renewable energy integration, smart grids, smart cities, and power system operation and planning. Its researchers combine power electronics, power systems and artificial intelligence, linking fundamental research to engineering practice through academic exchange, industry collaboration and technology transfer. The aim is to make future energy systems more efficient, reliable and sustainable.","实验室聚焦可再生能源并网、智能电网、智慧城市及电力系统运行与规划。团队融合电力电子、电力系统和人工智能领域的研究，通过学术交流、产业合作和技术转化，将基础研究应用于工程实践，提升能源系统的效率、可靠性与可持续性。","實驗室的研究涵蓋可再生能源併網、智能電網、智慧城市，以及電力系統運行與規劃。團隊結合電力電子、電力系統與人工智能領域的研究，透過學術交流、業界合作及技術轉移，將基礎研究應用於工程實務，提升能源系統的效率、可靠性及可持續性。"],
             ["Lab website","实验室官网","實驗室官網"],
             // Home page and member directory.
             ["Its four core research thrusts are renewable energy systems grid connection, smart grid, smart cities, and computational methods for power system operations and planning.", "实验室的四个研究方向为可再生能源并网、智能电网、智慧城市，以及电力系统运行与规划的计算方法。", "實驗室的四個研究方向為可再生能源併網、智能電網、智慧城市，以及電力系統運行與規劃的計算方法。"],
@@ -110,27 +115,27 @@
             ["JC STEM Lab of","赛马会未来能源系统","賽馬會未來能源系統"],
             ["Future Energy Systems","创科实验室","創科實驗室"],
             ["Explore research","探索研究方向","探索研究方向"],
-            ["Meet the team","认识团队","認識團隊"],
+            ["Meet the team","认识团队成员","認識團隊成員"],
             ["Illustrative daily power profiles. Gusts vary wind generation. Passing clouds briefly reduce solar output and slow charging. Battery power is negative while charging and positive when discharging.","典型日功率示意。风速变化引起风电出力波动。云层遮挡使光伏出力短时回落，储能随之减小充电功率。储能负值表示充电，正值表示放电。","典型日功率示意。風速變化引起風電出力波動。雲層遮擋使光伏出力短時回落，儲能隨之減小充電功率。儲能負值表示充電，正值表示放電。"],
-            ["Power","功率示意","功率示意"],
+            ["Power","功率","功率"],
             ["Highlight a power profile","突出显示对应功率曲线","突出顯示對應功率曲線"],
             ["Wind","风电","風電"],
             ["Solar","光伏","光伏"],
             ["Storage","储能","儲能"],
-            ["Charging below zero, discharging above zero","零线下方充电，上方放电","零線下方充電，上方放電"],
-            ["Solar and wind forecasting, grid support and energy storage.","风光发电预测、电网支撑与储能。","風光發電預測、電網支撐與儲能。"],
+            ["Charging below zero, discharging above zero","负值表示充电，正值表示放电","負值表示充電，正值表示放電"],
+            ["Solar and wind forecasting, grid support and energy storage.","风电与光伏发电预测、电网支撑及储能","風電與光伏發電預測、電網支援及儲能"],
             ["Wind turbines and the offshore electrical substation that connects them to the grid","海上风机与并网升压站","海上風機與併網升壓站"],
-            ["Grid monitoring, voltage control and service restoration.","电网监测、电压控制与故障恢复。","電網監測、電壓控制與故障恢復。"],
+            ["Grid monitoring, voltage control and service restoration.","电网监测、电压控制与故障后供电恢复","電網監測、電壓控制及故障後供電恢復"],
             ["An ERCOT dispatcher monitoring network conditions at a grid control centre","美国得州电网调度员监测电网运行状态","美國德州電網調度員監測電網運行狀態"],
             ["Smart Cities","智慧城市","智慧城市"],
-            ["Electric vehicles, buildings and data centre energy use.","电动汽车、建筑与数据中心用能。","電動汽車、建築與數據中心用能。"],
+            ["Electric vehicles, buildings and data centre energy use.","电动汽车、建筑与数据中心的能源管理","電動車、樓宇及數據中心的能源管理"],
             ["A row of public electric vehicle chargers along an urban street","城市街道沿线成排的公共充电桩","城市街道沿線成排的公共充電樁"],
             ["Computational Methods for Power System Operations and Planning","电力系统运行与规划计算方法","電力系統運行與規劃計算方法"],
             ["Power System Computation","电力系统计算方法","電力系統計算方法"],
-            ["Optimisation for grid operations, planning and electricity markets.","电网运行与规划优化、电力市场。","電網運行與規劃優化、電力市場。"],
+            ["Optimisation for grid operations, planning and electricity markets.","电力系统运行、规划与市场优化","電力系統運行、規劃與市場優化"],
             ["European transmission network and generating capacity from the PyPSA-Eur model","PyPSA-Eur 模型中的欧洲输电网络与发电容量分布","PyPSA-Eur 模型中的歐洲輸電網絡與發電容量分佈"],
-            ["Latest News","最新消息","最新消息"],
-            ["All news","全部新闻","全部新聞"],
+            ["Latest News","最新动态","最新動態"],
+            ["All news","全部动态","全部動態"],
             ["9 Dec 2026","2026年12月9日","2026年12月9日"],
             ["Lab members visit Shenzhen’s Electric Power Research Institute","实验室成员到访深圳电科院","實驗室成員到訪深圳電科院"],
             ["The teams discussed hydrogen storage and how electric vehicles can participate in electricity markets.","双方就氢储能及电动汽车参与电力市场等课题进行交流。","雙方就氫儲能及電動汽車參與電力市場等課題進行交流。"],
@@ -143,10 +148,10 @@
             ["4 Nov 2026","2026年11月4日","2026年11月4日"],
             ["Professor Zhao Yang Dong","董朝阳教授","董朝陽教授"],
             ["About the Lab","实验室简介","實驗室簡介"],
-            ["Established November 2024","成立于 2024 年 11 月","成立於 2024 年 11 月"],
-            [", the JC STEM Lab of Future Energy Systems is based in the Department of Electrical Engineering at City University of Hong Kong.","领导的赛马会未来能源系统创科实验室隶属于香港城市大学电机工程学系。","領導的賽馬會未來能源系統創科實驗室隸屬於香港城市大學電機工程學系。"],
-            ["The Lab was established with support from The Hong Kong Jockey Club Charities Trust. We study how power systems can accommodate more renewable generation, keep electricity flowing through extreme weather and make better use of energy storage. Our researchers bring together power engineering, artificial intelligence, data science and energy economics.","实验室获香港赛马会慈善信托基金资助成立。团队结合电力工程、人工智能、数据科学与能源经济学，研究如何让电网接纳更多可再生能源，在极端天气下维持供电，并提升储能系统的利用效率。","實驗室獲香港賽馬會慈善信託基金資助成立。團隊結合電力工程、人工智能、數據科學與能源經濟學，研究如何讓電網接納更多可再生能源，在極端天氣下維持供電，並提升儲能系統的使用效率。"],
-            ["More about the lab","了解更多","瞭解更多"],
+            ["Established November 2024","成立于2024年11月","成立於2024年11月"],
+            [", the JC STEM Lab of Future Energy Systems is based in the Department of Electrical Engineering at City University of Hong Kong.","担任实验室主任。","擔任實驗室主任。"],
+            ["The Lab was established with support from The Hong Kong Jockey Club Charities Trust. We study how power systems can accommodate more renewable generation, keep electricity flowing through extreme weather and make better use of energy storage. Our researchers bring together power engineering, artificial intelligence, data science and energy economics.","实验室获香港赛马会慈善信托基金资助成立。团队结合电力工程、人工智能、数据科学和能源经济学，研究电网如何消纳更多可再生能源、在极端天气下保障供电，并更有效地利用储能。","實驗室獲香港賽馬會慈善信託基金資助成立。團隊結合電力工程、人工智能、數據科學及能源經濟學，研究電網如何接納更多可再生能源、在極端天氣下維持穩定供電，並更有效地運用儲能技術。"],
+            ["More about the lab","进一步了解实验室","進一步了解實驗室"],
             ["Show less","收起","收起"],
             ["City University of Hong Kong · JC STEM Lab of Future Energy Systems","香港城市大学 · 赛马会未来能源系统创科实验室","香港城市大學 · 賽馬會未來能源系統創科實驗室"],
             ["Selected Publications","代表性论文","代表性論文"],
@@ -156,9 +161,9 @@
             ["Master of Philosophy","研究型硕士生","研究型碩士生"],
             ["Doctor of Philosophy","博士生","博士生"],
             ["Postdoctoral Researcher","博士后研究员","博士後研究員"],
-            ["We welcome applications for PhD and MPhil study, postdoctoral positions and research assistant roles. Undergraduate students and visiting researchers are also welcome.","实验室招收博士生、研究型硕士生（MPhil），招聘博士后和研究助理（RA），同时欢迎本科生及访问研究人员加入。","實驗室招收博士生、研究型碩士生（MPhil），招聘博士後和研究助理（RA），同時歡迎本科生及訪問研究人員加入。"],
-            ["For recruitment, research funding and project investment enquiries, please contact","招生、招聘、科研经费与项目投资事宜，请联系","招生、招聘、科研經費與項目投資事宜，請聯絡"],
-            ["Mon–Fri, Hong Kong working days","星期一至五（香港工作日）","星期一至五（香港工作日）"],
+            ["We welcome applications for PhD and MPhil study, postdoctoral positions and research assistant roles. Undergraduate students and visiting scholars are also welcome to take part in our research.","实验室招收博士生及研究型硕士生（MPhil），并招聘博士后研究员和研究助理（RA）。我们也欢迎本科生及访问学者参与研究。","實驗室招收博士生及研究型碩士生（MPhil），並招聘博士後研究員及研究助理（RA）。我們亦歡迎本科生及訪問學者參與研究。"],
+            ["For recruitment, research funding and project investment enquiries, please contact","咨询招生、招聘、科研经费与项目投资事宜，请联系","如欲查詢招生、招聘、科研經費與項目投資事宜，請聯絡"],
+            ["Mon–Fri, Hong Kong working days","周一至周五（香港工作日）","星期一至五（香港工作日）"],
             ["The Hong Kong Jockey Club","香港赛马会","香港賽馬會"],
             ["© 2026 JC STEM Lab of Future Energy Systems","© 2026 赛马会未来能源系统创科实验室","© 2026 賽馬會未來能源系統創科實驗室"],
             ["Room G7761, Green Zone, Yeung Kin Man Academic Building","杨建文学术楼绿区 G7761 室","楊建文學術樓綠區 G7761 室"],
@@ -166,12 +171,12 @@
             ["Visit the Lab","实验室地址","實驗室地址"],
             ["Back to homepage","返回首页","返回首頁"],
             ["Back to top","返回顶部","返回頂部"],
-            ["Browse by group","按类别浏览","按類別瀏覽"],
+            ["Browse by group","按成员类别浏览","按成員類別瀏覽"],
             ["Loading team members…","正在加载团队成员…","正在載入團隊成員…"],
             ["Reload team members","重新加载成员","重新載入成員"],
             ["Loading news…","正在加载新闻…","正在載入新聞…"],
             ["Visitor map","访客地图","訪客地圖"],
-            ["Our Team · JC STEM Lab of Future Energy Systems","团队 · 赛马会未来能源系统创科实验室","團隊 · 賽馬會未來能源系統創科實驗室"],
+            ["Our Team · JC STEM Lab of Future Energy Systems","团队成员 · 赛马会未来能源系统创科实验室","團隊成員 · 賽馬會未來能源系統創科實驗室"],
 
             // Confirmed spellings for member names; preserve the supplied form of address.
             // Names without a confirmed translation remain in English.
@@ -216,7 +221,7 @@
             ['Dr. ZHANG, Zhenyu', '张振宇博士', '張振宇博士'],
             ['Dr. DAI, Peipei', '代培培博士', '代培培博士'],
             ['Prof. XU, Zhao', '许昭教授', '許昭教授'],
-            ['Visitors', '访问学者', '訪問學者'],
+            ['Visiting Scholars', '访问学者', '訪問學者'],
             ['Visiting Fellow', '访问研究员', '訪問研究員'],
             ['Part-time Postdoctoral Fellow', '兼职博士后研究员', '兼職博士後研究員'],
             ['EngDC Student @ 26 Fall', '工程博士生（中文课程） · 2026年秋季', '工程博士生（中文課程） · 2026年秋季'],
@@ -290,26 +295,26 @@
             ['BEng in Systems Engineering and Engineering Management', '系统工程与工程管理工学学士', '系統工程與工程管理工學學士'],
             ['Chinese University of Hong Kong', '香港中文大学', '香港中文大學'],
             ['About', '关于我们', '關於我們'],
-            ['Research', '研究', '研究'],
-            ['Publications', '学术成果', '學術成果'],
-            ['Team', '团队', '團隊'],
-            ['News', '新闻', '新聞'],
+            ["Research","研究方向","研究方向"],
+            ['Publications', '学术论文', '學術論文'],
+            ["Team","团队成员","團隊成員"],
+            ['News', '最新动态', '最新動態'],
             ['Join Us', '加入我们', '加入我們'],
-            ['Partner Organizations', '合作组织机构', '合作組織機構'],
+            ['Partner Organizations', '合作机构', '合作機構'],
             ['PhD students', '博士生', '博士生'],
             ['Post Doc', '博士后', '博士後'],
             ['MPhil', '研究型硕士生（MPhil）', '研究型碩士生（MPhil）'],
             ['Research Assistant (RA)', '研究助理（RA）', '研究助理（RA）'],
-            ['Interested? Please contact', '有意申请请联系', '有意申請請聯絡'],
+            ['Interested? Please contact', '有意申请者请联系', '有意申請者請聯絡'],
             ['Recruitment contact:', '招生与招聘联系人：', '招生與招聘聯絡人：'],
-            ['For enquiries about research funding, project investment, or recruitment of PhD students, MPhil students, postdoctoral researchers, and research assistants, please contact Shelley Liu.', '科研经费、项目投资对接及博士生、研究型硕士生招生和博士后、研究助理招聘事宜，请联系刘梦舒。', '科研經費、項目投資對接及博士生、研究型碩士生招生和博士後、研究助理招聘事宜，請聯絡劉夢舒。'],
+            ['For enquiries about research funding, project investment, or recruitment of PhD students, MPhil students, postdoctoral researchers, and research assistants, please contact Shelley Liu.', '如需咨询科研经费、项目投资、博士生及研究型硕士生招生，或博士后及研究助理招聘事宜，请联系刘梦舒。', '如欲查詢科研經費、項目投資、博士生及研究型碩士生招生，或博士後及研究助理招聘事宜，請聯絡劉夢舒。'],
             ['Contact', '联系我们', '聯絡我們'],
             ['Home', '首页', '首頁'],
             ['Seminars', '学术讲座', '學術講座'],
             ['Learn More', '了解更多', '了解更多'],
             ['Our Research', '我们的研究', '我們的研究'],
-            ['Meet Our Team', '认识我们的团队', '認識我們的團隊'],
-            ['Our Team', '我们的团队', '我們的團隊'],
+            ['Meet Our Team', '查看团队成员', '查看團隊成員'],
+            ['Our Team', '团队成员', '團隊成員'],
             ['Research Thrusts', '研究方向', '研究方向'],
             ['Research Areas', '研究领域', '研究領域'],
             ['Research Details', '研究详情', '研究詳情'],
@@ -323,7 +328,8 @@
             ['Leading innovation in power systems and smart grids for a sustainable future.', '引领电力系统与智能电网创新，共创可持续未来。', '引領電力系統與智能電網創新，共創可持續未來。'],
             ['Shaping the Future of Smart Cities', '塑造智慧城市的未来', '塑造智慧城市的未來'],
             ['Advanced research in System Stability, Reliability, and Energy Market dynamics.', '深入研究系统稳定性、可靠性与能源市场动态。', '深入研究系統穩定性、可靠性與能源市場動態。'],
-            ['Led by', '由', '由'],
+            ['Led by', '赛马会未来能源系统创科实验室设于香港城市大学电机工程学系，由', '賽馬會未來能源系統創科實驗室設於香港城市大學電機工程學系，由'],
+            ['.', '。', '。'],
             [', the', '领导的', '領導的'],
             ['was established in November 2024 with generous support from the Hong Kong Jockey Club Charities Trust. The Lab serves as a dynamic hub for graduate students, postdoctoral researchers, and visiting scholars.', '于2024年11月在香港赛马会慈善信托基金的慷慨支持下成立。实验室汇聚研究生、博士后研究人员及访问学者，提供充满活力的科研交流平台。', '於2024年11月在香港賽馬會慈善信託基金的慷慨支持下成立。實驗室匯聚研究生、博士後研究人員及訪問學者，提供充滿活力的科研交流平台。'],
             ['Based in the Department of Electrical Engineering at City University of Hong Kong, the Lab brings together expertise in power engineering, artificial intelligence (AI), data science and energy economics. Its four core research thrusts are renewable energy systems grid connection, smart grid, smart cities, and computational methods for power system operations and planning.', '实验室依托香港城市大学电机工程学系，汇聚电力工程、人工智能（AI）、数据科学与能源经济等领域的科研力量，围绕可再生能源系统并网、智能电网、智慧城市以及电力系统运行与规划计算方法四大核心方向开展研究。', '實驗室依託香港城市大學電機工程學系，匯聚電力工程、人工智能（AI）、數據科學與能源經濟等領域的科研力量，圍繞可再生能源系統併網、智能電網、智慧城市以及電力系統運行與規劃計算方法四大核心方向開展研究。'],
@@ -393,14 +399,14 @@
             ['Research explores batteries, thermal and hydrogen storage, electric vehicles, flexible demand and AI data centres as complementary flexibility resources. Topics include battery state-of-health estimation, multi-timescale flexibility aggregation, storage and demand-response coordination, robust data-centre scheduling, and solid-state transformers and hybrid AC/DC distribution for high-density loads.', '研究电池、储热、氢储能、电动汽车、柔性负荷及AI数据中心等互补灵活性资源，重点涵盖电池健康状态估计、多时间尺度灵活性聚合、储能与需求响应协同、数据中心鲁棒调度，以及面向高功率密度负荷的固态变压器与交直流混合配电技术。', '研究電池、儲熱、氫儲能、電動汽車、柔性負荷及AI數據中心等互補靈活性資源，重點涵蓋電池健康狀態估計、多時間尺度靈活性聚合、儲能與需求響應協同、數據中心魯棒調度，以及面向高功率密度負荷的固態變壓器與交直流混合配電技術。'],
             ['Prosumer-Centred Electricity Market Mechanisms and Applications', '以产消者为中心的电力市场机制设计与实践', '以產消者為中心的電力市場機制設計與實踐'],
             ['Research investigates distributed energy resource aggregation, peer-to-peer energy trading, energy sharing, secure ledger design, credit-based incentives and virtual power plant bidding. It further explores carbon trading and green hydrogen credits, alongside integrated dynamic multi-region modelling of electricity, carbon and macroeconomic systems to support market and policy analysis.', '研究分布式能源资源聚合、点对点能源交易、能源共享、安全账本设计、信用激励及虚拟电厂竞价机制，并探索碳排放权交易与绿色氢能积分，以及电力、碳市场与宏观经济系统的动态多区域综合建模，为市场机制设计及政策分析提供支持。', '研究分佈式能源資源聚合、點對點能源交易、能源共享、安全賬本設計、信用激勵及虛擬電廠競價機制，並探索碳排放權交易與綠色氫能積分，以及電力、碳市場與宏觀經濟系統的動態多區域綜合建模，為市場機制設計及政策分析提供支援。'],
-            ["Check Prof. Dong's", '请访问 Prof. Dong 的', '請瀏覽 Prof. Dong 的'],
+            ["Check Prof. Dong's","请浏览董朝阳教授的","請瀏覽董朝陽教授的"],
             ['All publications', '全部论文', '全部論文'],
             ['More publications', '更多论文', '更多論文'],
             ['Published online', '在线发表', '網上發表'],
             ['Latest Updates', '最新动态', '最新動態'],
-            ['View All News', '查看全部新闻', '查看全部新聞'],
-            ['All News & Updates', '全部新闻与动态', '全部新聞與動態'],
-            ['All News', '全部新闻', '全部新聞'],
+            ['View All News', '查看全部动态', '查看全部動態'],
+            ['All News & Updates', '全部动态', '全部動態'],
+            ['All News', '全部动态', '全部動態'],
             ['We are always looking for talented and motivated researchers to join our lab. We have openings for PhD students, postdoctoral researchers, MPhil students, research assistants (RAs), undergraduate students, and visiting researchers.', '我们欢迎有才华、积极进取的研究人员加入实验室，现招募博士生、博士后研究人员、研究型硕士生（MPhil）、研究助理（RA）、本科生及访问研究人员。', '我們歡迎有才華、積極進取的研究人員加入實驗室，現招募博士生、博士後研究人員、研究型碩士生（MPhil）、研究助理（RA）、本科生及訪問研究人員。'],
             ['View Open Positions', '查看招聘职位', '查看招聘職位'],
             ['Funded by', '资助机构', '資助機構'],
@@ -427,7 +433,7 @@
             ['Homepage', '个人主页', '個人主頁'],
             ['CityUHK Scholars', '香港城市大学学者主页', '香港城市大學學者主頁'],
             ['Research Group', '研究团队', '研究團隊'],
-            ['Toggle Navigation', '切换导航菜单', '切換導覽選單'],
+            ['Toggle Navigation', '展开或收起导航菜单', '展開或收起導覽選單'],
             ['News Photo', '新闻图片', '新聞圖片'],
             ['Close photo', '关闭照片', '關閉照片'],
             ['Hong Kong Jockey Club', '香港赛马会', '香港賽馬會'],
@@ -442,8 +448,8 @@
             ['Associate Professor', '副教授', '副教授'],
             ['Assistant Professor', '助理教授', '助理教授'],
             ['Research Assistant Professor', '研究助理教授', '研究助理教授'],
-            ['Postdoctoral Researchers', '博士后研究人员', '博士後研究人員'],
-            ['Former Postdoctoral Researchers', '已离职博士后', '已離職博士後'],
+            ['Postdoctoral Researchers', '博士后研究员', '博士後研究員'],
+            ['Former Postdoctoral Researchers', '往届博士后', '歷屆博士後'],
             ['Postdoctoral Fellow', '博士后研究员', '博士後研究員'],
             ['Current PhD Students', '在读博士生', '在讀博士生'],
             ['Current MPhil Students', '在读研究型硕士生', '在讀研究型碩士生'],
@@ -600,7 +606,7 @@
             ['cyber-physical system (CPS)', '信息物理系统（CPS）', '信息物理系統（CPS）'],
             ['robustness and resilience', '鲁棒性与韧性', '穩健性與韌性'],
             ['autonomous driving reliability', '自动驾驶可靠性', '自動駕駛可靠性'],
-            ['Power System Dynamics and Stability', '电力系统动态与稳定性', '電力系統動態與穩定性'],
+            ['Power System Dynamics and Stability', '电力系统动态特性与稳定性', '電力系統動態特性與穩定性'],
             ['Grid-Forming Technologies', '构网技术', '構網技術'],
             ['Data-Driven Stability Assessment', '数据驱动的稳定性评估', '數據驅動的穩定性評估'],
             ['AI application in Smart Grid', '人工智能在智能电网中的应用', '人工智能在智能電網中的應用'],
@@ -659,8 +665,8 @@
             ['Condition Monitoring', '状态监测', '狀態監測'],
             ['AI Data Center–Power System Integration', '人工智能数据中心与电力系统融合', '人工智能數據中心與電力系統融合'],
             ['Renewable Energy Integration', '可再生能源集成', '可再生能源整合'],
-            ['Prof. Zhao Yang Dong to speak at Hong Kong Future Grid Summit 2026', 'Prof. Zhao Yang Dong 将在2026香港未来电网峰会发表演讲', 'Prof. Zhao Yang Dong 將於2026香港未來電網峰會發表演講'],
-            ["Prof. Zhao Yang Dong has been invited as a guest speaker at the upcoming Hong Kong Future Grid Summit 2026, powered by OSA Group. The summit will take place on March 30 at the Charles K. Kao Auditorium, Hong Kong Science Park. Discussions will cover renewable generators, energy demand research, and operability challenges with data centre load.", 'Prof. Zhao Yang Dong 受邀担任由 OSA Group 举办的2026香港未来电网峰会嘉宾讲者。峰会将于3月30日在香港科学园高锟会议中心举行，议题涵盖可再生能源发电、能源需求研究，以及数据中心负荷带来的电网运行挑战。', 'Prof. Zhao Yang Dong 受邀擔任由 OSA Group 舉辦的2026香港未來電網峰會嘉賓講者。峰會將於3月30日在香港科學園高錕會議中心舉行，議題涵蓋可再生能源發電、能源需求研究，以及數據中心負荷帶來的電網運行挑戰。'],
+            ['Prof. Zhao Yang Dong to speak at Hong Kong Future Grid Summit 2026', '董朝阳教授将出席2026年香港未来电网峰会并发表演讲', '董朝陽教授將出席2026年香港未來電網峰會並發表演講'],
+            ["Prof. Zhao Yang Dong has been invited as a guest speaker at the upcoming Hong Kong Future Grid Summit 2026, powered by OSA Group. The summit will take place on March 30 at the Charles K. Kao Auditorium, Hong Kong Science Park. Discussions will cover renewable generators, energy demand research, and operability challenges with data centre load.","董朝阳教授应邀在 OSA Group 举办的2026年香港未来电网峰会上发表演讲。峰会将于3月30日在香港科学园高锟会议中心举行，议题涵盖可再生能源发电、能源需求研究及数据中心负荷给电网运行带来的挑战。","董朝陽教授獲邀於 OSA Group 舉辦的2026年香港未來電網峰會上發表演講。峰會將於3月30日在香港科學園高錕會議中心舉行，議題涵蓋可再生能源發電、能源需求研究，以及數據中心負荷為電網運行帶來的挑戰。"],
             ["Sept. 18–20, 2026","2026年9月18日至20日","2026年9月18日至20日"],
             ["Prof. Dong speaks on AI and energy systems at EPEE 2026","董朝阳教授在 EPEE 2026 作人工智能与能源系统主题报告","董朝陽教授在 EPEE 2026 作人工智能與能源系統主題報告"],
             ["At the 6th International Conference on Energy, Power and Electrical Engineering in Taiyuan, Prof. Zhao Yang Dong delivered a keynote titled “AI + Energy System”. He discussed the role of artificial intelligence in future power systems.","在山西太原举行的第六届能源、动力与电气工程国际学术会议上，董朝阳教授以“AI + Energy System”为题作大会报告，探讨人工智能在未来电力系统中的作用。","在山西太原舉行的第六屆能源、動力與電氣工程國際學術會議上，董朝陽教授以「AI + Energy System」為題作大會報告，探討人工智能在未來電力系統中的作用。"],
@@ -676,7 +682,7 @@
             ['CityUHK’s JC STEM Lab of Future Energy Systems visits Shenzhen’s Electric Power Research Institute', '城大电机系赛马会未来能源系统实验室成员到访深圳电科院', '城大電機系賽馬會未來能源系統實驗室成員到訪深圳電科院'],
             ['Members of the JC STEM Lab of Future Energy Systems in the Department of Electrical Engineering at City University of Hong Kong visited the Electric Power Research Institute of the Shenzhen Power Supply Bureau. During the meeting, participants exchanged ideas on interactions between generation, the grid and demand, hydrogen energy storage, and bidding strategies for virtual power plants that integrate electric vehicles.', '香港城市大学电机工程学系赛马会未来能源系统创科实验室成员到访深圳供电局电力科学研究院。座谈期间，双方围绕源网荷互动、氢储能以及考虑电动汽车参与的虚拟电厂竞价策略等议题开展技术交流。', '香港城市大學電機工程學系賽馬會未來能源系統創科實驗室成員到訪深圳供電局電力科學研究院。座談期間，雙方圍繞源網荷互動、氫儲能以及考慮電動汽車參與的虛擬電廠競價策略等議題開展技術交流。'],
             ['Nov. 4, 2026', '2026年11月4日', '2026年11月4日'],
-            ['CRRC Qingdao leaders visit the lab', '中车青岛领导参观实验室', '中車青島領導參觀實驗室'],
+            ['CRRC Qingdao leaders visit the lab', '中车青岛代表团到访实验室', '中車青島代表團到訪實驗室'],
             ['On November 4, leaders from CRRC Qingdao visited the JC STEM Lab of Future Energy Systems. During the tour, lab members showed the visitors the energy router control cabinet.', '11月4日，中车青岛领导到访赛马会未来能源系统创科实验室。参观期间，实验室成员向来访嘉宾介绍了电能路由器主控柜。', '11月4日，中車青島領導到訪賽馬會未來能源系統創科實驗室。參觀期間，實驗室成員向來訪嘉賓介紹了電能路由器主控櫃。'],
             ['Explore our cutting-edge research initiatives across multiple domains in smart city technologies, IoT, and wireless communications.', '探索我们在智慧城市技术、物联网及无线通信等领域的前沿研究。', '探索我們在智慧城市技術、物聯網及無線通訊等領域的前沿研究。'],
             ['Connected and Autonomous Driving (CAD)', '网联与自动驾驶（CAD）', '網聯與自動駕駛（CAD）'],
@@ -754,16 +760,16 @@
                 'zh-Hant': ['負責科研項目經費相關管理服務工作，協助科研人員做好經費預算、報銷與財務對接，保障科研項目財務工作有序開展。']
             },
             'lab-manager-shelley-liu': {
-                fingerprint: '54537922',
-                'zh-Hans': ['刘梦舒现任香港城市大学赛马会「未来能源系统」创科实验室的实验室主管、产学研经理。', '刘梦舒在英国纽卡斯尔大学及香港中文大学取得学士学位及经济学与社会学硕士学位。她拥有超过10年的政府及企业工作经验，以及超过10年的科研项目管理经验，参与科研项目逾百项，累计管理资金超亿元人民币。', '她主要承担投资者与利益相关方关系协调、实验室经费管理、采购事务、项目报告撰写、知识产权管理与转化，以及博士生招生与博士后招聘相关行政流程的统筹与办理等职务。'],
-                'zh-Hant': ['劉夢舒現任香港城市大學賽馬會「未來能源系統」創科實驗室的實驗室主管、產學研經理。', '劉夢舒於英國紐卡斯爾大學及香港中文大學取得學士學位及經濟學與社會學碩士學位。她擁有超過10年的政府及企業工作經驗，以及超過10年的科研項目管理經驗，參與科研項目逾百項，累計管理資金超億元人民幣。', '她主要承擔投資者與持份者關係協調、實驗室經費管理、採購事務、項目報告撰寫、知識產權管理與轉化，以及博士生招生與博士後招聘相關行政流程的統籌與辦理等職務。']
+                fingerprint: 'e5f9c47b',
+                'zh-Hans': ['刘梦舒现任香港城市大学赛马会未来能源系统创科实验室主管、产学研经理。', '她毕业于英国纽卡斯尔大学和香港中文大学，拥有学士学位及经济学、社会学硕士学位。她在政府部门和企业工作逾十年，亦有逾十年科研项目管理经验，曾参与百余项科研项目，累计管理资金超亿元人民币。', '她负责与投资者及其他利益相关方保持联系，管理实验室经费和采购事务，撰写项目报告，并承担知识产权管理与转化、博士生招生及博士后招聘行政协调等职务。'],
+                'zh-Hant': ['劉夢舒現任香港城市大學賽馬會未來能源系統創科實驗室主管、產學研經理。', '她畢業於英國紐卡斯爾大學及香港中文大學，持有學士學位及經濟學、社會學碩士學位。她在政府部門及企業工作逾十年，亦有逾十年科研項目管理經驗，曾參與逾百個科研項目，累計管理資金超億元人民幣。', '她負責聯繫投資者及其他持份者，管理實驗室經費及採購事務，撰寫項目報告，並承擔知識產權管理與轉化、博士生招生及博士後招聘行政協調等職務。']
             },
             'phd25-luochenxiang': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
             'phd26-liuyuheng': { fingerprint: '811c9dc5', 'zh-Hans': [], 'zh-Hant': [] },
             'phd27-leijiale': {
                 fingerprint: '332f32d3',
-                'zh-Hans': ['雷嘉乐先生 目前在中国香港的香港城市大学电机工程学系攻读博士学位。他于2026年取得美国加利福尼亚大学戴维斯分校电气工程理学学士学位。'],
-                'zh-Hant': ['雷嘉樂先生 目前在中國香港的香港城市大學電機工程學系攻讀博士學位。他於2026年取得美國加利福尼亞大學戴維斯分校電氣工程理學學士學位。']
+                'zh-Hans': ['雷嘉乐先生目前在香港城市大学电机工程学系攻读博士学位。他于2026年取得美国加利福尼亚大学戴维斯分校电气工程理学学士学位。'],
+                'zh-Hant': ['雷嘉樂先生目前在香港城市大學電機工程學系攻讀博士學位。他於2026年取得美國加利福尼亞大學戴維斯分校電氣工程理學學士學位。']
             },
             'phd26-zhangtao': {
                 fingerprint: 'a8a90978',
@@ -777,8 +783,8 @@
             },
             'visitor-zhangzhenyu': {
                 fingerprint: '1760a381',
-                'zh-Hans': ['张振宇博士分别于2013年和2016年取得北京交通大学工学学士及硕士学位，并于2020年取得同济大学博士学位。他现任中国北京理工大学副教授，研究兴趣包括自动驾驶、故障诊断、能源管理及智能交通系统。'],
-                'zh-Hant': ['張振宇博士分別於2013年和2016年取得北京交通大學工學學士及碩士學位，並於2020年取得同濟大學博士學位。他現任中國北京理工大學副教授，研究興趣包括自動駕駛、故障診斷、能源管理及智能交通系統。']
+                'zh-Hans': ['张振宇博士分别于2013年和2016年取得北京交通大学工学学士及硕士学位，并于2020年取得同济大学博士学位。他现任北京理工大学副教授，研究兴趣包括自动驾驶、故障诊断、能源管理及智能交通系统。'],
+                'zh-Hant': ['張振宇博士分別於2013年和2016年取得北京交通大學工學學士及碩士學位，並於2020年取得同濟大學博士學位。他現任北京理工大學副教授，研究興趣包括自動駕駛、故障診斷、能源管理及智能交通系統。']
             },
             'faculty-xuzhao': {
                 fingerprint: 'a56c2255',
@@ -787,88 +793,88 @@
             },
             'faculty-zijunzhang': {
                 fingerprint: '5c0e3a4c',
-                'zh-Hans': ['张子钧教授现任中国香港特别行政区香港城市大学计算学院数据科学系教授兼系主任。他的研究聚焦于机器学习与计算智能，并将其应用于可再生能源、设施能源管理及智能交通领域。他担任 Journal of Intelligent Manufacturing 编辑，以及 IEEE Transactions on Sustainable Energy、IEEE Power Engineering Letters 和 INFORMS Journal on Data Science 副编辑。'],
-                'zh-Hant': ['張子鈞教授現任中國香港特別行政區香港城市大學計算學院數據科學系教授兼系主任。他的研究聚焦於機器學習與計算智能，並將其應用於可再生能源、設施能源管理及智能交通領域。他擔任 Journal of Intelligent Manufacturing 編輯，以及 IEEE Transactions on Sustainable Energy、IEEE Power Engineering Letters 和 INFORMS Journal on Data Science 副編輯。']
+                'zh-Hans': ['张子钧教授现任香港城市大学计算学院数据科学系教授兼系主任。他的研究聚焦于机器学习与计算智能，并将其应用于可再生能源、设施能源管理及智能交通领域。他担任 Journal of Intelligent Manufacturing 编辑，以及 IEEE Transactions on Sustainable Energy、IEEE Power Engineering Letters 和 INFORMS Journal on Data Science 副编辑。'],
+                'zh-Hant': ['張子鈞教授現任香港城市大學計算學院數據科學系教授兼系主任。他的研究聚焦於機器學習與計算智能，並將其應用於可再生能源、設施能源管理及智能交通領域。他擔任 Journal of Intelligent Manufacturing 編輯，以及 IEEE Transactions on Sustainable Energy、IEEE Power Engineering Letters 和 INFORMS Journal on Data Science 副編輯。']
             },
             'faculty-zydong': {
                 fingerprint: '204c8a51',
-                'zh-Hans': ['董朝阳教授 现任香港城市大学电机工程学系讲座教授兼系主任。他曾任新加坡南洋理工大学新加坡能源集团冠名教授及 SPG–NTU 联合实验室联合主任；澳大利亚新南威尔士大学能源系统 SHARP 教授及数字电网未来研究所创始主任；澳大利亚研究理事会（ARC）综合储能系统研究中心主任；悉尼大学电气与信息工程学院院长；以及 Ausgrid 讲座教授和智能电网中心主任，为澳大利亚“智能电网、智慧城市”国家示范项目提供研发支持。他亦曾在澳大利亚塔斯马尼亚输电网络服务企业担任电力系统规划经理。研究兴趣包括电力系统规划与稳定性、智能电网／微电网、智慧城市、可再生能源系统、储能系统及能源市场。他是香港工程院院士及 IEEE 会士，曾担任多种 IEEE Transactions 及 IET 期刊的编辑。'],
-                'zh-Hant': ['董朝陽教授 現任香港城市大學電機工程學系講座教授兼系主任。他曾任新加坡南洋理工大學新加坡能源集團冠名教授及 SPG–NTU 聯合實驗室聯合主任；澳洲新南威爾士大學能源系統 SHARP 教授及數字電網未來研究所創始主任；澳洲研究理事會（ARC）綜合儲能系統研究中心主任；悉尼大學電氣與信息工程學院院長；以及 Ausgrid 講座教授和智能電網中心主任，為澳洲「智能電網、智慧城市」國家示範項目提供研發支援。他亦曾在澳洲塔斯馬尼亞輸電網絡服務企業擔任電力系統規劃經理。研究興趣包括電力系統規劃與穩定性、智能電網／微電網、智慧城市、可再生能源系統、儲能系統及能源市場。他是香港工程院院士及 IEEE 會士，曾擔任多種 IEEE Transactions 及 IET 期刊的編輯。']
+                'zh-Hans': ['董朝阳教授现任香港城市大学电机工程学系讲座教授兼系主任。他曾任新加坡南洋理工大学新加坡能源集团冠名教授及 SPG–NTU 联合实验室联合主任；澳大利亚新南威尔士大学能源系统 SHARP 教授及数字电网未来研究所创始主任；澳大利亚研究理事会（ARC）综合储能系统研究中心主任；悉尼大学电气与信息工程学院院长；以及 Ausgrid 讲座教授和智能电网中心主任，为澳大利亚“智能电网、智慧城市”国家示范项目提供研发支持。他亦曾在澳大利亚塔斯马尼亚输电网络服务企业担任电力系统规划经理。研究兴趣包括电力系统规划与稳定性、智能电网／微电网、智慧城市、可再生能源系统、储能系统及能源市场。他是香港工程院院士及 IEEE 会士，曾担任多种 IEEE Transactions 及 IET 期刊的编辑。'],
+                'zh-Hant': ['董朝陽教授現任香港城市大學電機工程學系講座教授兼系主任。他曾任新加坡南洋理工大學新加坡能源集團冠名教授及 SPG–NTU 聯合實驗室聯合主任；澳洲新南威爾士大學能源系統 SHARP 教授及數字電網未來研究所創始主任；澳洲研究理事會（ARC）綜合儲能系統研究中心主任；悉尼大學電氣與信息工程學院院長；以及 Ausgrid 講座教授和智能電網中心主任，為澳洲「智能電網、智慧城市」國家示範項目提供研發支援。他亦曾在澳洲塔斯馬尼亞輸電網絡服務企業擔任電力系統規劃經理。研究興趣包括電力系統規劃與穩定性、智能電網／微電網、智慧城市、可再生能源系統、儲能系統及能源市場。他是香港工程院院士及 IEEE 會士，曾擔任多種 IEEE Transactions 及 IET 期刊的編輯。']
             },
             'faculty-chjiang': {
                 fingerprint: '8ea45b31',
-                'zh-Hans': ['江朝强教授 现任香港城市大学电机工程学系副教授，并为太赫兹及毫米波国家重点实验室成员。他于2021年加入香港城市大学担任助理教授，2025年晋升为副教授。2019至2021年间，他在剑桥大学 Prof. Teng Long 团队担任博士后研究助理，并自2021年起与剑桥大学 Clare Hall 保持学术联系。他于2019年在 Prof. K.T. Chau 和 Prof. C.C. Chan 指导下取得香港大学电气与电子工程博士学位，并分别于2012年和2015年取得武汉大学电气工程及其自动化工学学士和硕士学位。', '研究兴趣包括电力电子、无线电能传输、电机与驱动，以及电动汽车技术。目前担任 IET Renewable Power Generation 副编辑，以及 IEEE Open Journal of Vehicular Technology 和 IEEE Transactions on Power Electronics（TPEL）Letters 的客座编辑。'],
-                'zh-Hant': ['江朝強教授 現任香港城市大學電機工程學系副教授，並為太赫茲及毫米波國家重點實驗室成員。他於2021年加入香港城市大學擔任助理教授，2025年晉升為副教授。2019至2021年間，他在劍橋大學 Prof. Teng Long 團隊擔任博士後研究助理，並自2021年起與劍橋大學 Clare Hall 保持學術聯繫。他於2019年在 Prof. K.T. Chau 和 Prof. C.C. Chan 指導下取得香港大學電氣與電子工程博士學位，並分別於2012年和2015年取得武漢大學電氣工程及其自動化工學學士和碩士學位。', '研究興趣包括電力電子、無線電能傳輸、電機與驅動，以及電動汽車技術。目前擔任 IET Renewable Power Generation 副編輯，以及 IEEE Open Journal of Vehicular Technology 和 IEEE Transactions on Power Electronics（TPEL）Letters 的客座編輯。']
+                'zh-Hans': ['江朝强教授现任香港城市大学电机工程学系副教授，并为太赫兹及毫米波国家重点实验室成员。他于2021年加入香港城市大学担任助理教授，2025年晋升为副教授。2019至2021年间，他在剑桥大学 Teng Long 教授的团队担任博士后研究助理，并自2021年起与剑桥大学 Clare Hall 保持学术联系。他于2019年在 K. T. Chau 教授和 C. C. Chan 教授的指导下取得香港大学电气与电子工程博士学位，并分别于2012年和2015年取得武汉大学电气工程及其自动化工学学士和硕士学位。', '研究兴趣包括电力电子、无线电能传输、电机与驱动，以及电动汽车技术。目前担任 IET Renewable Power Generation 副编辑，以及 IEEE Open Journal of Vehicular Technology 和 IEEE Transactions on Power Electronics（TPEL）Letters 的客座编辑。'],
+                'zh-Hant': ['江朝強教授現任香港城市大學電機工程學系副教授，並為太赫茲及毫米波國家重點實驗室成員。他於2021年加入香港城市大學擔任助理教授，2025年晉升為副教授。2019至2021年間，他在劍橋大學 Teng Long 教授的團隊擔任博士後研究助理，並自2021年起與劍橋大學 Clare Hall 保持學術聯繫。他於2019年在 K. T. Chau 教授和 C. C. Chan 教授的指導下取得香港大學電氣與電子工程博士學位，並分別於2012年和2015年取得武漢大學電氣工程及其自動化工學學士和碩士學位。', '研究興趣包括電力電子、無線電能傳輸、電機與驅動，以及電動汽車技術。目前擔任 IET Renewable Power Generation 副編輯，以及 IEEE Open Journal of Vehicular Technology 和 IEEE Transactions on Power Electronics（TPEL）Letters 的客座編輯。']
             },
             'faculty-hlli': {
                 fingerprint: 'fbb4519',
-                'zh-Hans': ['李皓亮 现任香港城市大学电机工程学系副教授。此前，他在南洋理工大学 Rapid-Rich Object Search Lab 担任 Wallenberg–NTU 校长博士后研究员，并取得新加坡南洋理工大学博士学位。目前担任 IEEE Transactions on Information Forensics and Security、IEEE Transactions on Circuits and Systems for Video Technology 的副编辑，以及 Transactions on Machine Learning Research 的责任编辑。他亦担任 NeurIPS、ICLR、ICML、CVPR 和 ICASSP 等会议的领域主席。'],
-                'zh-Hant': ['李皓亮 現任香港城市大學電機工程學系副教授。此前，他在南洋理工大學 Rapid-Rich Object Search Lab 擔任 Wallenberg–NTU 校長博士後研究員，並取得新加坡南洋理工大學博士學位。目前擔任 IEEE Transactions on Information Forensics and Security、IEEE Transactions on Circuits and Systems for Video Technology 的副編輯，以及 Transactions on Machine Learning Research 的責任編輯。他亦擔任 NeurIPS、ICLR、ICML、CVPR 和 ICASSP 等會議的領域主席。']
+                'zh-Hans': ['李皓亮现任香港城市大学电机工程学系副教授。此前，他在南洋理工大学 Rapid-Rich Object Search Lab 担任 Wallenberg–NTU 校长博士后研究员，并取得新加坡南洋理工大学博士学位。目前担任 IEEE Transactions on Information Forensics and Security、IEEE Transactions on Circuits and Systems for Video Technology 的副编辑，以及 Transactions on Machine Learning Research 的责任编辑。他亦担任 NeurIPS、ICLR、ICML、CVPR 和 ICASSP 等会议的领域主席。'],
+                'zh-Hant': ['李皓亮現任香港城市大學電機工程學系副教授。此前，他在南洋理工大學 Rapid-Rich Object Search Lab 擔任 Wallenberg–NTU 校長博士後研究員，並取得新加坡南洋理工大學博士學位。目前擔任 IEEE Transactions on Information Forensics and Security、IEEE Transactions on Circuits and Systems for Video Technology 的副編輯，以及 Transactions on Machine Learning Research 的責任編輯。他亦擔任 NeurIPS、ICLR、ICML、CVPR 和 ICASSP 等會議的領域主席。']
             },
             'faculty-qunsong': {
                 fingerprint: '7f2419f',
-                'zh-Hans': ['宋群 现任香港城市大学电机工程学系助理教授。她取得新加坡南洋理工大学博士学位及中国南开大学工学学士学位。研究兴趣包括人工智能物联网（AIoT）、信息物理系统（CPS）的鲁棒性与韧性，以及自动驾驶的信息安全与运行安全。她获得2023年 MobiCom 最佳社区贡献奖、入围2022年 SenSys 最佳论文奖决选，并获得2021年 IPSN 最佳研究成果奖亚军。'],
-                'zh-Hant': ['宋群 現任香港城市大學電機工程學系助理教授。她取得新加坡南洋理工大學博士學位及中國南開大學工學學士學位。研究興趣包括人工智能物聯網（AIoT）、信息物理系統（CPS）的穩健性與韌性，以及自動駕駛的信息安全與運行安全。她獲得2023年 MobiCom 最佳社區貢獻獎、入圍2022年 SenSys 最佳論文獎決選，並獲得2021年 IPSN 最佳研究成果獎亞軍。']
+                'zh-Hans': ['宋群现任香港城市大学电机工程学系助理教授。她取得新加坡南洋理工大学博士学位及南开大学工学学士学位。研究兴趣包括人工智能物联网（AIoT）、信息物理系统（CPS）的鲁棒性与韧性，以及自动驾驶的信息安全与运行安全。她获得2023年 MobiCom 最佳社区贡献奖、入围2022年 SenSys 最佳论文奖决选，并获得2021年 IPSN 最佳研究成果奖亚军。'],
+                'zh-Hant': ['宋群現任香港城市大學電機工程學系助理教授。她取得新加坡南洋理工大學博士學位及南開大學工學學士學位。研究興趣包括人工智能物聯網（AIoT）、信息物理系統（CPS）的穩健性與韌性，以及自動駕駛的信息安全與運行安全。她獲得2023年 MobiCom 最佳社區貢獻獎、入圍2022年 SenSys 最佳論文獎決選，並獲得2021年 IPSN 最佳研究成果獎亞軍。']
             },
             'faculty-yuezhu': {
                 fingerprint: '8037e12b',
-                'zh-Hans': ['朱越博士 于2025年通过校长助理教授计划加入香港城市大学，担任助理教授。他取得浙江大学工学学士及理学硕士学位，随后取得伦敦帝国理工学院电气工程博士学位，并曾在那里担任博士后研究助理。加入香港城市大学前，他亦受英国国家能源系统运营商（NESO）聘请，以外部专家身份提供专业技术支持。他的研究聚焦于大规模逆变器主导电力系统的稳定性、动态及控制，解决系统振荡、数据驱动阻抗辨识及新型逆变器资源并网的系统强度评估等关键挑战。'],
-                'zh-Hant': ['朱越博士 於2025年透過校長助理教授計劃加入香港城市大學，擔任助理教授。他取得浙江大學工學學士及理學碩士學位，隨後取得倫敦帝國理工學院電氣工程博士學位，並曾在那裏擔任博士後研究助理。加入香港城市大學前，他亦受英國國家能源系統營運商（NESO）聘請，以外部專家身份提供專業技術支援。他的研究聚焦於大規模逆變器主導電力系統的穩定性、動態及控制，解決系統振盪、數據驅動阻抗辨識及新型逆變器資源併網的系統強度評估等關鍵挑戰。']
+                'zh-Hans': ['朱越博士于2025年通过校长助理教授计划加入香港城市大学，担任助理教授。他取得浙江大学工学学士及理学硕士学位，随后取得伦敦帝国理工学院电气工程博士学位，并曾在那里担任博士后研究助理。加入香港城市大学前，他亦受英国国家能源系统运营商（NESO）聘请，以外部专家身份提供专业技术支持。他的研究聚焦于大规模逆变器主导电力系统的稳定性、动态及控制，解决系统振荡、数据驱动阻抗辨识及新型逆变器资源并网的系统强度评估等关键挑战。'],
+                'zh-Hant': ['朱越博士於2025年透過校長助理教授計劃加入香港城市大學，擔任助理教授。他取得浙江大學工學學士及理學碩士學位，隨後取得倫敦帝國理工學院電氣工程博士學位，並曾在那裏擔任博士後研究助理。加入香港城市大學前，他亦受英國國家能源系統營運商（NESO）聘請，以外部專家身份提供專業技術支援。他的研究聚焦於大規模逆變器主導電力系統的穩定性、動態及控制，解決系統振盪、數據驅動阻抗辨識及新型逆變器資源併網的系統強度評估等關鍵挑戰。']
             },
             'faculty-yuechtao': {
                 fingerprint: 'd165021d',
-                'zh-Hans': ['陶悦川 于2023年取得澳大利亚悉尼大学博士学位，2023至2024年在南洋理工大学担任 Wallenberg–NTU 校长博士后研究员，现任香港城市大学全球研究助理教授。他入选2024及2025年斯坦福大学全球前2%高被引科学家榜单。研究兴趣为数据驱动的低碳能源转型，重点涵盖电力系统规划、电力市场建模、交通电气化，以及面向智能电网运行、可再生能源集成及优化能源管理的人工智能解决方案。'],
-                'zh-Hant': ['陶悅川 於2023年取得澳洲悉尼大學博士學位，2023至2024年在南洋理工大學擔任 Wallenberg–NTU 校長博士後研究員，現任香港城市大學全球研究助理教授。他入選2024及2025年斯坦福大學全球前2%高被引科學家榜單。研究興趣為數據驅動的低碳能源轉型，重點涵蓋電力系統規劃、電力市場建模、交通電氣化，以及面向智能電網運行、可再生能源整合及優化能源管理的人工智能解決方案。']
+                'zh-Hans': ['陶悦川于2023年取得澳大利亚悉尼大学博士学位，2023至2024年在南洋理工大学担任 Wallenberg–NTU 校长博士后研究员，现任香港城市大学全球研究助理教授。他入选2024及2025年斯坦福大学全球前2%高被引科学家榜单。研究兴趣为数据驱动的低碳能源转型，重点涵盖电力系统规划、电力市场建模、交通电气化，以及面向智能电网运行、可再生能源集成及优化能源管理的人工智能解决方案。'],
+                'zh-Hant': ['陶悅川於2023年取得澳洲悉尼大學博士學位，2023至2024年在南洋理工大學擔任 Wallenberg–NTU 校長博士後研究員，現任香港城市大學全球研究助理教授。他入選2024及2025年斯坦福大學全球前2%高被引科學家榜單。研究興趣為數據驅動的低碳能源轉型，重點涵蓋電力系統規劃、電力市場建模、交通電氣化，以及面向智能電網運行、可再生能源整合及優化能源管理的人工智能解決方案。']
             },
             'postdoc-yubin-jia': {
                 fingerprint: 'c8cf34a5',
-                'zh-Hans': ['贾玉斌 分别于2012年和2015年取得中国北京华北电力大学工学学士及硕士学位，并于2020年12月取得中国南京东南大学自动化学院控制科学与工程博士学位。', '自2025年起，他在香港城市大学电机工程学系担任博士后研究员。2018至2020年间，他在澳大利亚悉尼新南威尔士大学电气工程与通信学院担任访问博士生。研究兴趣包括模型预测控制、电力系统、分布式控制及数据驱动控制。'],
-                'zh-Hant': ['賈玉斌 分別於2012年和2015年取得中國北京華北電力大學工學學士及碩士學位，並於2020年12月取得中國南京東南大學自動化學院控制科學與工程博士學位。', '自2025年起，他在香港城市大學電機工程學系擔任博士後研究員。2018至2020年間，他在澳洲悉尼新南威爾士大學電氣工程與通訊學院擔任訪問博士生。研究興趣包括模型預測控制、電力系統、分佈式控制及數據驅動控制。']
+                'zh-Hans': ['贾玉斌分别于2012年和2015年取得华北电力大学工学学士及硕士学位，并于2020年12月取得东南大学自动化学院控制科学与工程博士学位。', '自2025年起，他在香港城市大学电机工程学系担任博士后研究员。2018至2020年间，他在澳大利亚悉尼新南威尔士大学电气工程与通信学院担任访问博士生。研究兴趣包括模型预测控制、电力系统、分布式控制及数据驱动控制。'],
+                'zh-Hant': ['賈玉斌分別於2012年和2015年取得華北電力大學工學學士及碩士學位，並於2020年12月取得東南大學自動化學院控制科學與工程博士學位。', '自2025年起，他在香港城市大學電機工程學系擔任博士後研究員。2018至2020年間，他在澳洲悉尼新南威爾士大學電氣工程與通訊學院擔任訪問博士生。研究興趣包括模型預測控制、電力系統、分佈式控制及數據驅動控制。']
             },
             'postdoc-zhijun-zhang': {
                 fingerprint: '84927b05',
-                'zh-Hans': ['张智俊（IEEE 会员）于2022年取得中国南京邮电大学信息获取与控制博士学位，现任香港城市大学博士后研究员。2023至2025年间，他在新加坡南洋理工大学电气与电子工程学院担任研究员。当前研究兴趣包括电力系统优化运行、储能系统及电动汽车。'],
-                'zh-Hant': ['張智俊（IEEE 會員）於2022年取得中國南京郵電大學信息獲取與控制博士學位，現任香港城市大學博士後研究員。2023至2025年間，他在新加坡南洋理工大學電氣與電子工程學院擔任研究員。當前研究興趣包括電力系統優化運行、儲能系統及電動汽車。']
+                'zh-Hans': ['张智俊（IEEE 会员）于2022年取得南京邮电大学信息获取与控制博士学位，现任香港城市大学博士后研究员。2023至2025年间，他在新加坡南洋理工大学电气与电子工程学院担任研究员。当前研究兴趣包括电力系统优化运行、储能系统及电动汽车。'],
+                'zh-Hant': ['張智俊（IEEE 會員）於2022年取得南京郵電大學信息獲取與控制博士學位，現任香港城市大學博士後研究員。2023至2025年間，他在新加坡南洋理工大學電氣與電子工程學院擔任研究員。當前研究興趣包括電力系統優化運行、儲能系統及電動汽車。']
             },
             'postdoc-yuheng-cheng': {
                 fingerprint: '2cabf2f1',
-                'zh-Hans': ['程裕恒博士 现任香港城市大学电机工程学系博士后研究员。他取得香港中文大学（深圳）计算机信息工程博士学位、香港科技大学信息技术理学硕士学位，以及电子科技大学软件工程工学学士学位。', '研究兴趣包括面向电力与能源系统的人工智能、电力系统运行与调度、电力市场及智能能源管理。近期研究聚焦于开发基于大语言模型和多智能体的方法，用于电力调度、电力市场建模与仿真、可靠的人工智能辅助决策及智能能源管理。', '攻读博士学位前，他曾在腾讯金融科技担任自然语言处理算法工程师，并在商汤科技担任自然语言处理研究员。'],
-                'zh-Hant': ['程裕恒博士 現任香港城市大學電機工程學系博士後研究員。他取得香港中文大學（深圳）計算機信息工程博士學位、香港科技大學信息技術理學碩士學位，以及電子科技大學軟件工程工學學士學位。', '研究興趣包括面向電力與能源系統的人工智能、電力系統運行與調度、電力市場及智能能源管理。近期研究聚焦於開發基於大語言模型和多智能體的方法，用於電力調度、電力市場建模與模擬、可靠的人工智能輔助決策及智能能源管理。', '攻讀博士學位前，他曾在騰訊金融科技擔任自然語言處理演算法工程師，並在商湯科技擔任自然語言處理研究員。']
+                'zh-Hans': ['程裕恒博士现任香港城市大学电机工程学系博士后研究员。他取得香港中文大学（深圳）计算机信息工程博士学位、香港科技大学信息技术理学硕士学位，以及电子科技大学软件工程工学学士学位。', '研究兴趣包括面向电力与能源系统的人工智能、电力系统运行与调度、电力市场及智能能源管理。近期研究聚焦于开发基于大语言模型和多智能体的方法，用于电力调度、电力市场建模与仿真、可靠的人工智能辅助决策及智能能源管理。', '攻读博士学位前，他曾在腾讯金融科技担任自然语言处理算法工程师，并在商汤科技担任自然语言处理研究员。'],
+                'zh-Hant': ['程裕恒博士現任香港城市大學電機工程學系博士後研究員。他取得香港中文大學（深圳）計算機信息工程博士學位、香港科技大學信息技術理學碩士學位，以及電子科技大學軟件工程工學學士學位。', '研究興趣包括面向電力與能源系統的人工智能、電力系統運行與調度、電力市場及智能能源管理。近期研究聚焦於開發基於大語言模型和多智能體的方法，用於電力調度、電力市場建模與模擬、可靠的人工智能輔助決策及智能能源管理。', '攻讀博士學位前，他曾在騰訊金融科技擔任自然語言處理演算法工程師，並在商湯科技擔任自然語言處理研究員。']
             },
             'postdoc-zhihao-lin': {
                 fingerprint: 'dca5d984',
-                'zh-Hans': ['林志浩 于2025年取得丹麦奥尔堡大学能源技术博士学位，现任香港城市大学电机工程学系博士后研究员。他的研究聚焦于电力电子领域的拓扑与控制、多目标设计优化、状态监测及故障诊断。'],
-                'zh-Hant': ['林志浩 於2025年取得丹麥奧爾堡大學能源技術博士學位，現任香港城市大學電機工程學系博士後研究員。他的研究聚焦於電力電子領域的拓撲與控制、多目標設計優化、狀態監測及故障診斷。']
+                'zh-Hans': ['林志浩于2025年取得丹麦奥尔堡大学能源技术博士学位，现任香港城市大学电机工程学系博士后研究员。他的研究聚焦于电力电子领域的拓扑与控制、多目标设计优化、状态监测及故障诊断。'],
+                'zh-Hant': ['林志浩於2025年取得丹麥奧爾堡大學能源技術博士學位，現任香港城市大學電機工程學系博士後研究員。他的研究聚焦於電力電子領域的拓撲與控制、多目標設計優化、狀態監測及故障診斷。']
             },
             'postdoc-chunyang-pan': {
                 fingerprint: '2de6a217',
-                'zh-Hans': ['潘春阳 于2019年取得中国湖北华中科技大学电气工程工学学士学位，于2020年取得美国纽约州立大学宾汉姆顿分校电气与计算机工程理学硕士学位，并于2026年取得中国上海交通大学电子信息与电气工程学院电气工程博士学位。研究兴趣包括电力系统规划与运行、可再生能源系统及人工智能。'],
-                'zh-Hant': ['潘春陽 於2019年取得中國湖北華中科技大學電氣工程工學學士學位，於2020年取得美國紐約州立大學賓漢姆頓分校電氣與計算機工程理學碩士學位，並於2026年取得中國上海交通大學電子信息與電氣工程學院電氣工程博士學位。研究興趣包括電力系統規劃與運行、可再生能源系統及人工智能。']
+                'zh-Hans': ['潘春阳于2019年取得华中科技大学电气工程工学学士学位，于2020年取得美国纽约州立大学宾汉姆顿分校电气与计算机工程理学硕士学位，并于2026年取得上海交通大学电子信息与电气工程学院电气工程博士学位。研究兴趣包括电力系统规划与运行、可再生能源系统及人工智能。'],
+                'zh-Hant': ['潘春陽於2019年取得華中科技大學電氣工程工學學士學位，於2020年取得美國紐約州立大學賓漢姆頓分校電氣與計算機工程理學碩士學位，並於2026年取得上海交通大學電子信息與電氣工程學院電氣工程博士學位。研究興趣包括電力系統規劃與運行、可再生能源系統及人工智能。']
             },
             'ra24-zhengzuqing': {
                 fingerprint: 'b2dc8390',
-                'zh-Hans': ['郑祖卿博士 于2018年取得中国湖北师范大学电气工程及其自动化理学学士学位，随后取得中国重庆西南大学电子与信息工程学院信号与信息处理工学硕士学位，并于2026年取得中南大学自动化学院控制科学与工程博士学位。2026年，他加入香港城市大学电机工程学系担任博士后研究员。研究兴趣聚焦于微电网建模、能源管理、分布式优化，以及博弈论在电力系统中的应用。'],
-                'zh-Hant': ['鄭祖卿博士 於2018年取得中國湖北師範大學電氣工程及其自動化理學學士學位，隨後取得中國重慶西南大學電子與信息工程學院信號與信息處理工學碩士學位，並於2026年取得中南大學自動化學院控制科學與工程博士學位。2026年，他加入香港城市大學電機工程學系擔任博士後研究員。研究興趣聚焦於微電網建模、能源管理、分佈式優化，以及博弈論在電力系統中的應用。']
+                'zh-Hans': ['郑祖卿博士于2018年取得湖北师范大学电气工程及其自动化理学学士学位，随后取得西南大学电子与信息工程学院信号与信息处理工学硕士学位，并于2026年取得中南大学自动化学院控制科学与工程博士学位。2026年，他加入香港城市大学电机工程学系担任博士后研究员。研究兴趣聚焦于微电网建模、能源管理、分布式优化，以及博弈论在电力系统中的应用。'],
+                'zh-Hant': ['鄭祖卿博士於2018年取得中國湖北師範大學電氣工程及其自動化理學學士學位，隨後取得西南大學電子與信息工程學院信號與信息處理工學碩士學位，並於2026年取得中南大學自動化學院控制科學與工程博士學位。2026年，他加入香港城市大學電機工程學系擔任博士後研究員。研究興趣聚焦於微電網建模、能源管理、分佈式優化，以及博弈論在電力系統中的應用。']
             },
             'postdoc-tianjing-wang': {
-                fingerprint: '6af38257',
-                'zh-Hans': ['王甜婧（IEEE 会员）于2022年取得中国北京中国电力科学研究院博士学位，现任香港城市大学电机工程学系博士后研究员。2021至2024年间，她先后在新加坡南洋理工大学电气与电子工程学院担任交换学生和研究员。研究兴趣包括物理引导的机器学习在能源预测、电力系统控制、电池健康评估及储能控制中的应用。'],
-                'zh-Hant': ['王甜婧（IEEE 會員）於2022年取得中國北京中國電力科學研究院博士學位，現任香港城市大學電機工程學系博士後研究員。2021至2024年間，她先後在新加坡南洋理工大學電氣與電子工程學院擔任交換學生和研究員。研究興趣包括物理引導的機器學習在能源預測、電力系統控制、電池健康評估及儲能控制中的應用。']
+                fingerprint: '7a9d1146',
+                'zh-Hans': ['王甜婧博士（IEEE 会员）于2022年在北京的中国电力科学研究院获得博士学位，曾任香港城市大学电机工程学系博士后研究员。2021年至2024年，她先后在新加坡南洋理工大学电气与电子工程学院交流学习并担任研究员。她主要研究如何将物理引导的机器学习应用于能源预测、电力系统控制、电池健康状态评估和储能控制。'],
+                'zh-Hant': ['王甜婧博士（IEEE 會員）於2022年在北京的中國電力科學研究院取得博士學位，曾任香港城市大學電機工程學系博士後研究員。2021年至2024年，她先後在新加坡南洋理工大學電氣與電子工程學院交流學習並擔任研究員。她主要研究如何將物理引導的機器學習應用於能源預測、電力系統控制、電池健康狀態評估及儲能控制。']
             },
             'postdoc-yuk-sum-wong': {
-                fingerprint: 'e003fc64',
-                'zh-Hans': ['Dr. Yuk Sum Wong 现任香港城市大学电机工程学系博士后研究人员。'],
-                'zh-Hant': ['Dr. Yuk Sum Wong 現任香港城市大學電機工程學系博士後研究人員。']
+                fingerprint: 'bf19d9f8',
+                'zh-Hans': ['Yuk Sum Wong 博士曾任香港城市大学电机工程学系博士后研究员。'],
+                'zh-Hant': ['Yuk Sum Wong 博士曾任香港城市大學電機工程學系博士後研究員。']
             },
             'phd24-litong': {
                 fingerprint: 'cdd60b50',
-                'zh-Hans': ['李彤女士 目前在香港城市大学电机工程学系攻读博士学位。她于2024年取得中国重庆西南大学电气工程及其自动化工学学士学位。研究兴趣包括综合能源系统优化、电力市场，以及人工智能驱动的电力系统解决方案。'],
-                'zh-Hant': ['李彤女士 目前在香港城市大學電機工程學系攻讀博士學位。她於2024年取得中國重慶西南大學電氣工程及其自動化工學學士學位。研究興趣包括綜合能源系統優化、電力市場，以及人工智能驅動的電力系統解決方案。']
+                'zh-Hans': ['李彤女士目前在香港城市大学电机工程学系攻读博士学位。她于2024年取得西南大学电气工程及其自动化工学学士学位。研究兴趣包括综合能源系统优化、电力市场，以及人工智能驱动的电力系统解决方案。'],
+                'zh-Hant': ['李彤女士目前在香港城市大學電機工程學系攻讀博士學位。她於2024年取得西南大學電氣工程及其自動化工學學士學位。研究興趣包括綜合能源系統優化、電力市場，以及人工智能驅動的電力系統解決方案。']
             },
             'phd25-huangzuliang': {
                 fingerprint: '7b38799d',
-                'zh-Hans': ['黄祖梁先生 分别于2021年和2024年取得中国长沙中南大学电气工程工学学士及硕士学位，目前在香港城市大学电机工程学系攻读博士学位。研究兴趣包括虚拟电厂优化、电力市场及微电网分布式控制。'],
-                'zh-Hant': ['黃祖梁先生 分別於2021年和2024年取得中國長沙中南大學電氣工程工學學士及碩士學位，目前在香港城市大學電機工程學系攻讀博士學位。研究興趣包括虛擬電廠優化、電力市場及微電網分佈式控制。']
+                'zh-Hans': ['黄祖梁先生分别于2021年和2024年取得中南大学电气工程工学学士及硕士学位，目前在香港城市大学电机工程学系攻读博士学位。研究兴趣包括虚拟电厂优化、电力市场及微电网分布式控制。'],
+                'zh-Hant': ['黃祖梁先生分別於2021年和2024年取得中南大學電氣工程工學學士及碩士學位，目前在香港城市大學電機工程學系攻讀博士學位。研究興趣包括虛擬電廠優化、電力市場及微電網分佈式控制。']
             },
             'phd25-wanghaosheng': {
                 fingerprint: '2eea9486',
@@ -877,28 +883,28 @@
             },
             'phd25-zhangyuchi': {
                 fingerprint: '81fed5a0',
-                'zh-Hans': ['张钰弛先生 目前在香港城市大学电机工程学系攻读博士学位。他于2019年取得郑州大学金融学经济学学士学位，于2021年取得墨尔本大学金融硕士学位，并于2024年取得莫纳什大学应用计量经济学硕士学位。当前研究兴趣包括能源系统建模、电力系统经济学，以及电力与碳市场机制。'],
-                'zh-Hant': ['張鈺弛先生 目前在香港城市大學電機工程學系攻讀博士學位。他於2019年取得鄭州大學金融學經濟學學士學位，於2021年取得墨爾本大學金融碩士學位，並於2024年取得莫納什大學應用計量經濟學碩士學位。當前研究興趣包括能源系統建模、電力系統經濟學，以及電力與碳市場機制。']
+                'zh-Hans': ['张钰弛先生目前在香港城市大学电机工程学系攻读博士学位。他于2019年取得郑州大学金融学经济学学士学位，于2021年取得墨尔本大学金融硕士学位，并于2024年取得莫纳什大学应用计量经济学硕士学位。当前研究兴趣包括能源系统建模、电力系统经济学，以及电力与碳市场机制。'],
+                'zh-Hant': ['張鈺弛先生目前在香港城市大學電機工程學系攻讀博士學位。他於2019年取得鄭州大學金融學經濟學學士學位，於2021年取得墨爾本大學金融碩士學位，並於2024年取得莫納什大學應用計量經濟學碩士學位。當前研究興趣包括能源系統建模、電力系統經濟學，以及電力與碳市場機制。']
             },
             'phd25-zhouyujie': {
                 fingerprint: '1f0d66d9',
-                'zh-Hans': ['周宇杰先生 于2025年取得上海电力大学电气工程及其自动化理学学士学位，研究重点为电力系统与绿色能源。目前在香港城市大学电机工程学系攻读博士学位。他已在核心期刊及国际会议发表4篇论文（其中3篇为第一作者），并有2项第一发明人专利获受理，研究涵盖“双碳”能源经济、电力系统运行及配电网监测。', '研究兴趣包括电力系统韧性优化、新型电力系统及能源经济。'],
-                'zh-Hant': ['周宇傑先生 於2025年取得上海電力大學電氣工程及其自動化理學學士學位，研究重點為電力系統與綠色能源。目前在香港城市大學電機工程學系攻讀博士學位。他已在核心期刊及國際會議發表4篇論文（其中3篇為第一作者），並有2項第一發明人專利獲受理，研究涵蓋「雙碳」能源經濟、電力系統運行及配電網監測。', '研究興趣包括電力系統韌性優化、新型電力系統及能源經濟。']
+                'zh-Hans': ['周宇杰先生于2025年取得上海电力大学电气工程及其自动化理学学士学位，研究重点为电力系统与绿色能源。目前在香港城市大学电机工程学系攻读博士学位。他已在核心期刊及国际会议发表4篇论文（其中3篇为第一作者），并有2项第一发明人专利获受理，研究涵盖“双碳”能源经济、电力系统运行及配电网监测。', '研究兴趣包括电力系统韧性优化、新型电力系统及能源经济。'],
+                'zh-Hant': ['周宇傑先生於2025年取得上海電力大學電氣工程及其自動化理學學士學位，研究重點為電力系統與綠色能源。目前在香港城市大學電機工程學系攻讀博士學位。他已在核心期刊及國際會議發表4篇論文（其中3篇為第一作者），並有2項第一發明人專利獲受理，研究涵蓋「雙碳」能源經濟、電力系統運行及配電網監測。', '研究興趣包括電力系統韌性優化、新型電力系統及能源經濟。']
             },
             'phd26-duanjuntao': {
                 fingerprint: 'c49097f4',
-                'zh-Hans': ["段钧韬分别于2022年和2025年在中国武汉华中科技大学人工智能与自动化学院获得工学学士和工学硕士学位。他现于香港城市大学电机工程学系攻读博士学位，在董朝阳教授指导下于赛马会未来能源系统创科实验室开展研究。他已在国际期刊和会议论文集上发表论文 8 篇，其中 3 篇为第一作者论文。他还担任《European Journal of Operational Research》和《IEEE Transactions on Industry Applications》等国际期刊的审稿人。","他的研究聚焦于可再生能源并网条件下的电力系统优化运行，重点探索如何利用机器学习方法协调数据中心与电网的运行，以及优化电动汽车充电调度。目前，他尤其关注学习优化（Learning to Optimize，L2O）框架的开发，旨在提升人工智能数据中心的运行效率。"],
-                'zh-Hant': ["段鈞韜分別於2022年和2025年在中國武漢華中科技大學人工智能與自動化學院取得工學學士及工學碩士學位。他現於香港城市大學電機工程學系攻讀博士學位，在董朝陽教授指導下於賽馬會未來能源系統創科實驗室開展研究。他已在國際期刊及會議論文集發表論文 8 篇，其中 3 篇為第一作者論文。他亦擔任《European Journal of Operational Research》及《IEEE Transactions on Industry Applications》等國際期刊的審稿人。","他的研究聚焦於可再生能源併網條件下的電力系統優化運行，重點探索如何利用機器學習方法協調數據中心與電網的運行，以及優化電動汽車充電調度。目前，他尤其關注學習優化（Learning to Optimize，L2O）框架的開發，旨在提升人工智能數據中心的運行效率。"]
+                'zh-Hans': ["段钧韬分别于2022年和2025年在华中科技大学人工智能与自动化学院获得工学学士和工学硕士学位。他现于香港城市大学电机工程学系攻读博士学位，在董朝阳教授指导下于赛马会未来能源系统创科实验室开展研究。他已在国际期刊和会议论文集上发表论文 8 篇，其中 3 篇为第一作者论文。他还担任《European Journal of Operational Research》和《IEEE Transactions on Industry Applications》等国际期刊的审稿人。","他的研究聚焦于可再生能源并网条件下的电力系统优化运行，重点探索如何利用机器学习方法协调数据中心与电网的运行，以及优化电动汽车充电调度。目前，他尤其关注学习优化（Learning to Optimize，L2O）框架的开发，旨在提升人工智能数据中心的运行效率。"],
+                'zh-Hant': ["段鈞韜分別於2022年和2025年在華中科技大學人工智能與自動化學院取得工學學士及工學碩士學位。他現於香港城市大學電機工程學系攻讀博士學位，在董朝陽教授指導下於賽馬會未來能源系統創科實驗室開展研究。他已在國際期刊及會議論文集發表論文 8 篇，其中 3 篇為第一作者論文。他亦擔任《European Journal of Operational Research》及《IEEE Transactions on Industry Applications》等國際期刊的審稿人。","他的研究聚焦於可再生能源併網條件下的電力系統優化運行，重點探索如何利用機器學習方法協調數據中心與電網的運行，以及優化電動汽車充電調度。目前，他尤其關注學習優化（Learning to Optimize，L2O）框架的開發，旨在提升人工智能數據中心的運行效率。"]
             },
             'phd26-hujiaxiang': {
                 fingerprint: '903bda4a',
-                'zh-Hans': ['胡家祥 分别于2021年和2024年取得中国成都电子科技大学工学学士及硕士学位，目前在香港城市大学攻读博士学位。研究兴趣包括配电系统状态估计、风电预测及机器学习。'],
-                'zh-Hant': ['胡家祥 分別於2021年和2024年取得中國成都電子科技大學工學學士及碩士學位，目前在香港城市大學攻讀博士學位。研究興趣包括配電系統狀態估計、風電預測及機器學習。']
+                'zh-Hans': ['胡家祥分别于2021年和2024年取得电子科技大学工学学士及硕士学位，目前在香港城市大学攻读博士学位。研究兴趣包括配电系统状态估计、风电预测及机器学习。'],
+                'zh-Hant': ['胡家祥分別於2021年和2024年取得電子科技大學工學學士及碩士學位，目前在香港城市大學攻讀博士學位。研究興趣包括配電系統狀態估計、風電預測及機器學習。']
             },
             'phd26-heyuzhe': {
                 fingerprint: '7b0d4d7c',
-                'zh-Hans': ['何羽喆 取得加拿大金斯顿女王大学计算机学士学位，以及加拿大滑铁卢大学数据科学与人工智能硕士学位，目前在香港城市大学电机工程学系攻读博士学位。', '研究兴趣包括工业人工智能、电力系统控制、人工智能基础设施及多模态机器学习。'],
-                'zh-Hant': ['何羽喆 取得加拿大金斯頓女王大學計算機學士學位，以及加拿大滑鐵盧大學數據科學與人工智能碩士學位，目前在香港城市大學電機工程學系攻讀博士學位。', '研究興趣包括工業人工智能、電力系統控制、人工智能基礎設施及多模態機器學習。']
+                'zh-Hans': ['何羽喆取得加拿大金斯顿女王大学计算机学士学位，以及加拿大滑铁卢大学数据科学与人工智能硕士学位，目前在香港城市大学电机工程学系攻读博士学位。', '研究兴趣包括工业人工智能、电力系统控制、人工智能基础设施及多模态机器学习。'],
+                'zh-Hant': ['何羽喆取得加拿大金斯頓女王大學計算機學士學位，以及加拿大滑鐵盧大學數據科學與人工智能碩士學位，目前在香港城市大學電機工程學系攻讀博士學位。', '研究興趣包括工業人工智能、電力系統控制、人工智能基礎設施及多模態機器學習。']
             },
             'phd26-wangbo': {
                 fingerprint: 'f2c9a8c3',
@@ -907,13 +913,13 @@
             },
             'phd26-baijiayi': {
                 fingerprint: 'a66e4fee',
-                'zh-Hans': ['白佳艺女士 目前在香港城市大学电机工程学系攻读博士学位。她于2024年取得安徽大学数字媒体技术工学学士学位，并于2025年取得香港城市大学多媒体信息技术理学硕士学位。'],
-                'zh-Hant': ['白佳藝女士 目前在香港城市大學電機工程學系攻讀博士學位。她於2024年取得安徽大學數字媒體技術工學學士學位，並於2025年取得香港城市大學多媒體信息技術理學碩士學位。']
+                'zh-Hans': ['白佳艺女士目前在香港城市大学电机工程学系攻读博士学位。她于2024年取得安徽大学数字媒体技术工学学士学位，并于2025年取得香港城市大学多媒体信息技术理学硕士学位。'],
+                'zh-Hant': ['白佳藝女士目前在香港城市大學電機工程學系攻讀博士學位。她於2024年取得安徽大學數字媒體技術工學學士學位，並於2025年取得香港城市大學多媒體信息技術理學碩士學位。']
             },
             'phd26-taoyiying': {
                 fingerprint: '213ee521',
-                'zh-Hans': ['陶怡颖女士 目前在香港城市大学电机工程学系攻读博士学位。她于2026年取得北京师范大学－香港浸会大学计算机科学与技术理学学士学位。研究兴趣包括人工智能数据中心与电力系统融合、智能电网及可再生能源集成。'],
-                'zh-Hant': ['陶怡穎女士 目前在香港城市大學電機工程學系攻讀博士學位。她於2026年取得北京師範大學－香港浸會大學計算機科學與技術理學學士學位。研究興趣包括人工智能數據中心與電力系統融合、智能電網及可再生能源整合。']
+                'zh-Hans': ['陶怡颖女士目前在香港城市大学电机工程学系攻读博士学位。她于2026年取得北京师范大学－香港浸会大学计算机科学与技术理学学士学位。研究兴趣包括人工智能数据中心与电力系统融合、智能电网及可再生能源集成。'],
+                'zh-Hant': ['陶怡穎女士目前在香港城市大學電機工程學系攻讀博士學位。她於2026年取得北京師範大學－香港浸會大學計算機科學與技術理學學士學位。研究興趣包括人工智能數據中心與電力系統融合、智能電網及可再生能源整合。']
             }
         }
     };

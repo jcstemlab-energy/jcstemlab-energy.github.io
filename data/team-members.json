@@ -481,34 +481,6 @@
           ]
         },
         {
-          "name": "Lab manager",
-          "members": [
-            {
-              "id": "lab-manager-shelley-liu",
-              "title": "Shelley Liu",
-              "avatar": "data/people/shelleyliu-pole-removed.jpg",
-              "avatarPosition": "center center",
-              "socialLinks": [
-                {
-                  "type": "envelope",
-                  "url": "mailto:shelley.liu@cityu.edu.hk",
-                  "icon": "fas fa-envelope",
-                  "title": "Email",
-                  "label": "shelley.liu@cityu.edu.hk"
-                },
-                {
-                  "type": "phone",
-                  "url": "tel:+85234427718",
-                  "icon": "fas fa-phone",
-                  "title": "Tel:",
-                  "label": "3442 7718"
-                }
-              ],
-              "biography": "Shelley Liu serves as Lab Manager at the JC STEM Lab of Future Energy Systems at City University of Hong Kong.\n\nShelley LIU holds a bachelor's degree and master's degrees in economics and sociology from Newcastle University (UK) and The Chinese University of Hong Kong. She has over 10 years of working experience in government and corporate sectors, more than 10 years of research project management experience, has participated in over a hundred research projects, and has managed cumulative project funding of over a hundred million yuan.\n\nHer primary responsibilities include managing investor and stakeholder relations, administering laboratory funds, coordinating procurement, preparing project reports, managing intellectual property and facilitating its commercialization, and overseeing the administrative procedures for PhD admissions and postdoctoral recruitment, among other duties."
-            }
-          ]
-        },
-        {
           "name": "Postdoctoral Researchers",
           "members": [
             {
@@ -1687,7 +1659,7 @@
           ]
         },
         {
-          "name": "Visitors",
+          "name": "Visiting Scholars",
           "members": [
             {
               "id": "visitor-daipeipei",
@@ -1739,6 +1711,34 @@
               ],
               "biography": "Dr. ZHANG Zhenyu received the B.E. and M.E. degrees from Beijing Jiaotong University in 2013 and 2016, respectively, and the Ph.D. degree from Tongji University, in 2020. He is currently an Associate Professor with Beijing Institute of Technology, China. His research interests include autonomous driving, fault diagnosis, energy management, and intelligent transportation systems.",
               "last_name": "zhang"
+            }
+          ]
+        },
+        {
+          "name": "Lab manager",
+          "members": [
+            {
+              "id": "lab-manager-shelley-liu",
+              "title": "Shelley Liu",
+              "avatar": "data/people/shelleyliu-pole-removed.jpg",
+              "avatarPosition": "center center",
+              "socialLinks": [
+                {
+                  "type": "envelope",
+                  "url": "mailto:shelley.liu@cityu.edu.hk",
+                  "icon": "fas fa-envelope",
+                  "title": "Email",
+                  "label": "shelley.liu@cityu.edu.hk"
+                },
+                {
+                  "type": "phone",
+                  "url": "tel:+85234427718",
+                  "icon": "fas fa-phone",
+                  "title": "Tel:",
+                  "label": "3442 7718"
+                }
+              ],
+              "biography": "Shelley Liu serves as Lab Manager and Industry-Academia-Research Manager at the JC STEM Lab of Future Energy Systems, City University of Hong Kong.\n\nShe holds a bachelor's degree and master's degrees in economics and sociology from Newcastle University in the UK and The Chinese University of Hong Kong. She has over a decade of experience in government and industry and more than ten years in research project management. She has contributed to over 100 research projects and managed cumulative project funding of over a hundred million yuan.\n\nHer primary responsibilities include managing investor and stakeholder relations, overseeing the lab’s finances and procurement, preparing project reports, managing intellectual property and facilitating its commercialization, and coordinating the administrative work for PhD admissions and postdoctoral recruitment, among other duties."
             }
           ]
         },
@@ -1805,7 +1805,7 @@
               "interests": [
                 "Physics-guided AI for energy storage and power system"
               ],
-              "biography": "Tianjing Wang (Member, IEEE) received a Ph. D. degree from China Electric Power Research Institute, Beijing, China, in 2022. She is currently a postdoctoral research fellow at the Department of Electrical Engineering, City University of Hong Kong, Hong Kong, China. From 2021 to 2024, she was successively an exchange student and research fellow at the school of Electrical and Electronic Engineering, Nanyang Technological University, Singapore. Her research interests include physic guided machine learning applications in energy prediction, power system control, battery health estimation and energy storage control.",
+              "biography": "Tianjing Wang (Member, IEEE) received her PhD from the China Electric Power Research Institute in Beijing in 2022. She was a postdoctoral research fellow in the Department of Electrical Engineering at City University of Hong Kong. From 2021 to 2024, she was an exchange student and subsequently a research fellow at the School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore. Her research focuses on physics-guided machine learning for energy forecasting, power system control, battery health estimation and energy storage control.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1837,7 +1837,7 @@
                   "title": "Email"
                 }
               ],
-              "biography": "Dr. Yuk Sum Wong is a postdoctoral researcher in the Department of Electrical Engineering at the City University of Hong Kong.",
+              "biography": "Dr. Yuk Sum Wong was a postdoctoral researcher in the Department of Electrical Engineering at City University of Hong Kong.",
               "last_name": "wong"
             }
           ]

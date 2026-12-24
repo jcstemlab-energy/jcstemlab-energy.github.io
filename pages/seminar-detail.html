@@ -7,8 +7,8 @@
     <title>Seminar Details | JC STEM Lab of Future Energy Systems</title>
     <link rel="stylesheet" href="../styles.css?v=lab-v5-hover">
     <link rel="stylesheet" href="../js/i18n.css?v=lab-v5">
-    <script defer src="../js/i18n-content.js?v=lab-v5"></script>
-    <script defer src="../js/i18n.js?v=lab-v5"></script>
+    <script defer src="../js/i18n-content.js?v=scholars-20261224"></script>
+    <script defer src="../js/i18n.js?v=scholars-20261224"></script>
   <link rel="license" type="text/plain" href="../assets/NOTICE.txt">
   <link rel="stylesheet" href="../assets/brand.css?v=mirror-20">
 </head>
@@ -104,7 +104,7 @@
             }
 
             // Fetch seminar data from JSON file
-            fetch('../data/seminars.json')
+            fetch('../data/seminars.json?v=scholars-20261224')
                 .then(response => response.json())
                 .then(seminars => {
                     const seminar = seminars.find(s => s.id === seminarId);
@@ -113,13 +113,17 @@
                         return;
                     }
 
+                    window.JCLabI18n?.registerSeminar?.(seminar);
+
                     // Update page title
                     document.title = seminar.title;
                     document.getElementById('seminar-title').textContent = seminar.title;
 
                     // Update speaker information
                     document.getElementById('seminar-speaker-name').textContent = seminar.speaker.name;
-                    document.getElementById('seminar-speaker-affiliation').innerHTML = `${seminar.speaker.affiliation}<br>${seminar.date}`;
+                    document.getElementById('seminar-speaker-affiliation').replaceChildren(
+                        seminar.speaker.affiliation, document.createElement('br'), seminar.date
+                    );
 
                     // Update abstract and biography
                     document.getElementById('seminar-abstract').textContent = seminar.abstract;

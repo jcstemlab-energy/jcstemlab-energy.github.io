@@ -114,13 +114,13 @@ test('confirmed Chinese names match across the team list, profile title and biog
     }
 });
 
-test('Xiaojing Zeng has a translated finance section between visitors and former postdocs', () => {
+test('Xiaojing Zeng has a translated finance section between the lab manager and former postdocs', () => {
     const { translate, registerProfiles } = createTranslator(content);
     registerProfiles(team);
     const groups = team.categories.flatMap(category => category.subcategories);
     const index = groups.findIndex(group => group.name === 'Research Finance Assistant');
     assert.deepEqual(groups.slice(index - 1, index + 2).map(group => group.name),
-        ['Visitors', 'Research Finance Assistant', 'Former Postdoctoral Researchers']);
+        ['Lab manager', 'Research Finance Assistant', 'Former Postdoctoral Researchers']);
     const group = groups[index];
     assert.equal(group.members.length, 1);
     const [zeng] = group.members;
@@ -141,11 +141,11 @@ test('Xiaojing Zeng has a translated finance section between visitors and former
     }
 });
 
-test('the section after Faculty matches Shelley Liu’s role in each language', () => {
+test('the section after Visiting Scholars matches Shelley Liu’s role in each language', () => {
     const { translate, registerProfiles } = createTranslator(content);
     registerProfiles(team);
     const groups = team.categories.find(category => category.name === 'Meet Our Team').subcategories;
-    const group = groups[groups.findIndex(g => g.name === 'Faculty') + 1];
+    const group = groups[groups.findIndex(g => g.name === 'Visiting Scholars') + 1];
     const shelley = group.members.find(m => m.id === 'lab-manager-shelley-liu');
     const intro = shelley.biography.split('\n\n')[0];
     for (const [lang, heading] of [
@@ -155,6 +155,20 @@ test('the section after Faculty matches Shelley Liu’s role in each language', 
     ]) {
         assert.equal(translate(group.name, lang), heading);
         assert.ok(translate(intro, lang).includes(lang === 'en' ? 'Lab Manager' : heading));
+    }
+});
+
+test('team and navigation labels use consistent academic terminology', () => {
+    const { translate } = createTranslator(content);
+    for (const [source, hans, hant] of [
+        ['Visiting Scholars', '访问学者', '訪問學者'],
+        ['Visiting Fellow', '访问研究员', '訪問研究員'],
+        ['Former Postdoctoral Researchers', '往届博士后', '歷屆博士後'],
+        ['Publications', '学术论文', '學術論文'],
+        ['Latest News', '最新动态', '最新動態']
+    ]) {
+        assert.equal(translate(source, 'zh-Hans'), hans);
+        assert.equal(translate(source, 'zh-Hant'), hant);
     }
 });
 
@@ -208,6 +222,35 @@ test('every current member has complete simplified and traditional profile trans
                         assert.notEqual(translate(source, language), source, `${member.id}: ${language}: ${source}`);
                     }
                 }
+            }
+        }
+    }
+});
+
+test('research publication status and the punctuation after inline names are localised', () => {
+    const study = fs.readFileSync(path.join(__dirname, '..', 'pages', 'research-details.html'), 'utf8');
+    assert.doesNotMatch(study, /·\s+Online publication/);
+    const { translate } = createTranslator(content);
+    for (const lang of ['zh-Hans', 'zh-Hant']) {
+        assert.equal(translate('.', lang), '。');
+        assert.match(translate('Led by', lang), /由$/);
+    }
+    assert.equal(translate('.', 'en'), '.');
+});
+
+test('seminars translate the speaker details, title, abstract and biography in both variants', () => {
+    const seminars = require('../data/seminars.json');
+    for (const seminar of seminars) {
+        const { translate, registerSeminar } = createTranslator(content);
+        assert.ok(seminar['zh-Hans'] && seminar['zh-Hant'], seminar.id);
+        registerSeminar(seminar);
+        for (const field of ['title', 'abstract', 'biography', 'date', 'name', 'affiliation']) {
+            const source = seminar[field] ?? seminar.speaker[field];
+            assert.equal(translate(source, 'en'), source);
+            for (const lang of ['zh-Hans', 'zh-Hant']) {
+                const text = translate(source, lang);
+                assert.equal(text, seminar[lang][field]);
+                assert.match(text, /\p{Script=Han}/u);
             }
         }
     }

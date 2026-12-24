@@ -44,7 +44,7 @@
                     const category = content.strings.find(row => row[0].toLowerCase() === research[1]);
                     if (category) translated = `${language === 'zh-Hant' ? '探索我們在以下領域的前沿研究：' : '探索我们在以下领域的前沿研究：'}${translate(category[0], language)}`;
                 } else if (profileLink) {
-                    translated = `${language === 'zh-Hant' ? '查看個人資料：' : '查看个人资料：'}${profileLink[1]}`;
+                    translated = `${language === 'zh-Hant' ? '查看個人資料：' : '查看个人资料：'}${translate(profileLink[1], language)}`;
                 } else if (key.includes(' | ') || key.includes(' - ')) {
                     translated = key.split(/( \| | - )/).map(part => translate(part, language)).join('');
                     if (translated === key) translated = undefined;
@@ -76,7 +76,18 @@
             }
         }
 
-        return { translate, registerProfiles };
+        function registerSeminar(seminar) {
+            const hans = seminar['zh-Hans'];
+            const hant = seminar['zh-Hant'];
+            if (!hans || !hant) return;
+            for (const field of ['title', 'name', 'affiliation', 'date', 'abstract', 'biography']) {
+                const english = seminar[field] ?? seminar.speaker[field];
+                if (!english || !hans[field] || !hant[field]) continue;
+                dictionary.set(normalize(english), { 'zh-Hans': hans[field], 'zh-Hant': hant[field] });
+            }
+        }
+
+        return { translate, registerProfiles, registerSeminar };
     }
 
     // Storage is shared by tabs, so pass this page's language through navigations.
@@ -226,13 +237,13 @@
         // Directory cards and the home roster do not display biographies.
         if (compact) return;
         bindMobileMenu();
-        fetch(new URL('../data/team-members.json?v=team-20261224', scriptUrl)).then(response => {
+        fetch(new URL('../data/team-members.json?v=scholars-20261224', scriptUrl)).then(response => {
             if (!response.ok) throw new Error('Translation source unavailable');
             return response.json();
         }).then(data => { translator.registerProfiles(data); apply(); }).catch(error => console.warn(error.message));
     }
 
-    window.JCLabI18n = { setLanguage, getLanguage: () => language, translate: text => translator.translate(text, language) };
+    window.JCLabI18n = { setLanguage, registerSeminar: translator.registerSeminar, getLanguage: () => language, translate: text => translator.translate(text, language) };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initialize);
     else initialize();
 })();

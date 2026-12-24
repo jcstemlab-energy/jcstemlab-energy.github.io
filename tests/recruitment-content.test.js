@@ -12,7 +12,7 @@ test('the featured opening precedes the four roles and links to the trilingual R
         .match(/<p class="focus">([^<]+)<\/p>/)[1];
     for (const [en, cn, hk] of [
         ['Now hiring', '正在招聘', '正在招聘'],
-        ['Research Assistant · Multiple positions', '研究助理（RA） · 多名', '研究助理（RA） · 多名'],
+        ['Research Assistant · Multiple positions', '研究助理（RA）· 招聘多名', '研究助理（RA）· 招聘多名'],
         [topic, '电力电子变流器先进控制与新能源并网技术', '電力電子變流器先進控制與新能源併網技術'],
         ['View job details', '查看招聘启事', '查看招聘啟事']
     ]) {
@@ -110,12 +110,12 @@ test('the recruitment introduction includes the new roles and preserves other ad
     const intro = joinSection.match(/<p\b[^>]*>\s*(We welcome[^<]+)<\/p>/)[1].replace(/\s+/g, ' ').trim();
     assert.match(intro, /MPhil study/);
     assert.match(intro, /research assistant roles/);
-    assert.match(intro, /Undergraduate students and visiting researchers/);
+    assert.match(intro, /Undergraduate students and visiting scholars/);
     for (const language of ['zh-Hans', 'zh-Hant']) {
         const translated = translate(intro, language);
         assert.match(translated, /研究型[硕碩]士生（MPhil）/);
         assert.match(translated, /研究助理（RA）/);
-        assert.match(translated, /本科生及[访訪][问問]研究人[员員]/);
+        assert.match(translated, /本科生及[访訪][问問][学學]者/);
     }
 });
 

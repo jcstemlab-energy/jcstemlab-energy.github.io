@@ -40,7 +40,9 @@
                 if (node.tagName === 'IMG') node.alt = node.dataset[field];
                 else node.textContent = node.dataset[field];
             }
-            document.title = one('h1').textContent + ' | JC STEM Lab of Future Energy Systems';
+            const labName = {en:'JC STEM Lab of Future Energy Systems', cn:'赛马会未来能源系统创科实验室', hk:'賽馬會未來能源系統創科實驗室'};
+            document.title = one('h1').textContent + ' | ' + labName[field];
+            nav.setAttribute('aria-label', {en:'Main navigation', cn:'主导航', hk:'主導覽'}[field]);
             nodes('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === code)));
             nodes('[data-site]').forEach(a => a.href = '../index.html?lang=' + code + '#' + a.dataset.site);
             for (const a of nodes('[data-profile], .endlinks a:last-child')) {

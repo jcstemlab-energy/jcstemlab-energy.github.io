@@ -14,13 +14,14 @@ function membersIn(subcategoryName) {
     return subcategory ? subcategory.members : [];
 }
 
-test('Shelley Liu is listed once in the supervisor section immediately after Faculty', () => {
+test('Shelley Liu is listed once in the supervisor section immediately after Visiting Scholars', () => {
     const heading = 'Lab manager';
     const groups = meetOurTeam.subcategories;
-    const faculty = groups.findIndex(group => group.name === 'Faculty');
-    assert.ok(faculty >= 0);
-    assert.deepEqual(groups.slice(faculty, faculty + 3).map(group => group.name),
-        ['Faculty', heading, 'Postdoctoral Researchers']);
+    assert.deepEqual(groups.map(group => group.name), [
+        'Lab Director', 'Faculty', 'Postdoctoral Researchers', 'Current PhD Students',
+        'Current MPhil Students', 'Visiting Scholars', heading, 'Research Finance Assistant',
+        'Former Postdoctoral Researchers'
+    ]);
     const entries = groups.flatMap(group => group.members
         .filter(member => member.title === 'Shelley Liu' || member.id === 'lab-manager-shelley-liu')
         .map(member => [group.name, member.id, member.title]));
@@ -117,7 +118,7 @@ test('new profiles use their listed appointments and show only supplied portrait
         ['phd25-zhaoyue', 'Current PhD Students', 'PhD Student @ 25 Fall'],
         ['phd25-wangjialiang', 'Current PhD Students', 'PhD Student @ 25 Fall', true],
         ['phd26-zhangtao', 'Current PhD Students', 'PhD Student @ 26 Fall'],
-        ['visitor-daipeipei', 'Visitors', 'Visiting Fellow']
+        ['visitor-daipeipei', 'Visiting Scholars', 'Visiting Fellow']
     ]) {
         const matches = all.filter(member => member.id === id);
         assert.equal(matches.length, 1, id);
