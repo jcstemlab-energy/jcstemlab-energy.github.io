@@ -663,6 +663,12 @@ details.ledger[open]>summary:after{content:none}
 #publications .by summary span{font-weight:500}
 #publications .by summary{font-size:16px}
 #publications .by p{max-width:80ch;line-height:1.55}
+#publications .more-papers>summary{display:flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;margin-top:12px;cursor:pointer;font-weight:600;color:var(--primary);list-style:none}
+#publications .more-papers>summary::-webkit-details-marker{display:none}
+#publications .more-papers>summary::after{content:"+";font-size:1.3em}
+#publications .more-papers[open]>summary::after{content:"−"}
+#publications .more-papers:not([open])>summary span:last-child,#publications .more-papers[open]>summary span:first-child{display:none}
+#publications .more-papers>summary:hover{color:var(--city)}
 
 #join-us{padding-bottom:clamp(70px,8vw,135px)}
 .recruit{display:grid;grid-template-columns:1.08fr 1fr;gap:7%;align-items:start}

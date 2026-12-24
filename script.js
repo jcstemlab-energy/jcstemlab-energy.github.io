@@ -285,156 +285,41 @@ function processChinese(text) {
     return text.replace(/([\u4e00-\u9fa5]+)/g, '<span class="chinese-text">$1</span>');
 }
 
-// Function to load publications from JSON
-function loadPublications() {
-    let publicationsJsonPath = 'data/publications.json';
-    if (window.location.pathname.includes('/pages/')) {
-        publicationsJsonPath = '../data/publications.json';
-    }
-
-    // Check if we're on the homepage or publications page
-    const isHomepage = !window.location.pathname.includes('/pages/publications.html');
-
-    fetch(publicationsJsonPath)
-        .then(response => response.json())
-        .then(publications => {
-            // If on publications page, handle like before
-            if (!isHomepage) {
-                const publicationsList = document.querySelector('.publications-list');
-                if (publicationsList) {
-                    renderPublications(publications, publicationsList);
-                }
-                return;
-            }
-
-            // Sort publications by year in descending order
-            publications.sort((a, b) => {
-                return parseInt(b.year) - parseInt(a.year);
-            });
-
-            // Filter publications for current year only (2025)
-            const currentYear = new Date().getFullYear().toString();
-            const currentYearPublications = publications.filter(pub => pub.year === currentYear);
-
-            // Group the current year publications by year
-            const pubsByYear = {};
-            currentYearPublications.forEach(pub => {
-                if (!pubsByYear[pub.year]) {
-                    pubsByYear[pub.year] = [];
-                }
-                pubsByYear[pub.year].push(pub);
-            });
-
-            // Get years in descending order
-            const years = Object.keys(pubsByYear).sort((a, b) => b - a);
-
-            // Render publications for each year
-            years.forEach(year => {
-                const yearContainer = document.getElementById(`publications-${year}`);
-                if (yearContainer) {
-                    yearContainer.innerHTML = ''; // Clear existing content
-                    renderPublications(pubsByYear[year], yearContainer);
-                }
-            });
-        })
-        .catch(error => {
-            console.error('Error loading publications data:', error);
-        });
-}
-
-// Helper function to render publications to a specific container
-function renderPublications(publications, container) {
+// The landing page ships its selection in HTML; only the archive needs the full catalogue.
+async function loadPublications() {
+    const container = document.getElementById('publications-by-year');
     if (!container) return;
 
-    // Counter for auto-numbering publications
-    let counter = 1;
-
-    publications.forEach(pub => {
-        const pubElement = document.createElement('div');
-        const classes = ['publication', pub.type];
-        if (pub.isFirstAuthor) classes.push('first-author');
-        pubElement.className = classes.join(' ');
-
-        // Create venue/type label for left side
-        const venueElement = document.createElement('div');
-        venueElement.className = 'pub-venue-label';
-
-        // Determine what text to show in the left column
-        let venueText = '';
-        if (pub.type === 'preprint') {
-            venueText = 'Preprint';
-        } else if (pub.venue) {
-            // Extract short venue name from the venue string or tags
-            const venueTag = pub.tags.find(tag => tag.class === 'venue-tag');
-            venueText = venueTag ? venueTag.text : pub.venue.split(',')[0].split(' ').pop();
-        }
-
-        // Create publication number
-        const numberElement = document.createElement('span');
-        numberElement.className = 'pub-number';
-        numberElement.textContent = counter++;
-
-        venueElement.appendChild(numberElement);
-
-        // Add venue text below the number
-        const venueTextElement = document.createElement('span');
-        venueTextElement.className = 'venue-text';
-        venueTextElement.textContent = venueText;
-        venueElement.appendChild(venueTextElement);
-
-        // Create publication content container
-        const contentElement = document.createElement('div');
-        contentElement.className = 'pub-content';
-
-        // Add title
-        const titleElement = document.createElement('h3');
-        titleElement.textContent = pub.title;
-        contentElement.appendChild(titleElement);
-
-        // Add authors
-        const authorsElement = document.createElement('p');
-        authorsElement.className = 'authors';
-        authorsElement.innerHTML = pub.authors;
-        contentElement.appendChild(authorsElement);
-
-        // Add full venue if it exists (for accepted papers)
-        if (pub.venue) {
-            const fullVenueElement = document.createElement('p');
-            fullVenueElement.className = 'venue';
-            fullVenueElement.textContent = pub.venue;
-            contentElement.appendChild(fullVenueElement);
-        }
-
-        // Add tags
-        const tagsContainer = document.createElement('div');
-        tagsContainer.className = 'pub-tags';
-
-        pub.tags.forEach(tag => {
-            // Skip venue tag as we're now showing it on the left
-            if (tag.class === 'venue-tag') return;
-
-            if (tag.link) {
-                const tagLink = document.createElement('a');
-                tagLink.href = tag.link;
-                tagLink.className = `tag ${tag.class}`;
-                tagLink.textContent = tag.text;
-                tagLink.rel = "noopener noreferrer";
-                tagsContainer.appendChild(tagLink);
-            } else {
-                const tagSpan = document.createElement('span');
-                tagSpan.className = `tag ${tag.class}`;
-                tagSpan.textContent = tag.text;
-                tagsContainer.appendChild(tagSpan);
+    try {
+        const response = await fetch('../data/publications.json?v=20261224');
+        if (!response.ok) throw new Error('Publications: ' + response.status);
+        const papers = await response.json();
+        const list = document.createDocumentFragment();
+        const years = [...new Set(papers.map(pub => pub.year))].sort().reverse();
+        for (const year of years) {
+            const heading = document.createElement('h2');
+            heading.className = 'year-divider';
+            heading.id = 'year-' + year;
+            heading.textContent = year;
+            list.append(heading);
+            const group = document.createElement('div');
+            group.className = 'publications-list';
+            for (const pub of papers.filter(p => p.year === year)) {
+                const item = document.getElementById('journal-entry').content.cloneNode(true);
+                const link = item.querySelector('a');
+                link.href = 'https://doi.org/' + pub.doi;
+                link.textContent = pub.title;
+                item.querySelector('.authors').textContent = pub.authors;
+                item.querySelector('em').textContent = [pub.venue, pub.issue].filter(Boolean).join(' ');
+                if (pub.issue) item.querySelector('.online').remove();
+                group.append(item);
             }
-        });
-
-        contentElement.appendChild(tagsContainer);
-
-        // Combine elements and add to publications list
-        pubElement.appendChild(venueElement);
-        pubElement.appendChild(contentElement);
-        container.appendChild(pubElement);
-    });
+            list.append(group);
+        }
+        container.replaceChildren(list);
+    } catch (error) {
+        console.error(error);
+    }
 }
 
 // Function to generate gallery HTML

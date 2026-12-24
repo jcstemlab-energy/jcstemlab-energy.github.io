@@ -7,7 +7,7 @@
     <link rel="icon" type="image/png" href="/assets/favicon.png">
     <link rel="stylesheet" href="../styles.css?v=lab-v5-hover">
     <link rel="stylesheet" href="../js/i18n.css?v=lab-v5">
-    <script defer src="../js/i18n-content.js?v=lab-v5"></script>
+    <script defer src="../js/i18n-content.js?v=lab-pubs-1"></script>
     <script defer src="../js/i18n.js?v=lab-v5"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -18,12 +18,27 @@
         }
         .year-divider {
             margin-top: 40px;
-            margin-bottom: 20px;
             font-weight: 700;
-            color: var(--primary-color);
-            border-bottom: 2px solid var(--background-color);
+            color: var(--lab);
             padding-bottom: 10px;
+            scroll-margin-top: 110px;
         }
+        .publications-list { gap: 0; }
+        .journal-entry {
+            padding: 22px 0;
+            border-top: 1px solid var(--navy-rule);
+            overflow-wrap: anywhere;
+            color: var(--secondary);
+        }
+        .journal-entry .pub-content { padding: 0; }
+        .journal-entry h3 { font-size: 1.2rem; line-height: 1.4; }
+        .journal-entry .authors { margin-bottom: 4px; font-size: 1rem; }
+        .publications-container a {
+            color: var(--lab);
+            text-decoration-color: var(--navy-rule);
+            text-underline-offset: .2em;
+        }
+        .publications-container a:is(:hover, :focus-visible) { color: var(--city); }
     </style>
   <link rel="stylesheet" href="../assets/brand.css?v=lab-v5-hover">
 </head>
@@ -66,12 +81,17 @@
     <main>
         <section class="publications-container">
             <h1 class="section-title">Publications</h1>
-            <p> Check Prof. Fang's <a href="https://scholars.cityu.edu.hk/en/persons/yuguang-fang(b2d78936-ab0a-4186-9f64-0f468013de23)/publications.html">CityU Scholars</a> to obtain the full list of publications.</p>
-
-            <!-- Publications will be loaded dynamically by year -->
-            <div id="publications-by-year">
-                <!-- Year sections will be created dynamically based on the data -->
-            </div>
+            <p><a href="https://scholar.google.com/citations?user=7FORgWsAAAAJ&amp;hl=en">Google Scholar</a></p>
+            <div id="publications-by-year"></div>
+            <template id="journal-entry">
+                <article class="journal-entry">
+                    <div class="pub-content" lang="en">
+                        <h3><a></a></h3>
+                        <p class="authors"></p>
+                    </div>
+                    <p><em lang="en" translate="no"></em><span class="online"> · <span>Published online</span></span></p>
+                </article>
+            </template>
         </section>
     </main>
 
@@ -81,219 +101,6 @@
         </div>
     </footer>
 
-    <script src="../script.js?v=blue-1"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            // Load profile info
-            loadProfileInfo(true); // true indicates this is a subpage
-
-            // Set copyright year
-            document.getElementById('copyright-year').textContent = new Date().getFullYear();
-
-            // Custom publication loading by year
-            loadPublicationsByYear();
-
-            // Filter button functionality
-            setupFilters();
-        });
-
-        function loadPublicationsByYear() {
-            fetch('../data/publications.json')
-                .then(response => response.json())
-                .then(publications => {
-                    // Group publications by year
-                    const pubsByYear = {};
-
-                    publications.forEach(pub => {
-                        // Use the year field directly from the publication data
-                        let year = pub.year;
-
-                        // Default to 2024 if no year found
-                        year = year || "2024";
-
-                        // Add to year group
-                        if (!pubsByYear[year]) {
-                            pubsByYear[year] = [];
-                        }
-                        pubsByYear[year].push(pub);
-                    });
-
-                    // Get the container for all publications
-                    const publicationsByYearContainer = document.getElementById('publications-by-year');
-
-                    // Render publications by year
-                    Object.keys(pubsByYear).sort().reverse().forEach(year => {
-                        // Create year divider heading
-                        const yearDivider = document.createElement('h3');
-                        yearDivider.id = `year-${year}`;
-                        yearDivider.className = 'year-divider';
-                        yearDivider.textContent = `Accepted Papers in ${year}`;
-
-                        // Create publications list container for this year
-                        const yearList = document.createElement('div');
-                        yearList.className = 'publications-list';
-                        yearList.dataset.year = year;
-
-                        // Add to main container
-                        publicationsByYearContainer.appendChild(yearDivider);
-                        publicationsByYearContainer.appendChild(yearList);
-
-                        // Render publications for this year
-                        renderPublications(pubsByYear[year], yearList);
-                    });
-                })
-                .catch(error => {
-                    console.error('Error loading publications data:', error);
-                });
-        }
-
-        function renderPublications(publications, container) {
-            // Counter for auto-numbering publications
-            let counter = 1;
-
-            publications.forEach(pub => {
-                const pubElement = document.createElement('div');
-                const classes = ['publication', pub.type];
-                if (pub.isFirstAuthor) classes.push('first-author');
-                pubElement.className = classes.join(' ');
-                pubElement.dataset.year = pub.year || "2024"; // Use year field directly, default to 2024
-
-                // Create venue/type label for left side
-                const venueElement = document.createElement('div');
-                venueElement.className = 'pub-venue-label';
-
-                // Determine what text to show in the left column
-                let venueText = '';
-                if (pub.type === 'preprint') {
-                    venueText = 'Preprint';
-                } else if (pub.venue) {
-                    // Extract short venue name from the venue string or tags
-                    const venueTag = pub.tags.find(tag => tag.class === 'venue-tag');
-                    venueText = venueTag ? venueTag.text : pub.venue.split(',')[0].split(' ').pop();
-                }
-
-                // Create publication number
-                const numberElement = document.createElement('span');
-                numberElement.className = 'pub-number';
-                numberElement.textContent = counter++;
-
-                venueElement.appendChild(numberElement);
-
-                // Add venue text below the number
-                const venueTextElement = document.createElement('span');
-                venueTextElement.className = 'venue-text';
-                // Allow explicit line breaks from data (e.g., "GLOBECOM'25<br>Best Paper Award")
-                venueTextElement.innerHTML = venueText;
-                venueElement.appendChild(venueTextElement);
-
-                // Create publication content container
-                const contentElement = document.createElement('div');
-                contentElement.className = 'pub-content';
-
-                // Add title
-                const titleElement = document.createElement('h3');
-                titleElement.textContent = pub.title;
-                contentElement.appendChild(titleElement);
-
-                // Add authors
-                const authorsElement = document.createElement('p');
-                authorsElement.className = 'authors';
-                authorsElement.innerHTML = pub.authors;
-                contentElement.appendChild(authorsElement);
-
-                // Add full venue if it exists (for accepted papers)
-                if (pub.venue) {
-                    const fullVenueElement = document.createElement('p');
-                    fullVenueElement.className = 'venue';
-                    fullVenueElement.textContent = pub.venue;
-                    contentElement.appendChild(fullVenueElement);
-                }
-
-                // Add tags
-                const tagsContainer = document.createElement('div');
-                tagsContainer.className = 'pub-tags';
-
-                pub.tags.forEach(tag => {
-                    // Skip venue tag as we're now showing it on the left
-                    if (tag.class === 'venue-tag') return;
-
-                    if (tag.link) {
-                        const tagLink = document.createElement('a');
-                        tagLink.href = tag.link;
-                        tagLink.className = `tag ${tag.class}`;
-                        tagLink.textContent = tag.text;
-                        tagLink.rel = "noopener noreferrer";
-                        tagsContainer.appendChild(tagLink);
-                    } else {
-                        const tagSpan = document.createElement('span');
-                        tagSpan.className = `tag ${tag.class}`;
-                        tagSpan.textContent = tag.text;
-                        tagsContainer.appendChild(tagSpan);
-                    }
-                });
-
-                contentElement.appendChild(tagsContainer);
-
-                // Combine elements and add to publications list
-                pubElement.appendChild(venueElement);
-                pubElement.appendChild(contentElement);
-                container.appendChild(pubElement);
-            });
-        }
-
-        function extractYear(pub) {
-            // Use the year field directly from the publication data
-            return pub.year || "2024"; // Default to 2024 if no year found
-        }
-
-        function setupFilters() {
-            const filterButtons = document.querySelectorAll('.filter-btn');
-
-            filterButtons.forEach(button => {
-                button.addEventListener('click', function() {
-                    // Remove active class from all buttons
-                    filterButtons.forEach(btn => btn.classList.remove('active'));
-
-                    // Add active class to clicked button
-                    this.classList.add('active');
-
-                    const filter = this.getAttribute('data-filter');
-
-                    // Show/hide year dividers based on filter
-                    document.querySelectorAll('.year-divider').forEach(divider => {
-                        const year = divider.id.replace('year-', '');
-                        if (filter === 'all' || filter === year) {
-                            divider.style.display = 'block';
-                        } else if (filter === 'first-author') {
-                            divider.style.display = 'block';
-                        } else {
-                            divider.style.display = 'none';
-                        }
-                    });
-
-                    // Filter publications
-                    document.querySelectorAll('.publication').forEach(pub => {
-                        if (filter === 'all') {
-                            pub.style.display = 'flex';
-                        } else if (filter === 'first-author') {
-                            if (pub.classList.contains('first-author')) {
-                                pub.style.display = 'flex';
-                            } else {
-                                pub.style.display = 'none';
-                            }
-                        } else {
-                            // Filter by year
-                            const pubYear = pub.dataset.year;
-                            if (pubYear === filter) {
-                                pub.style.display = 'flex';
-                            } else {
-                                pub.style.display = 'none';
-                            }
-                        }
-                    });
-                });
-            });
-        }
-    </script>
+    <script src="../script.js?v=lab-pubs-1"></script>
 </body>
 </html>

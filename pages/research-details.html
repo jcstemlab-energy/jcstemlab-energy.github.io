@@ -74,7 +74,8 @@
 <h2 data-cn="让电网接纳更多风电和光伏发电" data-hk="讓電網接納更多風電和光伏發電">Making Room for Wind and Solar Power</h2>
 <p data-cn="电池如果在上午就已充满，中午光伏出力达到高峰时便没有余量。研究人员在日前调度中为各时段设定荷电状态区间，再由本地控制器应对云层移动带来的电压变化。" data-hk="電池若在上午已充滿，中午光伏出力達到高峰時便沒有餘量。研究人員在日前調度中為各時段設定荷電狀態區間，再由本地控制器應對雲層移動帶來的電壓變化。">A battery that fills too early has no room for the midday peak in solar output. A day-ahead schedule sets a range of charge levels for each period. Local controllers can then respond to voltage changes as clouds pass.</p>
 <p data-cn="停放中的电动汽车也能吸收余电。根据每辆车的离开时间和用电需求，可以估算整个车队能把多少充电负荷转移到风光出力较高的时段。" data-hk="停泊中的電動車亦能吸收餘電。根據每輛車的離開時間及用電需求，可估算整個車隊能將多少充電負荷轉移至風力或太陽能發電量較高的時段。">Parked electric vehicles offer another option. Combining each driver’s departure time and energy needs reveals how much charging a fleet can shift to periods of high wind or solar output.</p>
-<div class="references"><a class="cite" href="#tii-2025-3641372">Wang et al. · TII 2026</a> <a class="cite" href="#tsg-2025-3580386">Lai et al. · TSG 2025</a></div>
+<p data-cn="馈线能接入多少电源，还取决于各台机组如何调节电压。扩展潮流模型可用于估算构网型与跟网型电源共同运行时的接纳容量。" data-hk="饋線能接入多少電源，亦取決於各台機組如何調節電壓。擴展潮流模型可用於估算構網型與跟網型電源共同運行時的接納容量。">The feeder’s limit also depends on how generators regulate voltage. An extended power flow model estimates how much generation the feeder can accommodate when grid-forming and grid-following units operate together.</p>
+<div class="references"><a class="cite" href="#tsg-2026-3673095">Liu et al. · TSG 2026</a> <a class="cite" href="#tii-2025-3641372">Wang et al. · TII 2026</a> <a class="cite" href="#tsg-2025-3580386">Lai et al. · TSG 2025</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/zhang-2020-pv-storage.png" type="button">
@@ -95,7 +96,8 @@
 <h2 data-cn="跨场站风光功率预测" data-hk="跨場站風光功率預測">Forecasting Across Renewable Plants</h2>
 <p data-cn="单个预测值难以反映发电不足的风险。风电场和光伏电站可以用概率预测描述次日多种可能的出力变化。各场站在本地保留原始记录，同时学习其他场站的共性规律。" data-hk="單一預測值難以反映發電不足的風險。風電場及光伏電站可用概率預測描述翌日多種可能的出力變化。各場站在本地保留原始紀錄，同時學習其他場站的共通規律。">A single forecast tells an operator little about the risk of a shortfall. Day-ahead forecasts for wind and solar plants can instead describe a range of possible output sequences. Each plant learns from the others without pooling its original records.</p>
 <p data-cn="新建光伏电站缺少历史数据。迁移学习可以把其他地区训练好的模型，调适到当地的气象条件和发电规律。" data-hk="新建光伏電站缺乏歷史數據。遷移學習可將其他地區訓練的模型，調適至當地的氣象條件和發電規律。">A new solar installation poses a different problem: it has little history of its own. Transfer learning adapts a model trained in one region to the weather and generation patterns of another.</p>
-<div class="references"><a class="cite" href="#j-egyai-2024-100463">Liu &amp; Zhang · Energy and AI 2025</a> <a class="cite" href="#tii-2025-3578119">Qu et al. · TII 2025</a></div>
+<p data-cn="风电预测区间给出了实际出力可能偏离预测值的范围。对于光伏电站，预测未来几分钟的天空图像，有助于提前判断云层遮挡引起的辐照度下降。" data-hk="風電預測區間顯示實際出力可能偏離預測值的範圍。對光伏電站而言，預測未來數分鐘的天空影像，有助提前判斷雲層遮擋引起的輻照度下降。">For wind farms, prediction intervals show how far output may depart from the forecast. For solar plants, a sequence of predicted sky images helps anticipate the next drop in irradiance as clouds cross the sun.</p>
+<div class="references"><a class="cite" href="#tpwrs-2013-2287871">Wan et al. · TPWRS 2014</a> <a class="cite" href="#tpwrs-2013-2288100">Wan et al. · TPWRS 2014</a> <a class="cite" href="#j-apenergy-2026-129237">Yuan et al. · Appl. Energy 2026</a> <a class="cite" href="#j-egyai-2024-100463">Liu &amp; Zhang · Energy and AI 2025</a> <a class="cite" href="#tii-2025-3578119">Qu et al. · TII 2025</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/liu-2025-wind-intervals.png" type="button">
@@ -118,7 +120,8 @@
 <h2 data-cn="风电波动下的频率支撑" data-hk="風電波動下的頻率支撐">Frequency Support as Wind Output Changes</h2>
 <p data-cn="风电出力下降或负荷增加时，调节较慢的机组还未响应，电网频率就可能已经下跌。构网型变流器的控制器通过估计风机出力和负荷的变化，快速提供频率支撑。" data-hk="風電出力下降或負荷增加時，調節較慢的機組尚未響應，電網頻率便可能已經下跌。構網型變流器的控制器透過估計風機出力及負荷的變化，迅速提供頻率支撐。">When wind output falls or demand rises, frequency can dip before slower generators respond. A grid-forming converter can provide fast support. Its controller estimates changes in wind generation and load to determine how to respond.</p>
 <p data-cn="在风电、水电和燃气机组并存的电网中，另一项研究采用两层模型预测控制，协调各机组出力，并为风速预测偏差留出调节空间。" data-hk="在風電、水電和燃氣機組並存的電網中，另一項研究採用兩層模型預測控制，協調各機組出力，並為風速預測偏差預留調節空間。">A second study looks at a grid with wind, hydro and gas turbines. Two layers of predictive control coordinate the generators while allowing for errors in the expected wind speed.</p>
-<div class="references"><a class="cite" href="#tpwrs-2025-3578804">Huang et al. · TPWRS 2025</a> <a class="cite" href="#tnse-2024-3497577">Jia et al. · TNSE 2025</a></div>
+<p data-cn="电压骤降时，风机需要具备故障穿越能力。对构网型逆变器而言，电压恢复过程中能否维持同步也至关重要。能量重塑控制是改善其暂态稳定性的一种方法。" data-hk="電壓驟降時，風機需要具備故障穿越能力。對構網型逆變器而言，電壓恢復期間能否維持同步亦至關重要。能量重塑控制是改善其暫態穩定性的一種方法。">During a voltage dip, a wind turbine must ride through the fault. For a grid-forming inverter, the challenge is to remain in synchronism as the voltage recovers. One control approach reshapes the energy of the inverter dynamics.</p>
+<div class="references"><a class="cite" href="#tpwrs-2011-2174387">Yang et al. · TPWRS 2012</a> <a class="cite" href="#tie-2026-3690734">Yuan et al. · TIE 2026</a> <a class="cite" href="#tpwrs-2025-3578804">Huang et al. · TPWRS 2025</a> <a class="cite" href="#tnse-2024-3497577">Jia et al. · TNSE 2025</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/jia-2023-frequency.jpg" type="button">
@@ -141,7 +144,8 @@
 <h2 data-cn="电池、电解槽与储氢系统" data-hk="電池、電解槽與儲氫系統">Batteries, Electrolysers and Hydrogen Storage</h2>
 <p data-cn="电池可直接储存富余电能。氢储能则多了两次转换：电解槽用电制氢，燃料电池再将氢能转为电能。对两类设备的动态响应建模，有助于权衡调频效果、运行成本与排放。" data-hk="電池可直接儲存多餘電能。氫儲能則多了兩次轉換：電解槽用電製氫，燃料電池再將氫能轉為電能。為兩類設備的動態響應建立模型，有助權衡調頻效果、運行成本與排放。">A battery can take up surplus electricity directly. A hydrogen system adds two conversion steps: an electrolyser uses electricity to produce hydrogen, and a fuel cell turns hydrogen back into electricity. Modelling both devices helps weigh frequency support against operating costs and emissions.</p>
 <p data-cn="不同电解槽的响应速度也有差异。混合制氢系统由碱性电解槽承担稳定的基础产量，质子交换膜电解槽则跟随可再生能源出力的快速变化。" data-hk="不同電解槽的響應速度亦有差異。混合製氫系統由鹼性電解槽承擔穩定的基礎產量，質子交換膜電解槽則跟隨可再生能源出力的快速變化。">Even electrolysers respond at different speeds. In a hybrid plant, alkaline units carry the steady production load while proton exchange membrane units follow rapid changes in renewable power.</p>
-<div class="references"><a class="cite" href="#tce-2026-3662134">Jia et al. · TCE 2026</a> <a class="cite" href="#tsg-2026-3676791">Zhang et al. · TSG 2026</a></div>
+<p data-cn="平抑风电波动的电池既要留有充电空间，也要保留放电能力。长期运行中，评估电池的健康状态有助于判断还有多少容量可供调用。" data-hk="平抑風電波動的電池既要預留充電空間，亦要保留放電能力。長期運行期間，評估電池的健康狀態有助判斷尚有多少容量可供調用。">A battery that smooths wind fluctuations needs room both to charge and to discharge. Over longer periods, estimates of battery health help operators track how much of that capacity remains available.</p>
+<div class="references"><a class="cite" href="#tste-2016-2615638">Zhang et al. · TSTE 2017</a> <a class="cite" href="#j-apenergy-2026-129024">Qu et al. · Appl. Energy 2026</a> <a class="cite" href="#tce-2026-3662134">Jia et al. · TCE 2026</a> <a class="cite" href="#tsg-2026-3676791">Zhang et al. · TSG 2026</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/wu-2024-hybrid-storage.jpg" type="button">
@@ -158,7 +162,84 @@
 </section>
 <section id="papers" class="papers">
 <h2 data-cn="代表性论文" data-hk="代表性論文">Selected publications</h2>
-<details class="category" open>
+<details class="category featured" data-selection="cited" open>
+  <summary><span data-cn="高被引代表作" data-hk="高被引代表作">Highly cited papers</span><small>6</small></summary>
+<div class="paper" id="tpwrs-2013-2287871" lang="en">
+  <time datetime="2014">2014</time>
+  <div><h3><a href="https://doi.org/10.1109/tpwrs.2013.2287871">Probabilistic Forecasting of Wind Power Generation Using Extreme Learning Machine</a></h3>
+  <p>Can Wan, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Pierre Pinson, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Kit Po Wong</p>
+  <p><em>IEEE Transactions on Power Systems</em> 29(3), 1033–1044 · <a href="https://openalex.org/W2114471530">OpenAlex</a></p></div></div>
+<div class="paper" id="tpwrs-2011-2174387" lang="en">
+  <time datetime="2012">2012</time>
+  <div><h3><a href="https://doi.org/10.1109/tpwrs.2011.2174387">Advanced Control Strategy of DFIG Wind Turbines for Power System Fault Ride Through</a></h3>
+  <p>Lihui Yang, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Jacob Ostergaard, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Kit Po Wong</p>
+  <p><em>IEEE Transactions on Power Systems</em> 27(2), 713–722 · <a href="https://openalex.org/W1991181079">OpenAlex</a></p></div></div>
+<div class="paper" id="tpwrs-2013-2288100" lang="en">
+  <time datetime="2014">2014</time>
+  <div><h3><a href="https://doi.org/10.1109/tpwrs.2013.2288100">Optimal Prediction Intervals of Wind Power Generation</a></h3>
+  <p>Can Wan, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Pierre Pinson, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Kit Po Wong</p>
+  <p><em>IEEE Transactions on Power Systems</em> 29(3), 1166–1174 · <a href="https://openalex.org/W2109762852">OpenAlex</a></p></div></div>
+<div class="paper" id="tec-2010-2091130" lang="en">
+  <time datetime="2011">2011</time>
+  <div><h3><a href="https://doi.org/10.1109/tec.2010.2091130">Oscillatory Stability and Eigenvalue Sensitivity Analysis of A DFIG Wind Turbine System</a></h3>
+  <p>Lihui Yang, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Jacob Østergaard, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Kit Po Wong, Xikui Ma</p>
+  <p><em>IEEE Transactions on Energy Conversion</em> 26(1), 328–339 · <a href="https://openalex.org/W2139397564">OpenAlex</a></p></div></div>
+<div class="paper" id="iet-gtd-2009-0553" lang="en">
+  <time datetime="2010">2010</time>
+  <div><h3><a href="https://doi.org/10.1049/iet-gtd.2009.0553">Optimal controller design of a doubly-fed induction generator wind turbine system for small signal stability enhancement</a></h3>
+  <p>L. Yang, G.Y. Yang, <strong><a data-profile="faculty-xuzhao">Z. Xu</a></strong>, <strong><a data-profile="faculty-zydong">Z.Y. Dong</a></strong>, K.P. Wong, X. Ma</p>
+  <p><em>IET Generation, Transmission &amp; Distribution</em> 4(5), 579–597 · <a href="https://openalex.org/W2064570807">OpenAlex</a></p></div></div>
+<div class="paper" id="tste-2016-2615638" lang="en">
+  <time datetime="2017">2017</time>
+  <div><h3><a href="https://doi.org/10.1109/tste.2016.2615638">Battery ESS Planning for Wind Smoothing via Variable-Interval Reference Modulation and Self-Adaptive SOC Control Strategy</a></h3>
+  <p>Feng Zhang, Ke Meng, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, <strong><a data-profile="faculty-zydong">Zhaoyang Dong</a></strong>, Li Zhang, Can Wan, Jun Liang</p>
+  <p><em>IEEE Transactions on Sustainable Energy</em> 8(2), 695–707 · <a href="https://openalex.org/W2528618252">OpenAlex</a></p></div></div>
+</details>
+<details class="category featured" data-selection="recent" open>
+  <summary><span data-cn="近期发表论文" data-hk="近期發表論文">Recent journal articles</span><small>8</small></summary>
+<div class="paper" id="j-apenergy-2026-129237" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1016/j.apenergy.2026.129237">Physics-guided multimodal ultra-short-term solar irradiance forecasting via predictive sky imaging</a></h3>
+  <p><strong><a data-profile="faculty-yuanliang">Liang Yuan</a></strong>, Caixing Tan, Xiaochao Hou, Yunqi Wang, Hua Han, Yao Sun, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>Applied Energy</em> · <span data-cn="在线发表" data-hk="網上發表">Published online</span></p></div></div>
+<div class="paper" id="tie-2026-3690734" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tie.2026.3690734">PCH Theory-Based Energy Reshaping Control for Transient Stability Enhancement of Grid-Connected Grid-Forming Inverters</a></h3>
+  <p><strong><a data-profile="faculty-yuanliang">Liang Yuan</a></strong>, Mingxin Hu, Mei Su, Zhangjie Liu, Yao Sun, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Industrial Electronics</em> 73(11), 16097–16109</p></div></div>
+<div class="paper" id="j-apenergy-2026-129024" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1016/j.apenergy.2026.129024">Regeneration-aware online SOH estimation framework for liquid metal batteries based on fragmented data</a></h3>
+  <p><strong><a data-profile="faculty-qujiaqi">Jiaqi Qu</a></strong>, Mengzhao Fang, Xiaogang Wu, Qionglin Shi, Kai Jiang, Weigui Zhang, Qiang Sun, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Bin Li</p>
+  <p><em>Applied Energy</em> · <span data-cn="在线发表" data-hk="網上發表">Published online</span></p></div></div>
+<div class="paper" id="tsg-2026-3673095" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tsg.2026.3673095">Static Voltage Stability and DGs Integration Capacity Quantification Method With Extended Power Flow for ADNs With Grid-Forming and Grid-Following DGs</a></h3>
+  <p>Xubin Liu, Jiayao Peng, <strong><a data-profile="faculty-yuanliang">Liang Yuan</a></strong>, Hua Han, Mei Su, Canbing Li, Xinyu Chen, <strong><a data-profile="faculty-zydong">Zhaoyang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Smart Grid</em> 17(5), 4035–4052</p></div></div>
+<div class="paper" id="j-apenergy-2026-128041" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1016/j.apenergy.2026.128041">Energy storage toward high-efficient and safe grid-transportation utilization: State of the art and future directions</a></h3>
+  <p><strong><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a></strong>, Sheng Zhong, Shuqi Xie, Lingzhi Su, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>Applied Energy</em> 417, 128041</p></div></div>
+<div class="paper" id="tte-2026-3665605" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tte.2026.3665605">Physics-Guided Deep Learning for Battery Future Capacity and Remaining Useful Life Predictions</a></h3>
+  <p><strong><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a></strong>, Jiangong Zhu, Weihan Li, Yan Xu, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Transportation Electrification</em> 12(3), 4846–4860</p></div></div>
+<div class="paper" id="j-apenergy-2026-127572" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1016/j.apenergy.2026.127572">Cross-array fault diagnosis of photovoltaic arrays with different configurations based on endpoint-dense gram feature encoding and mixup-enhanced domain adversarial network</a></h3>
+  <p><strong><a data-profile="faculty-qujiaqi">Jiaqi Qu</a></strong>, Pengyuan Ma, Qiang Sun, Xiaogang Wu, Weigui Zhang, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Bin Li</p>
+  <p><em>Applied Energy</em> 410, 127572</p></div></div>
+<div class="paper" id="tie-2025-3608027" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tie.2025.3608027">Revisit Windup Phenomenon in Grid-Forming Inverters With Priority Current Limiter: A Physical Perspective</a></h3>
+  <p>Mingxin Hu, <strong><a data-profile="faculty-yuanliang">Liang Yuan</a></strong>, Mei Su, Shimiao Chen, Yao Sun, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Industrial Electronics</em> 73(2), 3489–3494</p></div></div>
+</details>
+<h2 data-cn="专题参考文献" data-hk="專題參考文獻">Further reading by topic</h2>
+<details class="category">
   <summary><span data-cn="让电网接纳更多风电和光伏发电" data-hk="讓電網接納更多風電和光伏發電">Making Room for Wind and Solar Power</span><small>2</small></summary>
 <div class="paper" id="tii-2025-3641372" lang="en">
   <time datetime="2026">2026</time>
@@ -258,7 +339,8 @@
         <h2><span data-cn="人工智能驱动的" data-hk="人工智能驅動的">AI-Enabled </span><span data-cn="电网监测与状态估计" data-hk="電網監測與狀態估計">Grid Monitoring and State Estimation</span></h2>
 <p data-cn="屋顶光伏发电有时会使电力从住户端反送至电网。接线档案不再准确时，可以从各户功率和电压的变化中，辨识每户由哪台变压器供电。" data-hk="天台光伏系統有時會將電力反送至電網。當接線紀錄不再準確時，可從各戶功率和電壓的變化中，辨識每戶由哪台變壓器供電。">Rooftop solar can reverse the flow of power on a street. When connection records are out of date, patterns in household power and voltage readings help identify which transformer serves each home.</p>
 <p data-cn="配电网中可作为训练标签的电压状态很少。半监督学习将少量有标签的样本与历史量测相结合，借助高斯过程估计各节点的电压及其可能范围。" data-hk="配電網中可作為訓練標籤的電壓狀態十分有限。半監督學習將少量有標籤的樣本與歷史量測結合，藉助高斯過程估計各節點的電壓及其可能範圍。">Verified voltage states are scarce. A semi-supervised learning method combines a few labelled examples with historical measurements. It uses a Gaussian process to estimate a range of plausible voltages at each node.</p>
-<div class="references"><a class="cite" href="#supply">Li et al. · TSG 2025</a><a class="cite" href="#state">Hu &amp; Xu · TSG 2025</a></div>
+<p data-cn="风电出力和负荷不断变化，调度员需要判断电网能否承受下一次扰动。预警越早，留给调度员的处置时间越长，可供判断的观测数据却越少。" data-hk="風電出力與負荷不斷變化，調度員需要判斷電網能否承受下一次擾動。預警愈早，留給調度員的處理時間愈長，可供判斷的觀測數據卻愈少。">As wind output and demand change, operators need to know whether the grid can withstand a disturbance. Issuing an alert earlier leaves more time to act, but less evidence on which to base the warning.</p>
+<div class="references"><a class="cite" href="#tii-2017-2676879">Zhang et al. · TII 2017</a> <a class="cite" href="#tii-2012-2206396">Xu et al. · TII 2012</a> <a class="cite" href="#supply">Li et al. · TSG 2025</a><a class="cite" href="#state">Hu &amp; Xu · TSG 2025</a></div>
       </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/khalid-2023-state-estimation.png" type="button">
@@ -279,7 +361,8 @@
         <h2 data-cn="主动配电网智能控制" data-hk="主動配電網智能控制">Intelligent Control of Active Distribution Networks</h2>
 <p data-cn="开关状态改变后，配电网接线图可能还没更新。仅凭旧图训练的控制器可能作出错误调节。研究人员在强化学习模型中加入其他可能的接线方式，降低拓扑误差对电压控制的影响。" data-hk="開關狀態改變後，配電網接線圖可能尚未更新。僅憑舊圖訓練的控制器可能作出錯誤調節。研究人員在強化學習模型中加入其他可能的接線方式，減低拓撲誤差對電壓控制的影響。">A switch changes position, but the network diagram still shows the old route. A voltage controller trained on that diagram alone can make the wrong adjustment. In reinforcement learning, an extended graph lets the controller consider alternative connections.</p>
 <p data-cn="另一项研究针对三相不平衡的馈线，将工程师的运行经验写成规则。在离线训练中，这些规则会纠正光伏逆变器不安全的无功调节指令。" data-hk="另一項研究針對三相不平衡的饋線，將工程師的運行經驗寫成規則。在離線訓練中，這些規則會糾正光伏逆變器不安全的無功調節指令。">In a separate study on unbalanced feeders, engineers built operating rules into the training process. The rules correct unsafe choices as the controller learns to adjust the reactive power of solar inverters.</p>
-<div class="references"><a class="cite" href="#graph">Hu et al. · TSG 2026</a><a class="cite" href="#guide">Sun et al. · TSG 2024</a></div>
+<p data-cn="在主动配电网中，运行人员的反馈可以引导控制器学习如何调节电压和无功功率。在低惯量电网中，研究人员用引导策略协调多个逆变器并网资源的调频响应。" data-hk="在主動配電網中，運行人員的回饋可以引導控制器學習如何調節電壓與無功功率。在低慣量電網中，研究人員以引導策略協調多個經逆變器併網的資源參與調頻。">Operators can also guide how a controller learns. In active distribution networks, human feedback informs voltage and reactive power control. In low-inertia grids, a guiding policy helps coordinate the frequency response of inverter-connected resources.</p>
+<div class="references"><a class="cite" href="#tste-2025-3581180">Tao et al. · TSTE 2026</a> <a class="cite" href="#tii-2026-3704159">Hu et al. · TII 2026</a> <a class="cite" href="#graph">Hu et al. · TSG 2026</a><a class="cite" href="#guide">Sun et al. · TSG 2024</a></div>
       </div>
       <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/zhang-2020-feeder-voltage.png" type="button">
@@ -302,7 +385,8 @@
         <h2><span data-cn="电网韧性与" data-hk="電網韌性與">Grid Resilience and </span><span data-cn="极端天气分析" data-hk="極端天氣分析">Extreme Weather Analytics</span></h2>
 <p data-cn="强度相近的两场风暴，造成的停电影响可能大不相同。将气象观测与电网当时的运行状态结合起来，能帮助调度人员实时评估电网承受冲击的能力。" data-hk="強度相近的兩場風暴，造成的停電影響可能大不相同。結合氣象觀測與電網當時的運行狀態，有助調度人員即時評估電網承受衝擊的能力。">Two storms of similar intensity can cause very different outages. Combining weather observations with the current operating state of the grid helps operators assess how much disruption the system can withstand.</p>
 <p data-cn="下一处停电可能发生在哪里？在澳大利亚东部的案例中，研究人员结合气象和停电记录，利用大语言模型提供的先验信息，通过贝叶斯分析推断故障可能在地区之间传播的路径。" data-hk="下一處停電可能發生在哪裏？在澳洲東部的案例中，研究人員結合氣象及停電紀錄，利用大型語言模型提供的先驗資訊，透過貝葉斯分析推斷故障可能在地區之間傳播的路徑。">Where might the next outage occur? In eastern Australia, a study combined weather and outage records with prior estimates from a language model. A Bayesian analysis traced the paths along which faults could spread between areas.</p>
-<div class="references"><a class="cite" href="#climate">Hu et al. · TSG 2025</a><a class="cite" href="#chain">Li et al. · TCE 2026</a></div>
+<p data-cn="当大语言模型参与电网决策时，运行人员需要了解建议的依据。相关研究分析模型应用中的安全风险，并探讨如何利用电网变量间的因果关系改进自适应控制。" data-hk="當大型語言模型參與電網決策時，運行人員需要了解建議的依據。相關研究分析模型應用中的安全風險，並探討如何利用電網變量之間的因果關係改進自適應控制。">When a language model informs a grid decision, operators need to know what evidence supports its recommendation. Our research examines security risks in these models and how causal relationships between network variables can inform adaptive control.</p>
+<div class="references"><a class="cite" href="#tsg-2024-3373256">Ruan et al. · TSG 2024</a> <a class="cite" href="#tii-2026-3651250">Yao et al. · TII 2026</a> <a class="cite" href="#climate">Hu et al. · TSG 2025</a><a class="cite" href="#chain">Li et al. · TCE 2026</a></div>
       </div>
       <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/hou-2021-tower-risk.png" type="button">
@@ -342,7 +426,44 @@
     </section>
     <section id="papers" class="papers">
       <h2 data-cn="代表性论文" data-hk="代表性論文">Selected publications</h2>
-<details class="category" open><summary><span data-cn="电网监测与状态估计" data-hk="電網監測與狀態估計">Grid monitoring and state estimation</span><small>3</small></summary>
+<details class="category featured" data-selection="cited" open>
+  <summary><span data-cn="高被引代表作" data-hk="高被引代表作">Highly cited papers</span><small>3</small></summary>
+<div class="paper" id="tii-2017-2676879" lang="en">
+  <time datetime="2017">2017</time>
+  <div><h3><a href="https://doi.org/10.1109/tii.2017.2676879">Intelligent Early Warning of Power System Dynamic Insecurity Risk: Toward Optimal Accuracy-Earliness Tradeoff</a></h3>
+  <p>Yuchen Zhang, Yan Xu, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Kit Po Wong</p>
+  <p><em>IEEE Transactions on Industrial Informatics</em> 13(5), 2544–2554 · <a href="https://openalex.org/W2591981030">OpenAlex</a></p></div></div>
+<div class="paper" id="tsg-2024-3373256" lang="en">
+  <time datetime="2024">2024</time>
+  <div><h3><a href="https://doi.org/10.1109/tsg.2024.3373256">Applying Large Language Models to Power Systems: Potential Security Threats</a></h3>
+  <p>Jiaqi Ruan, Gaoqi Liang, Huan Zhao, Guolong Liu, Xianzhuo Sun, Jing Qiu, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Fushuan Wen, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Smart Grid</em> 15(3), 3333–3336 · <a href="https://openalex.org/W4392543779">OpenAlex</a></p></div></div>
+<div class="paper" id="tii-2012-2206396" lang="en">
+  <time datetime="2012">2012</time>
+  <div><h3><a href="https://doi.org/10.1109/tii.2012.2206396">An Intelligent Dynamic Security Assessment Framework for Power Systems With Wind Power</a></h3>
+  <p>Yan Xu, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Ke Meng, Kit Po Wong</p>
+  <p><em>IEEE Transactions on Industrial Informatics</em> 8(4), 995–1003 · <a href="https://openalex.org/W1995451389">OpenAlex</a></p></div></div>
+</details>
+<details class="category featured" data-selection="recent" open>
+  <summary><span data-cn="近期发表论文" data-hk="近期發表論文">Recent journal articles</span><small>3</small></summary>
+<div class="paper" id="tii-2026-3704159" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tii.2026.3704159">Guide Policy-Enabled Safe Reinforcement Learning for Coordinated Frequency Control in Low-Inertia Grids With Inverter Interface Resources</a></h3>
+  <p><strong><a data-profile="phd26-hujiaxiang">Jiaxiang Hu</a></strong>, Qianwen Xu, <strong><a data-profile="faculty-zydong">Zhaoyang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Industrial Informatics</em> 22(11), 9835–9846</p></div></div>
+<div class="paper" id="tii-2026-3651250" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tii.2026.3651250">Causality-Aware LLM-Enhanced Graph Representation Learning for Adaptive Power System Control</a></h3>
+  <p>Fang Yao, Jizhe Liu, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Jing Qiu, Herbert Ho-Ching Iu, Guo Chen, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Industrial Informatics</em> 22(5), 3681–3692</p></div></div>
+<div class="paper" id="tste-2025-3581180" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tste.2025.3581180">Human-in-the-Loop Reinforcement Learning Method for Volt/Var Control in Active Distribution Network With Safe Operation Mechanism</a></h3>
+  <p><strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Jing Qiu, Shuying Lai, Xianzhuo Sun, Jiaqi Ruan, Jiafeng Lin, Junhua Zhao</p>
+  <p><em>IEEE Transactions on Sustainable Energy</em> 17(1), 498–512</p></div></div>
+</details>
+<h2 data-cn="专题参考文献" data-hk="專題參考文獻">Further reading by topic</h2>
+<details class="category"><summary><span data-cn="电网监测与状态估计" data-hk="電網監測與狀態估計">Grid monitoring and state estimation</span><small>3</small></summary>
 <div class="paper" id="state" lang="en"><time datetime="2025">2025</time><div><h3><a href="https://doi.org/10.1109/TSG.2025.3552958">A Gaussian Process-Regularized Graphical Learning Method for Distribution System State Estimation Using Extremely Scarce State Variable Labels</a></h3><p><strong><a data-profile="phd26-hujiaxiang">Jiaxiang Hu</a></strong>, Qianwen Xu</p><p><em>IEEE Transactions on Smart Grid</em> 16(4), 3359–3376.</p></div></div>
 <div class="paper" id="supply" lang="en"><time datetime="2025">2025</time><div><h3><a href="https://doi.org/10.1109/TSG.2024.3396462">Transformer-Customer Connectivity Relationship Identification for Low-Voltage Distribution System With High Penetration of Household PV Systems</a></h3><p>Liang Li, Jian Zhao, Xiaoyu Wang, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Yinjie Zhu</p><p><em>IEEE Transactions on Smart Grid</em> 16(1), 356–368.</p></div></div>
 <div class="paper" id="sensor" lang="en"><time datetime="2026">2026</time><div><h3><a href="https://doi.org/10.1109/TCE.2026.3680386">Risk-Aware AIoT-Based Fault Detection for Power Line Monitoring in Consumer Energy Systems</a></h3><p><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a>, Sunhua Huang, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, <strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p><p><em>IEEE Transactions on Consumer Electronics</em> 72(2), 4018–4028.</p></div></div>
@@ -385,7 +506,8 @@
 <h2 data-cn="沿城市出行路线规划充电设施" data-hk="沿城市出行路線規劃充電設施">Planning Charging Along Urban Routes</h2>
 <p data-cn="车流量最大的道路未必最需要充电设施。出行规律、剩余电量和驾驶者的路线选择共同决定充电需求出现的时间与地点。时空图模型将这些因素联系起来，为充电调度提供依据。" data-hk="車流量最大的道路未必最需要充電設施。出行規律、剩餘電量及駕駛者的路線選擇共同決定充電需求出現的時間與地點。時空圖模型將這些因素聯繫起來，為充電調度提供依據。">A busy road does not always need the most chargers. Travel patterns, remaining battery charge and drivers’ route choices shape when and where demand appears. A graph model links these patterns across time and space to guide charging schedules.</p>
 <p data-cn="道路动态无线充电会改变驾驶者的路线选择。将充电路段和配电网一并规划，可以同时考虑驾驶者的续航顾虑和周边馈线的供电能力。" data-hk="道路動態無線充電會改變駕駛者的路線選擇。將充電路段及配電網一併規劃，可同時考慮駕駛者對續航里程的顧慮，以及附近饋線的供電能力。">Wireless charging lanes change the routes drivers are willing to take. Planning them together with the electricity network accounts for both range anxiety and the capacity of nearby feeders.</p>
-<div class="references"><a class="cite" href="#tits-2026-3670971">Lai et al. · T-ITS 2026</a> <a class="cite" href="#tsg-2024-3355183">Tao et al. · TSG 2024</a></div>
+<p data-cn="充电需求还会随价格而变化。GPT-EV 利用历史数据预测充电需求，另一项研究则分析驾驶者对快充价格的反应如何改变各站负荷。" data-hk="充電需求亦會隨價格而變化。GPT-EV 利用歷史數據預測充電需求，另一項研究則分析駕駛者對快速充電價格的反應如何改變各站負荷。">Charging demand also responds to price. GPT-EV forecasts demand from charging histories, while a separate pricing model examines how drivers’ responses to fast-charging tariffs change station loads.</p>
+<div class="references"><a class="cite" href="#tsg-2026-3693780">Lai et al. · TSG 2026</a> <a class="cite" href="#tits-2026-3702599">Wang et al. · TITS 2026</a> <a class="cite" href="#tits-2026-3670971">Lai et al. · T-ITS 2026</a> <a class="cite" href="#tsg-2024-3355183">Tao et al. · TSG 2024</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/zhang-2021-charging-sites.png" type="button">
@@ -406,7 +528,8 @@
 <h2 data-cn="协调楼宇制冷与车辆充电" data-hk="協調樓宇製冷與車輛充電">Coordinating Cooling and Vehicle Charging</h2>
 <p data-cn="空调降低功率后，室内仍可保持一段时间的凉爽。楼宇控制器利用这段时间安排车辆充电，并根据室温和车辆的充电需求判断哪些设备能够同时运行。" data-hk="冷氣降低功率後，室內仍可維持一段時間的涼意。樓宇控制器利用這段時間安排車輛充電，並根據室溫及車輛的充電需求判斷哪些設備可同時運行。">A building stays cool for a while after its air conditioning turns down. A controller can use that time to charge a vehicle. It checks room conditions and the car’s charging needs before deciding which loads can run together.</p>
 <p data-cn="在街区尺度，调度人员需要了解建筑群升温和降温的速度。聚合热模型估计建筑群的整体响应，同时保护各用户的室温和用电记录。" data-hk="在社區層面，調度人員需要了解建築群升溫及降溫的速度。聚合熱模型估計建築群的整體響應，同時保障個別用戶的室溫及用電紀錄。">Across a district, operators need to know how quickly buildings warm up or cool down. An aggregate thermal model estimates that response while protecting individual occupants’ temperature and power records.</p>
-<div class="references"><a class="cite" href="#tsg-2024-3386896">Saberi et al. · TSG 2024</a> <a class="cite" href="#tsg-2024-3420743">Hou et al. · TSG 2024</a></div>
+<p data-cn="对于安装了屋顶光伏的家庭，先根据发电量和用电量预测制定次日计划。实时读数更新后，模型预测控制再调整设备运行时间，使家庭净负荷尽量贴近日前计划。" data-hk="裝設天台光伏系統的住戶可根據發電量和用電量預測制訂翌日計劃。即時讀數更新後，模型預測控制再調整設備運行時間，讓住戶的淨負荷盡量貼近日前計劃。">In a home with rooftop solar, tomorrow’s plan starts with forecasts of generation and demand. As new readings arrive, model predictive control adjusts the schedule to keep net demand close to the day-ahead plan.</p>
+<div class="references"><a class="cite" href="#tii-2018-2871159">Luo et al. · TII 2019</a> <a class="cite" href="#tsg-2024-3386896">Saberi et al. · TSG 2024</a> <a class="cite" href="#tsg-2024-3420743">Hou et al. · TSG 2024</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/lyu-2021-building-loads.png" type="button">
@@ -452,7 +575,8 @@
 <h2 data-cn="建筑群如何共享储能" data-hk="建築群如何共享儲能">Sharing Storage Across Buildings</h2>
 <p data-cn="办公楼和住宅的用电高峰往往不在同一时段。各楼宇可以按需租用共享电池，无须分别购置整套设备。租金取决于预留的容量与使用时长。" data-hk="辦公樓和住宅的用電高峰往往不在同一時段。各樓宇可按需租用共享電池，毋須分別購置整套設備。租金取決於預留的容量與使用時間。">Offices and homes often reach peak demand at different hours. Instead of buying separate batteries, buildings can rent space in a shared battery. The price depends on how much capacity each building reserves and for how long.</p>
 <p data-cn="相邻楼宇还可以提前一天约定如何分享余电。即使部分通信链路中断，分布式调度仍能协调各方的交易计划。" data-hk="相鄰樓宇亦可提前一天約定如何分享餘電。即使部分通訊連接中斷，分佈式調度仍能協調各方的交易計劃。">Buildings can also agree a day ahead to share surplus electricity directly. Distributed scheduling lets neighbours coordinate their commitments even when some communication links fail.</p>
-<div class="references"><a class="cite" href="#j-est-2026-122957">Wang et al. · J. Energy Storage 2026</a> <a class="cite" href="#j-apenergy-2024-124223">Ding et al. · Appl. Energy 2024</a></div>
+<p data-cn="移动充电设备可将储存的电能送到繁忙的站点。调度这些设备时，需要考虑对馈线电压的影响，以及电池老化后可用容量的变化。" data-hk="流動充電設備可將儲存的電能送到繁忙的站點。調度這些設備時，需要考慮對饋線電壓的影響，以及電池老化後可用容量的變化。">Mobile charging units can bring stored energy to a busy site. Their schedules also affect feeder voltages, and the capacity each unit can deliver changes as its battery ages.</p>
+<div class="references"><a class="cite" href="#tte-2026-3696508">Wang et al. · TTE 2026</a> <a class="cite" href="#tste-2025-3583046">Zhang et al. · TSTE 2026</a> <a class="cite" href="#j-est-2026-122957">Wang et al. · J. Energy Storage 2026</a> <a class="cite" href="#j-apenergy-2024-124223">Ding et al. · Appl. Energy 2024</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/wang-2023-capacity-rental.png" type="button">
@@ -469,13 +593,55 @@
 </section>
 <section id="papers" class="papers">
 <h2 data-cn="代表性论文" data-hk="代表性論文">Selected publications</h2>
-<details class="category" open>
-  <summary><span data-cn="沿城市出行路线规划充电设施" data-hk="沿城市出行路線規劃充電設施">Planning Charging Along Urban Routes</span><small>2</small></summary>
+<details class="category featured" data-selection="cited" open>
+  <summary><span data-cn="高被引代表作" data-hk="高被引代表作">Highly cited papers</span><small>1</small></summary>
+<div class="paper" id="tii-2018-2871159" lang="en">
+  <time datetime="2019">2019</time>
+  <div><h3><a href="https://doi.org/10.1109/tii.2018.2871159">A Multistage Home Energy Management System With Residential Photovoltaic Penetration</a></h3>
+  <p>Fengji Luo, Gianluca Ranzi, Can Wan, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Industrial Informatics</em> 15(1), 116–126 · <a href="https://openalex.org/W2890631709">OpenAlex</a></p></div></div>
+</details>
+<details class="category featured" data-selection="recent" open>
+  <summary><span data-cn="近期发表论文" data-hk="近期發表論文">Recent journal articles</span><small>7</small></summary>
+<div class="paper" id="tsg-2026-3693780" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tsg.2026.3693780">Agent-Based Pricing Strategy for Fast-Charging Stations Considering Price Responsiveness of Electric Vehicles at Large Scales</a></h3>
+  <p>Shuying Lai, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Guibin Wang, Xian Zhang, Jing Qiu</p>
+  <p><em>IEEE Transactions on Smart Grid</em> 17(6), 6103–6115</p></div></div>
+<div class="paper" id="tte-2026-3751026" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tte.2026.3751026">Decision-Aware Load Forecasting and State Estimation for EV-Integrated Transportation–Power Systems Using Physics-Informed Graph Networks</a></h3>
+  <p>Shuying Lai, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Shaohua Yang, Hongjun Gao, <strong><a data-profile="faculty-chjiang">Chaoqiang Jiang</a></strong></p>
+  <p><em>IEEE Transactions on Transportation Electrification</em> · <span data-cn="在线发表" data-hk="網上發表">Published online</span></p></div></div>
+<div class="paper" id="tte-2026-3696508" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tte.2026.3696508">BatteryGPT: A Generative Pre-Training Method for Battery State-of-Health and Remaining Useful Life Estimations</a></h3>
+  <p><strong><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a></strong>, Ling Fu, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, Shuyin Lai, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Transportation Electrification</em> 12(5), 8273–8287</p></div></div>
+<div class="paper" id="tte-2026-3740025" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tte.2026.3740025">Non-iterative Framework for Coordinated Operation of Integrated Trans-Regional BSCS and Multi-PDNs Based on Equivalent Projection</a></h3>
+  <p>Yumian Lin, Houbo Xiong, Mohammad Shahidehpour, <strong><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Chuangxin Guo</p>
+  <p><em>IEEE Transactions on Transportation Electrification</em> · <span data-cn="在线发表" data-hk="網上發表">Published online</span></p></div></div>
+<div class="paper" id="tits-2026-3702599" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tits.2026.3702599">GPT-EV: Generative Pre-Training for Charging Demand Prediction of Electric Vehicle</a></h3>
+  <p><strong><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a></strong>, Sheng Zhong, Shuqi Xie, Houbo Xiong, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong></p>
+  <p><em>IEEE Transactions on Intelligent Transportation Systems</em> 27(9), 11400–11414</p></div></div>
 <div class="paper" id="tits-2026-3670971" lang="en">
   <time datetime="2026">2026</time>
-  <div><h3><a href="https://doi.org/10.1109/TITS.2026.3670971">Spatio-Temporal Graph-Based Grid Integration of Large-Scale Electric Vehicle With Heterogeneous Charging Flexibility Aggregation</a></h3>
-  <p>Shuying Lai, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Jing Qiu, <a data-profile="postdoc-tianjing-wang">Tianjing Wang</a>, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, Xianzhuo Sun, Junhua Zhao</p>
-  <p><em>IEEE Transactions on Intelligent Transportation Systems</em> 27(7), 7961–7973.</p></div></div>
+  <div><h3><a href="https://doi.org/10.1109/tits.2026.3670971">Spatio-Temporal Graph-Based Grid Integration of Large-Scale Electric Vehicle With Heterogeneous Charging Flexibility Aggregation</a></h3>
+  <p>Shuying Lai, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Jing Qiu, <strong><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a></strong>, <strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, Xianzhuo Sun, Junhua Zhao</p>
+  <p><em>IEEE Transactions on Intelligent Transportation Systems</em> 27(7), 7961–7973</p></div></div>
+<div class="paper" id="tste-2025-3583046" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tste.2025.3583046">Multi-Timescale Operational Optimization for Mobile Charging Solutions Considering Voltage Regulation Support for ADN: A Two-Stage Coordination Approach</a></h3>
+  <p><strong><a data-profile="postdoc-zhijun-zhang">Zhijun Zhang</a></strong>, <strong><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Christine Yip, Fengji Luo, Shuying Lai, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong></p>
+  <p><em>IEEE Transactions on Sustainable Energy</em> 17(1), 393–406</p></div></div>
+</details>
+<h2 data-cn="专题参考文献" data-hk="專題參考文獻">Further reading by topic</h2>
+<details class="category">
+  <summary><span data-cn="沿城市出行路线规划充电设施" data-hk="沿城市出行路線規劃充電設施">Planning Charging Along Urban Routes</span><small>1</small></summary>
 <div class="paper" id="tsg-2024-3355183" lang="en">
   <time datetime="2024">2024</time>
   <div><h3><a href="https://doi.org/10.1109/TSG.2024.3355183">Coordinated Planning of Dynamic Wireless Charging Systems and Electricity Networks Considering Range Anxiety of Electric Vehicles</a></h3>
@@ -542,7 +708,8 @@
 <h2 data-cn="开关断开后的潮流计算" data-hk="開關斷開後的潮流計算">Power Flow After a Switch Opens</h2>
 <p data-cn="一个开关断开，就会改变电力传输路径。基于原有接线训练的模型可能给出错误结果。两阶段学习方法利用潮流方程提供的物理约束，只需少量新样本就能适应接线变化。" data-hk="一個開關斷開，便會改變電力傳輸路徑。根據原有接線訓練的模型可能給出錯誤結果。兩階段學習方法利用潮流方程提供的物理約束，只需少量新樣本便能適應接線變化。">Opening a single switch changes the paths that power can take. A model trained on yesterday’s network may then give misleading results. A two-stage learning method uses power flow equations to adapt to the new connections with limited new data.</p>
 <p data-cn="如果需要采取控制措施，应该从哪个节点入手？研究人员在模型中对不同节点施加干预，估计各节点对扰动后暂态稳定裕度的影响。" data-hk="若要採取控制措施，應從哪個節點入手？研究人員在模型中對不同節點施加干預，估計各節點對擾動後暫態穩定裕度的影響。">A related question is where to intervene. By changing one bus at a time in a model, researchers estimate how strongly each location affects the stability margin after a disturbance.</p>
-<div class="references"><a class="cite" href="#tsg-2026-3719122">Duan et al. · TSG 2026</a> <a class="cite" href="#tii-2026-3651250">Yao et al. · TII 2026</a></div>
+<p data-cn="快速控制需要反复预测系统的下一时刻状态。Koopman 方法选取一组观测函数，在这些函数构成的空间中，用线性模型近似描述非线性系统的演化。" data-hk="快速控制需要反覆預測系統下一刻的狀態。Koopman 方法選取一組觀測函數，在這些函數構成的空間中，以線性模型近似描述非線性系統的演化。">Fast control also requires a model that can predict the next state repeatedly. Koopman methods express nonlinear dynamics through a set of observables whose evolution can be approximated by a linear model.</p>
+<div class="references"><a class="cite" href="#j-rser-2026-117061">Xu et al. · RSER 2026</a> <a class="cite" href="#tsg-2026-3719122">Duan et al. · TSG 2026</a> <a class="cite" href="#tii-2026-3651250">Yao et al. · TII 2026</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/ren-2026-illinois-grid.png" type="button">
@@ -563,7 +730,8 @@
 <h2 data-cn="哪些预测误差会影响调度？" data-hk="哪些預測誤差會影響調度？">Which Forecast Errors Matter?</h2>
 <p data-cn="同样的充电需求预测误差，在馈线接近容量上限时可能代价更高。研究人员联合建模道路与电网，预测充电需求、估计节点电压，并在训练时考虑依据预测作出调度决策的实际成本。" data-hk="同樣的充電需求預測誤差，在饋線接近容量上限時可能代價更高。研究人員聯合建立道路及電網模型，預測充電需求、估計節點電壓，並在訓練時考慮根據預測作出調度決策的運行成本。">An error in charging demand matters more when the local feeder is near its limit. A joint model of roads and power lines predicts demand and estimates voltage. Training takes account of the operating cost of decisions made with those estimates.</p>
 <p data-cn="极端电价出现次数少，却可能改变电池的放电时机。另一项研究用生成的电价情景补充稀少的尖峰样本，评估不同价格下的储能调度策略。" data-hk="極端電價出現次數少，卻可能改變電池的放電時機。另一項研究利用生成的電價情景補充稀少的尖峰樣本，評估不同價格下的儲能調度策略。">Electricity price spikes are rare, but they can change when a battery should discharge. A separate study uses synthetic price scenarios to supplement sparse examples and tests storage schedules across a range of possible prices.</p>
-<div class="references"><a class="cite" href="#tte-2026-3751026">Lai et al. · TTE 2026</a> <a class="cite" href="#smc58881-2025-11342789">Mao et al. · SMC 2025</a></div>
+<p data-cn="电价预测可以给出一组可能的价格区间。将区间宽度与实际电价落入区间的频率结合起来，调度人员就能判断预测还留下多少不确定性。" data-hk="電價預測可以給出一組可能的價格區間。將區間寬度與實際電價落入區間的頻率結合起來，調度人員便能判斷預測還留下多少不確定性。">An electricity price forecast can describe a range of outcomes. Comparing the width of that range with how often it contains the realised price tells operators how much uncertainty the forecast leaves unresolved.</p>
+<div class="references"><a class="cite" href="#tsg-2013-2274465">Wan et al. · TSG 2014</a> <a class="cite" href="#tpwrs-2008-919309">Zhao et al. · TPWRS 2008</a> <a class="cite" href="#tte-2026-3751026">Lai et al. · TTE 2026</a> <a class="cite" href="#smc58881-2025-11342789">Mao et al. · SMC 2025</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/li-2024-ev-schedules.png" type="button">
@@ -586,7 +754,8 @@
 <h2 data-cn="从运行调度到电网扩建" data-hk="從運行調度到電網擴建">From Dispatch to Network Expansion</h2>
 <p data-cn="配电网向输电网提供调节能力时，调度员需要知道三个量：能调多少、调得多快、能持续多久？连续时间调度模型同时描述这三项特征，并考虑供需的不确定性。" data-hk="配電網向輸電網提供調節能力時，調度員需要掌握三個量：能調多少、調得多快、能持續多久？連續時間調度模型同時描述這三項特徵，並考慮供需的不確定性。">A distribution network may offer extra power to the transmission grid. The operator needs three answers: how much, how quickly and for how long? A continuous-time scheduling model captures all three while allowing for uncertain supply and demand.</p>
 <p data-cn="长期规划则要在新建充电站、扩充现有站点和加固供电线路之间作出选择。多阶段规划允许决策者在每一轮投资时，根据新获得的信息调整方案。" data-hk="長期規劃則要在興建充電站、擴充現有站點及加固供電線路之間作出選擇。多階段規劃讓決策者在每輪投資時，根據新取得的資訊調整方案。">Over longer horizons, planners face a different choice. They can build a new charging site, expand an existing one or strengthen a power line. Multistage planning revisits these investments as new information becomes available.</p>
-<div class="references"><a class="cite" href="#tpwrs-2026-3728446">Guo et al. · TPWRS 2026</a> <a class="cite" href="#tte-2025-3596594">Xiong et al. · TTE 2025</a></div>
+<p data-cn="交通与电网状态同时变化时，调度决策只能依据当时已知的信息。动态规划把这一约束落实到各个阶段，避免用后来才知道的车流量安排当前的用电。" data-hk="交通與電網狀態同時變化時，調度決策只能依據當時已知的資訊。動態規劃將這項約束落實到各個階段，避免用其後才知道的車流量安排當前用電。">When traffic and grid conditions evolve together, a dispatch decision can use only the information available at that moment. Dynamic programming enforces this constraint across successive stages.</p>
+<div class="references"><a class="cite" href="#tpwrs-2019-2917632">Jia et al. · TPWRS 2019</a> <a class="cite" href="#tsg-2026-3687884">Xiong et al. · TSG 2026</a> <a class="cite" href="#tpwrs-2026-3728446">Guo et al. · TPWRS 2026</a> <a class="cite" href="#tte-2025-3596594">Xiong et al. · TTE 2025</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/zheng-2025-reserves.png" type="button">
@@ -609,7 +778,8 @@
 <h2 data-cn="产消者如何参与电力市场" data-hk="產消者如何參與電力市場">Bidding With Flexible Demand</h2>
 <p data-cn="虚拟电厂可以租用停放车辆的闲置电池容量。明天应向市场申报多少？鲁棒竞价模型既考虑车主愿意接受的价格，也考虑车辆提前离开导致的履约风险。" data-hk="虛擬電廠可租用停泊車輛的閒置電池容量。明天應向市場申報多少？穩健競價模型既考慮車主願意接受的價格，亦考慮車輛提早離開帶來的履約風險。">A virtual power plant can rent unused battery capacity from parked vehicles. How much should it offer in tomorrow’s market? A robust bidding model accounts for both the price drivers will accept and the possibility that they leave early.</p>
 <p data-cn="在本地市场，居民既可购电也可售电。相关研究考察配电网运营者如何根据交易情况调整价格，以及相邻微电网如何在考虑碳交易成本的同时协调电力与热能交换。" data-hk="在本地市場，居民既可購電亦可售電。相關研究探討配電網營運者如何根據交易情況調整價格，以及相鄰微電網如何在考慮碳交易成本的同時協調電力及熱能交換。">Local markets also let households buy and sell directly. Research examines how a network operator sets prices in response to those trades, and how neighbouring microgrids coordinate electricity and heat exchanges when carbon carries a cost.</p>
-<div class="references"><a class="cite" href="#tsg-2026-3725044">Huang et al. · TSG 2026</a> <a class="cite" href="#tpwrs-2023-3266388">Zhang et al. · TPWRS 2024</a> <a class="cite" href="#icpies69888-2026-11650788">Zheng et al. · ICPIES 2026</a></div>
+<p data-cn="在社区内，软件代理可以代表买卖双方组成联盟、协商交易，并在区块链上记录成交结果。虚拟电厂参与现货市场时，还需考虑此前签订的年度和月度合约。" data-hk="在社區內，軟件代理可代表買賣雙方組成聯盟、協商交易，並在區塊鏈上記錄成交結果。虛擬電廠參與現貨市場時，亦需考慮早前簽訂的年度和月度合約。">At neighbourhood scale, software agents can group buyers and sellers to negotiate trades recorded on a blockchain. At market scale, a virtual power plant must carry its earlier contract commitments into the spot market.</p>
+<div class="references"><a class="cite" href="#tpwrs-2018-2876612">Luo et al. · TPWRS 2019</a> <a class="cite" href="#j-apenergy-2026-128658">Li et al. · Appl. Energy 2026</a> <a class="cite" href="#tsg-2026-3725044">Huang et al. · TSG 2026</a> <a class="cite" href="#tpwrs-2023-3266388">Zhang et al. · TPWRS 2024</a> <a class="cite" href="#icpies69888-2026-11650788">Zheng et al. · ICPIES 2026</a></div>
 </div>
 <figure>
   <button aria-haspopup="dialog" class="photo" data-src="../assets/research/papers/liang-2025-prosumer-bids.png" type="button">
@@ -626,7 +796,69 @@
 </section>
 <section id="papers" class="papers">
 <h2 data-cn="代表性论文" data-hk="代表性論文">Selected publications</h2>
-<details class="category" open>
+<details class="category featured" data-selection="cited" open>
+  <summary><span data-cn="高被引代表作" data-hk="高被引代表作">Highly cited papers</span><small>5</small></summary>
+<div class="paper" id="tpwrs-2018-2876612" lang="en">
+  <time datetime="2019">2019</time>
+  <div><h3><a href="https://doi.org/10.1109/tpwrs.2018.2876612">A Distributed Electricity Trading System in Active Distribution Networks Based on Multi-Agent Coalition and Blockchain</a></h3>
+  <p>Fengji Luo, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Gaoqi Liang, Junichi Murata, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong></p>
+  <p><em>IEEE Transactions on Power Systems</em> 34(5), 4097–4108 · <a href="https://openalex.org/W2897451807">OpenAlex</a></p></div></div>
+<div class="paper" id="tsg-2013-2274465" lang="en">
+  <time datetime="2014">2014</time>
+  <div><h3><a href="https://doi.org/10.1109/tsg.2013.2274465">A Hybrid Approach for Probabilistic Forecasting of Electricity Price</a></h3>
+  <p>Can Wan, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Yelei Wang, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Kit Po Wong</p>
+  <p><em>IEEE Transactions on Smart Grid</em> 5(1), 463–470 · <a href="https://openalex.org/W2054458966">OpenAlex</a></p></div></div>
+<div class="paper" id="tii-2012-2210431" lang="en">
+  <time datetime="2012">2012</time>
+  <div><h3><a href="https://doi.org/10.1109/tii.2012.2210431">Quantum-Inspired Particle Swarm Optimization for Power System Operations Considering Wind Power Uncertainty and Carbon Tax in Australia</a></h3>
+  <p>Fang Yao, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Ke Meng, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Herbert Ho-Ching Iu, Kit Po Wong</p>
+  <p><em>IEEE Transactions on Industrial Informatics</em> 8(4), 880–888 · <a href="https://openalex.org/W1990180296">OpenAlex</a></p></div></div>
+<div class="paper" id="tpwrs-2008-919309" lang="en">
+  <time datetime="2008">2008</time>
+  <div><h3><a href="https://doi.org/10.1109/tpwrs.2008.919309">A Statistical Approach for Interval Forecasting of the Electricity Price</a></h3>
+  <p>Jun Hua Zhao, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Kit Po Wong</p>
+  <p><em>IEEE Transactions on Power Systems</em> 23(2), 267–276 · <a href="https://openalex.org/W2108647521">OpenAlex</a></p></div></div>
+<div class="paper" id="tpwrs-2019-2917632" lang="en">
+  <time datetime="2019">2019</time>
+  <div><h3><a href="https://doi.org/10.1109/tpwrs.2019.2917632">Cooperation-Based Distributed Economic MPC for Economic Load Dispatch and Load Frequency Control of Interconnected Power Systems</a></h3>
+  <p><strong><a data-profile="postdoc-yubin-jia">Yubin Jia</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Changyin Sun, Ke Meng</p>
+  <p><em>IEEE Transactions on Power Systems</em> 34(5), 3964–3966 · <a href="https://openalex.org/W2945203628">OpenAlex</a></p></div></div>
+</details>
+<details class="category featured" data-selection="recent" open>
+  <summary><span data-cn="近期发表论文" data-hk="近期發表論文">Recent journal articles</span><small>6</small></summary>
+<div class="paper" id="j-apenergy-2026-128658" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1016/j.apenergy.2026.128658">Two-stage coordinated robust electricity trading for virtual power plants across the annual-to-spot trading cycle under asynchronous wholesale-retail interaction</a></h3>
+  <p>Xiaohong Li, Hongjun Gao, Yida Yang, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="faculty-zydong">Zhaoyang Dong</a></strong></p>
+  <p><em>Applied Energy</em> 426, 128658</p></div></div>
+<div class="paper" id="tsg-2026-3687884" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tsg.2026.3687884">Dynamic Programming-Based Non-Anticipative Approach for Multi-Stage Coordinated Optimal Dispatch of Electricity and Transportation Nexus</a></h3>
+  <p>Houbo Xiong, Mohammad Shahidehpour, Jianfeng Wen, Ke Zhang, <strong><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Chuangxin Guo</p>
+  <p><em>IEEE Transactions on Smart Grid</em> 17(5), 4482–4499</p></div></div>
+<div class="paper" id="j-rser-2026-117061" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1016/j.rser.2026.117061">Developing koopmanism in power and energy systems: Theory, applications, and prospects</a></h3>
+  <p>Yijun Xu, Qinling Wang, Lamine Mili, Mert Korkali, Wei Gu, Shuai Lu, <strong><a data-profile="postdoc-yubin-jia">Yubin Jia</a></strong>, Kai Liu, <strong><a data-profile="faculty-zydong">Zhaoyang Dong</a></strong>, Innocent Kamwa</p>
+  <p><em>Renewable and Sustainable Energy Reviews</em> 237, 117061</p></div></div>
+<div class="paper" id="tpwrs-2026-3728446" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tpwrs.2026.3728446">Stochastic-Robust Continuous-Time Scheduling for Coordinated Transmission and Distribution Systems With Spatiotemporal Flexibility</a></h3>
+  <p>Minghao Guo, Hongjun Gao, Yida Yang, Renjun Wang, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Longbo Luo, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Junyong Liu</p>
+  <p><em>IEEE Transactions on Power Systems</em> · <span data-cn="在线发表" data-hk="網上發表">Published online</span></p></div></div>
+<div class="paper" id="tsg-2026-3725044" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tsg.2026.3725044">Virtual Power Plants Bidding Strategy Using Shared Idle Capacity of Electric Vehicles Considering Participation Willingness and Default Risk</a></h3>
+  <p><strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, <strong><a data-profile="postdoc-tianjing-wang">Tianjing Wang</a></strong>, Shuying Lai, Yan Li, Hongjun Gao, Jing Qiu, Junhua Zhao</p>
+  <p><em>IEEE Transactions on Smart Grid</em> · <span data-cn="在线发表" data-hk="網上發表">Published online</span></p></div></div>
+<div class="paper" id="tii-2026-3653787" lang="en">
+  <time datetime="2026">2026</time>
+  <div><h3><a href="https://doi.org/10.1109/tii.2026.3653787">Toward Climate-Adaptive Low-Carbon Power System Planning: A Multistage Stochastic Framework Considering Climate Uncertainties</a></h3>
+  <p>Chenjia Gu, Jiaqi Ruan, Yiwei Qiu, Tianlei Zang, Shi Chen, <strong><a data-profile="faculty-xuzhao">Zhao Xu</a></strong>, Fushuan Wen, Pei Zhang, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Peng Wang</p>
+  <p><em>IEEE Transactions on Industrial Informatics</em> 22(5), 3938–3949</p></div></div>
+</details>
+<h2 data-cn="专题参考文献" data-hk="專題參考文獻">Further reading by topic</h2>
+<details class="category">
   <summary><span data-cn="开关断开后的潮流计算" data-hk="開關斷開後的潮流計算">Power Flow After a Switch Opens</span><small>2</small></summary>
 <div class="paper" id="tsg-2026-3719122" lang="en">
   <time datetime="2026">2026</time>
@@ -653,12 +885,7 @@
   <p><em>2025 IEEE International Conference on Systems, Man, and Cybernetics (SMC)</em>, pp. 7762–7767.</p></div></div>
 </details>
 <details class="category">
-  <summary><span data-cn="从运行调度到电网扩建" data-hk="從運行調度到電網擴建">From Dispatch to Network Expansion</span><small>2</small></summary>
-<div class="paper" id="tpwrs-2026-3728446" lang="en">
-  <time datetime="2026">2026</time>
-  <div><h3><a href="https://doi.org/10.1109/TPWRS.2026.3728446">Stochastic-Robust Continuous-Time Scheduling for Coordinated Transmission and Distribution Systems With Spatiotemporal Flexibility</a></h3>
-  <p>Minghao Guo, Hongjun Gao, Yida Yang, Renjun Wang, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, Longbo Luo, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, Junyong Liu</p>
-  <p><em>IEEE Transactions on Power Systems</em> · Online publication.</p></div></div>
+  <summary><span data-cn="从运行调度到电网扩建" data-hk="從運行調度到電網擴建">From Dispatch to Network Expansion</span><small>1</small></summary>
 <div class="paper" id="tte-2025-3596594" lang="en">
   <time datetime="2025">2025</time>
   <div><h3><a href="https://doi.org/10.1109/TTE.2025.3596594">Enhancing the Resilience of Coupled Power Distribution and Transportation Networks Using Multiperiod Robust Dynamic Planning</a></h3>
@@ -666,12 +893,7 @@
   <p><em>IEEE Transactions on Transportation Electrification</em> 11(6), 13029–13043.</p></div></div>
 </details>
 <details class="category">
-  <summary><span data-cn="产消者如何参与电力市场" data-hk="產消者如何參與電力市場">Bidding With Flexible Demand</span><small>3</small></summary>
-<div class="paper" id="tsg-2026-3725044" lang="en">
-  <time datetime="2026">2026</time>
-  <div><h3><a href="https://doi.org/10.1109/TSG.2026.3725044">Virtual Power Plants Bidding Strategy Using Shared Idle Capacity of Electric Vehicles Considering Participation Willingness and Default Risk</a></h3>
-  <p><strong><a data-profile="phd25-huangzuliang">Zuliang Huang</a></strong>, <strong><a data-profile="faculty-zydong">Zhao Yang Dong</a></strong>, <strong><a data-profile="faculty-yuechtao">Yuechuan Tao</a></strong>, <strong><a data-profile="ra24-zhengzuqing">Zuqing Zheng</a></strong>, <a data-profile="postdoc-tianjing-wang">Tianjing Wang</a>, Shuying Lai, Yan Li, Hongjun Gao, Jing Qiu, Junhua Zhao</p>
-  <p><em>IEEE Transactions on Smart Grid</em> · Online publication.</p></div></div>
+  <summary><span data-cn="产消者如何参与电力市场" data-hk="產消者如何參與電力市場">Bidding With Flexible Demand</span><small>2</small></summary>
 <div class="paper" id="tpwrs-2023-3266388" lang="en">
   <time datetime="2024">2024</time>
   <div><h3><a href="https://doi.org/10.1109/TPWRS.2023.3266388">Expanding the Role of DSOs in Establishing Flexible Local Markets: A Brokerage Perspective</a></h3>
