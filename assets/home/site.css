@@ -321,16 +321,16 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
 .person.pending .bio{padding-top:0}
 #director{background:var(--paper);padding:clamp(23px,3.2vw,48px);scroll-margin-top:20px}
 #director .ruled{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-#director .members,#lab-manager .members{display:block}
-#director .person,#lab-manager .person{display:grid;grid-template-columns:min(245px,27%) auto;gap:clamp(32px,4vw,78px);align-items:center}
-#director .bio,#lab-manager .bio{padding:0}
-#director h3,#lab-manager h3{font-size:clamp(1.5rem,2.2vw,2.1rem)}
+:is(#director,#lab-manager,#research-finance-assistant) .members{display:block}
+:is(#director,#lab-manager,#research-finance-assistant) .person{display:grid;grid-template-columns:min(245px,27%) auto;gap:clamp(32px,4vw,78px);align-items:center}
+:is(#director,#lab-manager,#research-finance-assistant) .bio{padding:0}
+:is(#director,#lab-manager,#research-finance-assistant) h3{font-size:clamp(1.5rem,2.2vw,2.1rem)}
 #director .director-label{display:block;font-size:.9rem;color:var(--primary);font-weight:600;text-transform:uppercase;letter-spacing:.12em;margin-bottom:13px}
-#director p,#lab-manager p{font-size:1.08rem}
-#director .addresses,#lab-manager .addresses{padding-top:18px}
+:is(#director,#lab-manager,#research-finance-assistant) p{font-size:1.08rem}
+:is(#director,#lab-manager,#research-finance-assistant) .addresses{padding-top:18px}
 @media(max-width:1080px){.members{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:830px){.members{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 25px}.ruled h2{min-width:0;overflow-wrap:anywhere}}
-@media(max-width:670px){.team-heading{display:block;padding:30px 0}.pick{margin-top:20px}.pick select{width:100%}.group{padding-top:16px}.group .ruled{flex-wrap:wrap;justify-content:space-between;gap:12px}.group .ruled:after{display:none}.group h2{font-size:1.47rem;max-width:100%}.members{grid-template-columns:1fr}.members .person:not(.pending),#lab-manager .person{display:grid;grid-template-columns:min(31%,150px) 1fr;gap:18px;align-items:start}.bio{padding:0}.bio h3{margin-bottom:7px}.bio p{line-height:1.52;margin-bottom:5px}.addresses{padding-top:5px}.directory #director .person{display:flex;align-items:flex-start;gap:18px}.directory #director .photo{width:55%;max-width:190px}.directory #director .bio h3{font-size:1.4rem}.directory #lab-manager h3{font-size:1.2rem}#director .addresses,#lab-manager .addresses{padding-top:11px}#director p,#lab-manager p{font-size:1rem}.group+.group{margin-top:24px}}
+@media(max-width:670px){.team-heading{display:block;padding:30px 0}.pick{margin-top:20px}.pick select{width:100%}.group{padding-top:16px}.group .ruled{flex-wrap:wrap;justify-content:space-between;gap:12px}.group .ruled:after{display:none}.group h2{font-size:1.47rem;max-width:100%}.members{grid-template-columns:1fr}.members .person:not(.pending),:is(#lab-manager,#research-finance-assistant) .person{display:grid;grid-template-columns:min(31%,150px) 1fr;gap:18px;align-items:start}.bio{padding:0}.bio h3{margin-bottom:7px}.bio p{line-height:1.52;margin-bottom:5px}.addresses{padding-top:5px}.directory #director .person{display:flex;align-items:flex-start;gap:18px}.directory #director .photo{width:55%;max-width:190px}.directory #director .bio h3{font-size:1.4rem}.directory :is(#lab-manager,#research-finance-assistant) h3{font-size:1.2rem}:is(#director,#lab-manager,#research-finance-assistant) .addresses{padding-top:11px}:is(#director,#lab-manager,#research-finance-assistant) p{font-size:1rem}.group+.group{margin-top:24px}}
 .person .photo{z-index:1}
 @media(max-width:420px){.directory .bio{min-width:0}.person p{overflow-wrap:anywhere}}
 /* Illustrative daily power profiles, not telemetry. */

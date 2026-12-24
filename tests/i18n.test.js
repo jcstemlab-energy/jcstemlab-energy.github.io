@@ -47,7 +47,7 @@ test('cohorts, qualifications, date ranges and profile titles switch in both Chi
 test('confirmed member names switch in Chinese and pending names stay in English', () => {
     const { translate } = createTranslator(content);
     const members = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members));
-    assert.equal(members.length, 45);
+    assert.equal(members.length, 46);
     const pendingNames = new Set([
         'postdoc-yuk-sum-wong', 'postdoc-qianlin-zhao', 'postdoc-boxin-liu', 'postdoc-zhongjie-mi',
         'mphil-wanghaozhe', 'phd25-zhaoyue', 'phd25-wangjialiang'
@@ -91,6 +91,33 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
     ]) {
         assert.equal(translate(english, 'zh-Hans'), simplified);
         assert.equal(translate(english, 'zh-Hant'), traditional);
+    }
+});
+
+test('Xiaojing Zeng has a translated finance section between visitors and former postdocs', () => {
+    const { translate, registerProfiles } = createTranslator(content);
+    registerProfiles(team);
+    const groups = team.categories.flatMap(category => category.subcategories);
+    const index = groups.findIndex(group => group.name === 'Research Finance Assistant');
+    assert.deepEqual(groups.slice(index - 1, index + 2).map(group => group.name),
+        ['Visitors', 'Research Finance Assistant', 'Former Postdoctoral Researchers']);
+    const group = groups[index];
+    assert.equal(group.members.length, 1);
+    const [zeng] = group.members;
+    assert.equal(zeng.id, 'finance-xiaojing-zeng');
+    assert.equal(groups.flatMap(g => g.members).filter(m => m.id === zeng.id || m.title === zeng.title).length, 1);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', zeng.avatar)));
+    const email = 'jxzeng2222@cityu.edu.cn';
+    assert.deepEqual(zeng.socialLinks.map(({url, label}) => [url, label]), [['mailto:' + email, email]]);
+    assert.deepEqual(zeng.role, [{text: group.name, highlighted: true}]);
+    for (const [lang, name, heading, duties] of [
+        ['en', 'Xiaojing Zeng', 'Research Finance Assistant', /research projects.*budgets.*reimbursement.*finance office/],
+        ['zh-Hans', '曾小静', '科研财务助理', /科研项目.*预算、报销与财务对接/],
+        ['zh-Hant', '曾小靜', '科研財務助理', /科研項目.*預算、報銷與財務對接/]
+    ]) {
+        assert.equal(translate(zeng.title, lang), name);
+        assert.equal(translate(group.name, lang), heading);
+        assert.match(translate(zeng.biography, lang), duties);
     }
 });
 

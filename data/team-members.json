@@ -1743,6 +1743,34 @@
           ]
         },
         {
+          "name": "Research Finance Assistant",
+          "members": [
+            {
+              "id": "finance-xiaojing-zeng",
+              "title": "Xiaojing Zeng",
+              "role": [
+                {
+                  "text": "Research Finance Assistant",
+                  "highlighted": true
+                }
+              ],
+              "avatar": "data/people/xiaojing-zeng.jpg",
+              "avatarPosition": "50% 12%",
+              "socialLinks": [
+                {
+                  "type": "envelope",
+                  "url": "mailto:jxzeng2222@cityu.edu.cn",
+                  "icon": "fas fa-envelope",
+                  "title": "Email",
+                  "label": "jxzeng2222@cityu.edu.cn"
+                }
+              ],
+              "biography": "Xiaojing Zeng supports the financial management of research projects. She helps researchers prepare budgets, submit reimbursement claims and coordinate with the finance office.",
+              "last_name": "zeng"
+            }
+          ]
+        },
+        {
           "name": "Former Postdoctoral Researchers",
           "members": [
             {
