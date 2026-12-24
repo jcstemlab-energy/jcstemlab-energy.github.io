@@ -49,8 +49,7 @@ test('confirmed member names switch in Chinese and pending names stay in English
     const members = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members));
     assert.equal(members.length, 46);
     const pendingNames = new Set([
-        'postdoc-yuk-sum-wong', 'postdoc-qianlin-zhao', 'postdoc-boxin-liu', 'postdoc-zhongjie-mi',
-        'mphil-wanghaozhe', 'phd25-zhaoyue', 'phd25-wangjialiang'
+        'postdoc-yuk-sum-wong', 'postdoc-zhongjie-mi', 'mphil-wanghaozhe', 'phd25-zhaoyue'
     ]);
     for (const member of members) {
         assert.equal(translate(member.title, 'en'), member.title);
@@ -91,6 +90,27 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
     ]) {
         assert.equal(translate(english, 'zh-Hans'), simplified);
         assert.equal(translate(english, 'zh-Hant'), traditional);
+    }
+});
+
+test('confirmed Chinese names match across the team list, profile title and biography', () => {
+    const { translate, registerProfiles } = createTranslator(content);
+    registerProfiles(team);
+    const members = team.categories.flatMap(c => c.subcategories.flatMap(g => g.members));
+    for (const [id, short, hans, hant, suffix] of [
+        ['postdoc-boxin-liu', 'Boxin Liu', '刘博欣', '劉博欣', '博士'],
+        ['postdoc-qianlin-zhao', 'Qianlin Zhao', '赵倩林', '趙倩林', '博士'],
+        ['phd25-wangjialiang', 'Jialiang Wang', '王嘉良', '王嘉良', '先生']
+    ]) {
+        const member = members.find(m => m.id === id);
+        const intro = member.biography.split('\n\n')[0];
+        assert.equal(translate(short, 'en'), short);
+        assert.equal(translate(intro, 'en'), intro);
+        for (const [lang, name] of [['zh-Hans', hans], ['zh-Hant', hant]]) {
+            assert.equal(translate(short, lang), name);
+            assert.equal(translate(member.title, lang), name + suffix);
+            assert.ok(translate(intro, lang).startsWith(name), id);
+        }
     }
 });
 
