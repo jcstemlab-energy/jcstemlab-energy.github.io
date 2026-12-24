@@ -28,6 +28,22 @@ test('published pages use the approved theme, not preview routing or embedded da
     for (const hex of ['#17285f','#cc103c']) assert.ok(css.toLowerCase().includes(hex));
 });
 
+test('every public page shares one mirror field at 20% of the preview strength', () => {
+    const pages = fs.readdirSync(path.join(__dirname, '..', 'pages')).filter(f => f.endsWith('.html'));
+    const theme = home.match(/href="(assets\/brand\.css\?v=[^"]+)"/)[1];
+    for (const file of ['index.html', 'data/people/profile.html', ...pages.map(f => 'pages/' + f)]) {
+        const prefix = '../'.repeat(file.split('/').length - 1);
+        const html = read(file);
+        assert.ok(html.includes(`href="${prefix}${theme}"`), file);
+        assert.ok(html.includes(`href="${prefix}assets/NOTICE.txt"`), file);
+    }
+    const css = read('assets/brand.css');
+    assert.match(css, /--mirror-density:\s*0?\.2\b/);
+    assert.ok(css.includes('solar-mirror-field.jpg'));
+    assert.ok(fs.existsSync(path.join(__dirname, '../assets/solar-mirror-field.jpg')));
+    assert.ok(!read('assets/home/landing.css').includes('grid-map.webp'));
+});
+
 test('home uses the campus reel, name index and four interactive research cards', () => {
     assert.equal((home.match(/class="scene"/g)||[]).length,3);
     assert.equal((home.match(/class="toggle"/g)||[]).length,4);
@@ -64,7 +80,7 @@ test('photo attribution stays out of page content, including translated and dyna
 test('third-party licence notices accompany the media assets', () => {
     for (const page of [home, detail]) assert.ok(page.includes('rel="license"') && page.includes('assets/NOTICE.txt'));
     const notices = read('assets/NOTICE.txt');
-    for (const author of ['Alexkom000', 'WiNG', 'Benjamin Moore', 'Malcolm Koo', 'Kevink1103', 'Fabian Hofmann']) {
+    for (const author of ['Amble', 'Alexkom000', 'WiNG', 'Benjamin Moore', 'Malcolm Koo', 'Kevink1103', 'Fabian Hofmann']) {
         assert.ok(notices.includes(author), author);
     }
     assert.ok(notices.includes('creativecommons.org/licenses/') && notices.includes('commons.wikimedia.org/'));

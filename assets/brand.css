@@ -10,6 +10,51 @@
   --solar-yellow: #fcd63b;
   --cube-blue: #1996d3;
   --navy-rule: rgb(23 40 95 / 21%);
+  --mirror-density: .2;
+}
+/* One decorative layer behind every page. Density is relative to the mirror-field study. */
+html {background: #fcfcf9}
+body {isolation: isolate; background: transparent}
+body::before, body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -2;
+}
+body::before {
+  --mirror-mask: radial-gradient(ellipse 53% 69% at 50% 52%, transparent 34%, #0001 61%, #0004 75%, #000a 91%, #0008 98%, #0003 107%);
+  background: url("solar-mirror-field.jpg") 50% 49% / max(155vw, 169vh) auto no-repeat;
+  filter: contrast(1.26) saturate(.66);
+  opacity: calc(var(--mirror-density) * .68);
+  -webkit-mask-image: var(--mirror-mask);
+  mask-image: var(--mirror-mask);
+}
+body::after {
+  z-index: -1;
+  background: linear-gradient(#fbf8f2c7, transparent 36%, transparent 70%, #f8fafedf);
+}
+@media (max-aspect-ratio: 5/4) {
+  body::before {
+    background-size: 152vw auto;
+    background-position: center;
+    opacity: calc(var(--mirror-density) * .64);
+  }
+  body::after {background: linear-gradient(#fcfcf9 11%, transparent 43%, transparent 62%, #fcfcf9 89%)}
+}
+@media (max-width: 640px) {
+  body::before {
+    --mirror-mask: linear-gradient(90deg, #000c, #0003 11%, #0001 34%, #0001 66%, #0003 89%, #000c);
+    background-size: 179vw auto;
+    background-position: 50% 49%;
+    opacity: calc(var(--mirror-density) * .54);
+  }
+  body::after {background: linear-gradient(#fcfcf9 27%, transparent 45%, transparent 56%, #fcfcf9 73%)}
+}
+.research-detail .spread {background: transparent}
+.directory #director {background: #ffffffeb}
+@media print, (forced-colors: active) {
+  body::before, body::after {display: none}
 }
 /* Only shorten pointer feedback; keep the original timing on touch screens. */
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {

@@ -243,8 +243,7 @@ html #about .inset h2{font-size:clamp(32px,3.32vw,52px)}
 }
 
 
-main{position:relative;isolation:isolate;overflow:clip;background:linear-gradient(#fff,#f6f6f9 22%,#fafafb 50%,#f6f6f9);padding-top:clamp(12px,1.25vw,22px)}
-main:before{position:absolute;content:"";inset:0;z-index:-1;pointer-events:none;background:url("grid-map.webp") 37% 53% / cover no-repeat;mix-blend-mode:multiply;filter:grayscale(.7);opacity:.115;mask-image:linear-gradient(#0005,#000 13%,#000 45%,#000a 60%,#0008 89%,#0003)}
+main{position:relative;isolation:isolate;overflow:clip;padding-top:clamp(12px,1.25vw,22px)}
 .hero{margin-bottom:clamp(52px,5.3vw,90px);box-shadow:0 13px 34px #17285f17}
 /* The caption stays in the reading order; only the action enters on hover. */
 .prompt{display:flex;position:absolute;inset:auto 0 0;align-items:center;justify-content:space-between;z-index:2;pointer-events:none;color:white;font:600 clamp(15px,1.18vw,19px)/1.45 var(--sans);letter-spacing:.04em;padding:clamp(45px,5vw,85px) 5% 5%;background:linear-gradient(transparent,#17285fd9);opacity:0;transform:translateY(12px);transition:opacity .27s,transform .35s}
@@ -290,7 +289,6 @@ main :focus-visible,header :focus-visible{outline:3px solid #17285f;outline-offs
 }
 @media(max-width:740px){
  main{padding-top:7px}
- main:before{opacity:.083}
  .hero{margin-bottom:34px}
  .gallery{width:92%;--rim:4px}
  .gallery #about{padding:6vw 0}
@@ -395,7 +393,6 @@ main :focus-visible,header :focus-visible{outline:3px solid #17285f;outline-offs
 }
 @media(max-width:740px){
  main{padding-top:6px}
- main:before{opacity:.067}
  .hero{margin-bottom:40px}
  .hero .title h1:lang(en){font-size:5.7vw}
  .hero .title .aff{letter-spacing:.08em}
@@ -432,7 +429,7 @@ main :focus-visible,header :focus-visible{outline:3px solid #17285f;outline-offs
 .window{background:#e8eaef;isolation:isolate;box-shadow:0 8px 25px #17285f12}
 .wash{inset:-24% -60vw -31%;z-index:-1;pointer-events:none;mask-image:linear-gradient(transparent,#000 28%,#000 68%,transparent)}
 .wash img{width:max(100vw,1440px);height:100%;margin:auto;object-fit:cover;object-position:50% 50%;opacity:0;filter:grayscale(.58);transition:opacity .96s ease}
-.wash{opacity:.20}
+.wash{opacity:.035}
 .track{display:block;position:absolute;inset:0;transition:none}
 .scene{width:100%;height:100%;overflow:hidden}
 .scene img{transition:transform .36s ease}
@@ -562,9 +559,6 @@ main :focus-visible,header :focus-visible{outline:3px solid #17285f;outline-offs
  .sg .slip p{grid-column:1/-1;margin-top:10px}
 }
 @media(prefers-reduced-motion:reduce){.sg *,.sg .vista:after{transition:none!important}}
-/* Keep the atlas on the opening sequence. Lower folios follow its paper tone. */
-main:before{height:var(--atlas-height,2900px);bottom:auto;mask-image:linear-gradient(transparent,#000 12%,#000 82%,transparent)}
-main{background:linear-gradient(#fff 0,#f6f6f9 1100px,#fafafb 2400px,#fafafb 3100px)}
 #about+#research{padding-bottom:clamp(60px,7vw,110px)}
 .sg .vista img{display:block}
 .sg.s-charge .vista img{object-position:center}
@@ -576,7 +570,7 @@ main{background:linear-gradient(#fff 0,#f6f6f9 1100px,#fafafb 2400px,#fafafb 310
 .sg .slip{min-height:32cqw}
 .sg .slip p{align-self:start}
 .sg .slip h3{align-self:center}
-.continuum{--ink:#17285f;--line:#ccd0dc;--blue:#17285f;--copper:#cc103c;--faint:#494949;background:linear-gradient(#fafafb00,#fafafb 16%,#f6f6f9 41%,#fafafb 61%,#f6f6f9);color:var(--ink);position:relative}
+.continuum{--ink:#17285f;--line:#ccd0dc;--blue:#17285f;--copper:#cc103c;--faint:#494949;color:var(--ink);position:relative}
 .folio.wrap,.folio .wrap,footer .wrap{width:var(--frame);max-width:none}
 .folio{padding-block:clamp(48px,5.15vw,89px)}
 #team{padding-top:8px}

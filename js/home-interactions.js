@@ -112,8 +112,6 @@ render();
 });
 
 (()=>{
- const atlas=document.querySelector('main');
- new ResizeObserver(()=>atlas.style.setProperty('--atlas-height',document.getElementById('research').getBoundingClientRect().bottom-atlas.getBoundingClientRect().top+'px')).observe(atlas);
  const marker=document.querySelector('.topmark');
  const mark=()=>marker.classList.toggle('visible',window.scrollY>550);
  window.addEventListener('scroll',mark,{passive:true});mark();
