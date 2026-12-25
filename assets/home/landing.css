@@ -642,6 +642,10 @@ details.ledger[open]>summary:after{content:none}
 #latest-news .storybox p{font-size:clamp(17px,1.45vw,21px);line-height:1.62}
 
 #publications{--line:#ccd0dc}
+#landmark-publications{margin-top:clamp(48px,5.15vw,89px);scroll-margin-top:36px}
+#landmark-publications .works-author{order:2;font:600 clamp(16px,1.32vw,21px)/1.4 var(--sans);color:var(--lab)}
+#landmark-publications .works-label{font:600 clamp(18px,1.43vw,23px)/1.4 var(--sans);color:var(--lab);margin:0 0 12px}
+#landmark-publications .papers+.works-label{margin-top:clamp(36px,3.5vw,60px)}
 #publications .papers{border-top:1px solid #b5bacc}
 #publications .paper{grid-template-columns:minmax(0,1fr) minmax(0,2.38fr);gap:5%;padding:clamp(23px,2.32vw,42px) 0;position:relative;isolation:isolate;transition:background calc(.38s * var(--hover-scale, 1))}
 #publications .paper:before{content:'';position:absolute;inset:0 -2%;background:#ffffff;box-shadow:0 7px 21px #17285f08;opacity:0;transition:opacity calc(.27s * var(--hover-scale, 1));z-index:-1}

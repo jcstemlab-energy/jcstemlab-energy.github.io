@@ -9,13 +9,50 @@ const library = require('../data/publications.json');
 const groups = Object.values(require('../data/research.json')).map(area => area.slug);
 const doiLinks = html => Array.from(html.matchAll(/href="https:\/\/doi.org\/([^"]+)"/gi), m => m[1].toLowerCase());
 
-test('the homepage selects up to 20 distinct team papers, with all directions represented', () => {
-    const links = doiLinks(home.split('id="publications"')[1].split('</section>')[0]);
+const latest = home.match(/<section id="latest-publications"[^>]*>([\s\S]*?)<\/section>/)?.[1] || '';
+const works = home.match(/<section id="landmark-publications"[^>]*>([\s\S]*?)<\/section>/)?.[1] || '';
+
+test('latest publications retain up to 20 distinct team papers, with all directions represented', () => {
+    assert.ok(latest.includes('>Latest Publications</h2>'));
+    const links = doiLinks(latest);
     assert.ok(links.length > 4 && links.length <= 20, 'Expand the old four-paper selection, capped at 20');
     assert.equal(new Set(links).size, links.length);
     assert.deepEqual(links, library.filter(p => p.featured).sort((a, b) => a.featured - b.featured).map(p => p.doi));
     for (const area of groups) assert.ok(library.some(p => p.featured && p.area === area));
-    assert.ok(home.includes('href="pages/publications.html"'));
+    assert.ok(latest.includes('href="pages/publications.html"'));
+});
+
+test('Landmark Publications follows the latest list and contains only the approved Dong papers', () => {
+    assert.ok(works.includes('>Landmark Publications</h2>'));
+    assert.ok(home.indexOf(works) > home.indexOf(latest));
+    const groups = works.split('class="papers"').slice(1);
+    const highImpact = ['10.1109/tsg.2017.2753802', '10.1109/tpwrs.2016.2631891',
+        '10.1016/j.est.2021.103023', '10.1109/tpwrs.2013.2278852'];
+    const interdisciplinary = ['10.1038/s41467-020-17623-5', '10.1016/j.xcrp.2026.103261'];
+    assert.deepEqual(groups.map(doiLinks), [highImpact, interdisciplinary]);
+    const ids = [...highImpact, ...interdisciplinary];
+    assert.deepEqual(doiLinks(works), ids);
+    assert.deepEqual(doiLinks(home).filter(doi => ids.includes(doi)), ids);
+    const articles = Array.from(works.matchAll(/<article\b[^>]*>([\s\S]*?)<\/article>/g), m => m[1]);
+    assert.equal(articles.length, ids.length);
+    assert.match(articles[0], /2019[\s\S]*IEEE Transactions on Smart Grid[\s\S]*Short-Term Residential Load Forecasting/);
+    assert.match(articles[1], /2017[\s\S]*IEEE Transactions on Power Systems[\s\S]*The 2015 Ukraine Blackout/);
+    assert.match(articles[4], /2020[\s\S]*Nature Communications/);
+    assert.match(articles[5], /2026[\s\S]*Cell Reports Physical Science/);
+    for (const article of articles) assert.match(article, /<details class="by">[\s\S]*(Zhao Yang|Z\.\s?Y\.) Dong/);
+});
+
+test('the homepage headings and archive return link agree in all three languages', () => {
+    const { translate } = require('../js/i18n.js').createTranslator(require('../js/i18n-content.js'));
+    const archive = read('pages/publications.html');
+    assert.ok(archive.includes('href="../index.html#publications">Back to Latest Publications</a>'));
+    for (const [lang, title, back] of [['zh-Hans', '最新论文', '返回最新论文'], ['zh-Hant', '最新論文', '返回最新論文']]) {
+        assert.equal(translate('Latest Publications', lang), title);
+        assert.equal(translate('Back to Latest Publications', lang), back);
+        assert.equal(translate('Landmark Publications', lang), lang === 'zh-Hans' ? '标志性学术成果' : '標誌性學術成果');
+        assert.equal(translate('Highly Cited Papers', lang), '高被引代表作');
+        assert.equal(translate('Nature Portfolio & Cell Press', lang), 'Nature、Cell 系列子刊');
+    }
 });
 
 test('the archive contains reviewed journal papers, not the original site template', () => {
