@@ -8,8 +8,7 @@
     "issue": "29(3), 1033–1044",
     "area": "renewable-integration",
     "citations": 814,
-    "citedAt": "https://openalex.org/W2114471530",
-    "featured": 16
+    "citedAt": "https://openalex.org/W2114471530"
   },
   {
     "doi": "10.1109/tpwrs.2011.2174387",
@@ -67,6 +66,16 @@
     "citedAt": "https://openalex.org/W2528618252"
   },
   {
+    "doi": "10.1016/j.engappai.2026.116565",
+    "title": "Fault diagnosis of photovoltaic array under service-cycle degradation evolution via semi-supervised conditional domain adversarial network with dynamic label smoothing",
+    "authors": "Jiaqi Qu, Pengyuan Ma, Qiang Sun, Xiaogang Wu, Weigui Zhang, Ning Guo, Yanpeng Ge, Zhao Yang Dong, Bin Li",
+    "venue": "Engineering Applications of Artificial Intelligence",
+    "year": "2026",
+    "issue": "185, 116565",
+    "area": "renewable-integration",
+    "featured": 1
+  },
+  {
     "doi": "10.1016/j.apenergy.2026.129237",
     "title": "Physics-guided multimodal ultra-short-term solar irradiance forecasting via predictive sky imaging",
     "authors": "Liang Yuan, Caixing Tan, Xiaochao Hou, Yunqi Wang, Hua Han, Yao Sun, Zhao Yang Dong",
@@ -74,7 +83,7 @@
     "year": "2026",
     "issue": "",
     "area": "renewable-integration",
-    "featured": 2
+    "featured": 5
   },
   {
     "doi": "10.1109/tie.2026.3690734",
@@ -84,7 +93,7 @@
     "year": "2026",
     "issue": "73(11), 16097–16109",
     "area": "renewable-integration",
-    "featured": 5
+    "featured": 8
   },
   {
     "doi": "10.1016/j.apenergy.2026.129024",
@@ -94,7 +103,7 @@
     "year": "2026",
     "issue": "",
     "area": "renewable-integration",
-    "featured": 7
+    "featured": 10
   },
   {
     "doi": "10.1109/tsg.2026.3673095",
@@ -104,7 +113,7 @@
     "year": "2026",
     "issue": "17(5), 4035–4052",
     "area": "renewable-integration",
-    "featured": 11
+    "featured": 14
   },
   {
     "doi": "10.1016/j.apenergy.2026.128041",
@@ -151,8 +160,7 @@
     "issue": "13(5), 2544–2554",
     "area": "smart-grid",
     "citations": 134,
-    "citedAt": "https://openalex.org/W2591981030",
-    "featured": 19
+    "citedAt": "https://openalex.org/W2591981030"
   },
   {
     "doi": "10.1109/tsg.2024.3373256",
@@ -164,7 +172,7 @@
     "area": "smart-grid",
     "citations": 126,
     "citedAt": "https://openalex.org/W4392543779",
-    "featured": 20
+    "featured": 19
   },
   {
     "doi": "10.1109/tii.2012.2206396",
@@ -178,6 +186,16 @@
     "citedAt": "https://openalex.org/W1995451389"
   },
   {
+    "doi": "10.1109/tce.2026.3703813",
+    "title": "Meteorology-Driven Self-Correcting LLM Priors for Smart Grid Outage Prediction and Bayesian Fault-Chain Risk Analysis",
+    "authors": "Tong Li, Zhao Yang Dong, Zuqing Zheng, Yuechuan Tao, Haoliang Li, Hongjun Gao, Zuliang Huang, Shuying Lai",
+    "venue": "IEEE Transactions on Consumer Electronics",
+    "year": "2026",
+    "issue": "72(4), 10831–10843",
+    "area": "smart-grid",
+    "featured": 4
+  },
+  {
     "doi": "10.1109/tii.2026.3704159",
     "title": "Guide Policy-Enabled Safe Reinforcement Learning for Coordinated Frequency Control in Low-Inertia Grids With Inverter Interface Resources",
     "authors": "Jiaxiang Hu, Qianwen Xu, Zhaoyang Dong",
@@ -185,7 +203,7 @@
     "year": "2026",
     "issue": "22(11), 9835–9846",
     "area": "smart-grid",
-    "featured": 3
+    "featured": 6
   },
   {
     "doi": "10.1109/tii.2026.3651250",
@@ -195,7 +213,7 @@
     "year": "2026",
     "issue": "22(5), 3681–3692",
     "area": "smart-grid",
-    "featured": 14
+    "featured": 17
   },
   {
     "doi": "10.1109/tste.2025.3581180",
@@ -205,7 +223,7 @@
     "year": "2026",
     "issue": "17(1), 498–512",
     "area": "smart-grid",
-    "featured": 15
+    "featured": 18
   },
   {
     "doi": "10.1109/tii.2018.2871159",
@@ -216,8 +234,7 @@
     "issue": "15(1), 116–126",
     "area": "smart-cities",
     "citations": 168,
-    "citedAt": "https://openalex.org/W2890631709",
-    "featured": 18
+    "citedAt": "https://openalex.org/W2890631709"
   },
   {
     "doi": "10.1109/tsg.2026.3693780",
@@ -227,7 +244,7 @@
     "year": "2026",
     "issue": "17(6), 6103–6115",
     "area": "smart-cities",
-    "featured": 4
+    "featured": 7
   },
   {
     "doi": "10.1109/tte.2026.3751026",
@@ -237,7 +254,7 @@
     "year": "2026",
     "issue": "",
     "area": "smart-cities",
-    "featured": 6
+    "featured": 9
   },
   {
     "doi": "10.1109/tte.2026.3696508",
@@ -247,7 +264,7 @@
     "year": "2026",
     "issue": "12(5), 8273–8287",
     "area": "smart-cities",
-    "featured": 8
+    "featured": 11
   },
   {
     "doi": "10.1109/tte.2026.3740025",
@@ -266,7 +283,7 @@
     "year": "2026",
     "issue": "27(9), 11400–11414",
     "area": "smart-cities",
-    "featured": 9
+    "featured": 12
   },
   {
     "doi": "10.1109/tits.2026.3670971",
@@ -296,7 +313,7 @@
     "area": "power-system-methods",
     "citations": 377,
     "citedAt": "https://openalex.org/W2897451807",
-    "featured": 17
+    "featured": 20
   },
   {
     "doi": "10.1109/tsg.2013.2274465",
@@ -350,7 +367,17 @@
     "year": "2026",
     "issue": "426, 128658",
     "area": "power-system-methods",
-    "featured": 1
+    "featured": 2
+  },
+  {
+    "doi": "10.1016/j.energy.2026.143064",
+    "title": "Operation of Low-Carbon Hydrogen-Battery Enabled Networked Microgrids Using Affine-Policy-Based Distributed Robust Optimization",
+    "authors": "Zuqing Zheng, Zhao Yang Dong, Hongming Yang, Guo Chen, Yuechuan Tao, Guibin Wang, Xian Zhang, Enbing Su, Shuying Lai",
+    "venue": "Energy",
+    "year": "2026",
+    "issue": "Art. 143064",
+    "area": "power-system-methods",
+    "featured": 3
   },
   {
     "doi": "10.1109/tsg.2026.3687884",
@@ -360,7 +387,7 @@
     "year": "2026",
     "issue": "17(5), 4482–4499",
     "area": "power-system-methods",
-    "featured": 10
+    "featured": 13
   },
   {
     "doi": "10.1016/j.rser.2026.117061",
@@ -379,7 +406,7 @@
     "year": "2026",
     "issue": "",
     "area": "power-system-methods",
-    "featured": 12
+    "featured": 15
   },
   {
     "doi": "10.1109/tsg.2026.3725044",
@@ -389,7 +416,7 @@
     "year": "2026",
     "issue": "",
     "area": "power-system-methods",
-    "featured": 13
+    "featured": 16
   },
   {
     "doi": "10.1109/tii.2026.3653787",
