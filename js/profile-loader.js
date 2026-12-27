@@ -6,7 +6,7 @@
 // Resolve only known local pages. Direct links keep the static team fallback.
 const source = new URLSearchParams(location.search);
 const returnLink = document.querySelector('.profile-return a');
-const memberAnchor = '#member-' + encodeURIComponent(source.get('id') || '');
+const memberAnchor = '#member-' + encodeURIComponent(getMemberIdFromUrl() || '');
 switch (source.get('from')) {
     case 'directory':
         returnLink.href = '../../pages/team.html' + memberAnchor;
@@ -43,8 +43,9 @@ document.addEventListener('DOMContentLoaded', function() {
  * @returns {string|null} 成员ID或null（如果未找到）
  */
 function getMemberIdFromUrl() {
-    const urlParams = new URLSearchParams(window.location.search);
-    return urlParams.get('id');
+    const id = source.get('id');
+    // Keep previously shared profile links and their return anchors working.
+    return id === 'postdoc-sunhuang' ? 'faculty-huangsunhua' : id;
 }
 
 /**
@@ -59,7 +60,7 @@ function loadMemberProfile() {
     }
     
     // 加载团队数据
-    fetch('../../data/team-members.json?v=portrait-zy-20261227')
+    fetch('../../data/team-members.json?v=faculty-rap-20261227')
         .then(response => response.json())
         .then(data => {
             const member = findMemberById(data, memberId);

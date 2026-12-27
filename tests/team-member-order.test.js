@@ -28,6 +28,18 @@ test('Shelley Liu is listed once in the supervisor section immediately after Vis
     assert.deepEqual(entries, [[heading, 'lab-manager-shelley-liu', 'Shelley Liu']]);
 });
 
+test('Sunhua Huang follows Yuechuan Tao in Faculty as a research assistant professor', () => {
+    const faculty = membersIn('Faculty');
+    const tao = faculty.findIndex(member => member.id === 'faculty-yuechtao');
+    assert.notEqual(tao, -1);
+    const matches = meetOurTeam.subcategories.flatMap(group => group.members)
+        .filter(member => member.title.includes('HUANG, Sunhua'));
+    assert.equal(matches.length, 1);
+    assert.equal(faculty[tao + 1], matches[0]);
+    assert.equal(matches[0].title, 'Prof. HUANG, Sunhua');
+    assert.deepEqual(matches[0].role, [{text: 'Research Assistant Professor', highlighted: true}]);
+});
+
 test('postdoctoral researchers follow the approved order', () => {
     assert.deepEqual(
         membersIn('Postdoctoral Researchers').map(member => member.title),
@@ -41,8 +53,7 @@ test('postdoctoral researchers follow the approved order', () => {
             'Dr. MENG, Xiangyu',
             'Dr. MI, Zhongjie',
             'Dr. PAN, Chunyang',
-            'Dr. ZHAO, Qianlin',
-            'Dr. HUANG, Sunhua'
+            'Dr. ZHAO, Qianlin'
         ]
     );
 });
@@ -111,7 +122,7 @@ test('new profiles use their listed appointments and show only supplied portrait
         ['faculty-wangjian', 'Faculty', 'Associate Professor'],
         ['faculty-qujiaqi', 'Faculty', 'Hong Kong Scholar, Associate Professor'],
         ['faculty-lichaojie', 'Faculty', 'Assistant Professor'],
-        ['postdoc-sunhuang', 'Postdoctoral Researchers', 'Postdoctoral Fellow'],
+        ['faculty-huangsunhua', 'Faculty', 'Research Assistant Professor'],
         ['postdoc-qianlin-zhao', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['postdoc-xiangyu-meng', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['postdoc-boxin-liu', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],

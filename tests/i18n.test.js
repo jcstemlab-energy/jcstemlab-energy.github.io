@@ -101,7 +101,7 @@ test('confirmed Chinese names match across the team list, profile title and biog
     const members = team.categories.flatMap(c => c.subcategories.flatMap(g => g.members));
     for (const [id, short, hans, hant, suffix] of [
         ['faculty-lichaojie', 'Chaojie Li', '李超杰', '李超杰', '教授'],
-        ['postdoc-sunhuang', 'Sunhua Huang', '黄孙华', '黃孫華', '博士'],
+        ['faculty-huangsunhua', 'Sunhua Huang', '黄孙华', '黃孫華', '教授'],
         ['postdoc-boxin-liu', 'Boxin Liu', '刘博欣', '劉博欣', '博士'],
         ['postdoc-qianlin-zhao', 'Qianlin Zhao', '赵倩林', '趙倩林', '博士'],
         ['phd25-wangjialiang', 'Jialiang Wang', '王嘉良', '王嘉良', '']
@@ -231,7 +231,7 @@ test('Chaojie Li and Sunhua Huang have no school details in public data or trans
     registerProfiles(team);
     const members = team.categories.flatMap(c => c.subcategories.flatMap(g => g.members));
     const school = /universit|college|institute of|department of|school|cityu|\.edu\b|\.ac\.|大[学學]|[学學]院|院校|學校|学校|城大/i;
-    for (const id of ['faculty-lichaojie', 'postdoc-sunhuang']) {
+    for (const id of ['faculty-lichaojie', 'faculty-huangsunhua']) {
         const member = members.find(m => m.id === id);
         assert.ok(member, id);
         assert.equal(member.education.length, 0);

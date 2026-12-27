@@ -507,6 +507,27 @@
                 }
               ],
               "last_name": "tao"
+            },
+            {
+              "id": "faculty-huangsunhua",
+              "title": "Prof. HUANG, Sunhua",
+              "role": [
+                {
+                  "text": "Research Assistant Professor",
+                  "highlighted": true
+                }
+              ],
+              "avatar": "data/people/huangsunhua.jpeg",
+              "avatarPosition": "center top",
+              "socialLinks": [],
+              "interests": [
+                "Power System Stability Analysis and Control",
+                "Grid-Forming Control",
+                "AC/DC Microgrid"
+              ],
+              "biography": "Prof. Sunhua Huang studies power system stability and control, with a focus on grid-forming control and AC/DC microgrids.",
+              "education": [],
+              "last_name": "huang"
             }
           ]
         },
@@ -928,27 +949,6 @@
               ],
               "biography": "Qianlin Zhao received the B.S. and Ph.D. degrees from Southwest Jiaotong University, Chengdu, China, in 2020 and 2026, respectively. From July 2025 to January 2026, she was a visiting Ph.D. student at Nanyang Technological University. Since September 2026, Qianlin Zhao has been a Postdoctoral Research Fellow in the Department of Electrical Engineering, City University of Hong Kong, under the supervision of Prof. Yue Zhu. Her research interests include frequency response control of variable speed pumped storage, and the stability of converter-dominated power systems.",
               "last_name": "zhaoqianlin"
-            },
-            {
-              "id": "postdoc-sunhuang",
-              "title": "Dr. HUANG, Sunhua",
-              "role": [
-                {
-                  "text": "Postdoctoral Fellow",
-                  "highlighted": true
-                }
-              ],
-              "avatar": "data/people/huangsunhua.jpeg",
-              "avatarPosition": "center top",
-              "socialLinks": [],
-              "interests": [
-                "Power System Stability Analysis and Control",
-                "Grid-Forming Control",
-                "AC/DC Microgrid"
-              ],
-              "biography": "Dr. Sunhua Huang studies power system stability and control, with a focus on grid-forming control and AC/DC microgrids.",
-              "education": [],
-              "last_name": "huang"
             }
           ]
         },
