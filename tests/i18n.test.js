@@ -47,7 +47,7 @@ test('cohorts, qualifications, date ranges and profile titles switch in both Chi
 test('confirmed member names switch in Chinese and pending names stay in English', () => {
     const { translate } = createTranslator(content);
     const members = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members));
-    assert.equal(members.length, 46);
+    assert.equal(members.length, 48);
     const pendingNames = new Set([
         'postdoc-yuk-sum-wong', 'postdoc-zhongjie-mi', 'mphil-wanghaozhe', 'phd25-zhaoyue'
     ]);
@@ -100,6 +100,8 @@ test('confirmed Chinese names match across the team list, profile title and biog
     registerProfiles(team);
     const members = team.categories.flatMap(c => c.subcategories.flatMap(g => g.members));
     for (const [id, short, hans, hant, suffix] of [
+        ['faculty-lichaojie', 'Chaojie Li', '李超杰', '李超杰', '教授'],
+        ['postdoc-sunhuang', 'Sunhua Huang', '黄孙华', '黃孫華', '博士'],
         ['postdoc-boxin-liu', 'Boxin Liu', '刘博欣', '劉博欣', '博士'],
         ['postdoc-qianlin-zhao', 'Qianlin Zhao', '赵倩林', '趙倩林', '博士'],
         ['phd25-wangjialiang', 'Jialiang Wang', '王嘉良', '王嘉良', '']
@@ -221,6 +223,25 @@ test('the homepage omits only the department head role and keeps the director’
     assert.match(member.biography, /Fellow of the Hong Kong Academy of Engineering and IEEE/);
     for (const language of ['zh-Hans', 'zh-Hant']) {
         assert.match(translate(member.biography, language), /香港工程院院士及 IEEE [会會]士/);
+    }
+});
+
+test('Chaojie Li and Sunhua Huang have no school details in public data or translations', () => {
+    const { translate, registerProfiles } = createTranslator(content);
+    registerProfiles(team);
+    const members = team.categories.flatMap(c => c.subcategories.flatMap(g => g.members));
+    const school = /universit|college|institute of|department of|school|cityu|\.edu\b|\.ac\.|大[学學]|[学學]院|院校|學校|学校|城大/i;
+    for (const id of ['faculty-lichaojie', 'postdoc-sunhuang']) {
+        const member = members.find(m => m.id === id);
+        assert.ok(member, id);
+        assert.equal(member.education.length, 0);
+        assert.equal(member.socialLinks.length, 0);
+        assert.doesNotMatch(JSON.stringify([member, content.biographies[id]]), school);
+        for (const language of ['zh-Hans', 'zh-Hant']) {
+            for (const text of [member.title, ...member.role.map(r => r.text), ...member.interests]) {
+                assert.doesNotMatch(translate(text, language), school);
+            }
+        }
     }
 });
 

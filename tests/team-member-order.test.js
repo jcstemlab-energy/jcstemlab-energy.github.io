@@ -34,6 +34,7 @@ test('postdoctoral researchers follow the approved order', () => {
         [
             'Dr. JIA, Yubin',
             'Dr. ZHANG, Zhijun',
+            'Dr. HUANG, Sunhua',
             'Dr. CHENG, Yuheng',
             'Dr. LIN, Zhihao',
             'Dr. LIU, Boxin',
@@ -109,6 +110,8 @@ test('new profiles use their listed appointments and show only supplied portrait
         ['faculty-yuanliang', 'Faculty', 'Associate Professor'],
         ['faculty-wangjian', 'Faculty', 'Associate Professor'],
         ['faculty-qujiaqi', 'Faculty', 'Hong Kong Scholar, Associate Professor'],
+        ['faculty-lichaojie', 'Faculty', 'Assistant Professor'],
+        ['postdoc-sunhuang', 'Postdoctoral Researchers', 'Postdoctoral Fellow'],
         ['postdoc-qianlin-zhao', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['postdoc-xiangyu-meng', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['postdoc-boxin-liu', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],

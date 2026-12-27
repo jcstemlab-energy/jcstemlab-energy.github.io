@@ -19,11 +19,13 @@
             ["Jian Wang","王健","王健"],
             ["Haoliang Li","李皓亮","李皓亮"],
             ["Jiaqi Qu","曲佳琪","曲佳琪"],
+            ["Chaojie Li","李超杰","李超杰"],
             ["Qun Song","宋群","宋群"],
             ["Yue Zhu","朱越","朱越"],
             ["Yuechuan Tao","陶悦川","陶悅川"],
             ["Yubin Jia","贾玉斌","賈玉斌"],
             ["Zhijun Zhang","张智俊","張智俊"],
+            ["Sunhua Huang","黄孙华","黃孫華"],
             ["Yuheng Cheng","程裕恒","程裕恒"],
             ["Zhihao Lin","林志浩","林志浩"],
             ["Boxin Liu","刘博欣","劉博欣"],
@@ -195,6 +197,7 @@
             ['Prof. DONG, Zhao Yang', '董朝阳教授', '董朝陽教授'],
             ['Prof. JIANG, Chaoqiang', '江朝强教授', '江朝強教授'],
             ['Prof. LI, Haoliang', '李皓亮教授', '李皓亮教授'],
+            ['Prof. LI, Chaojie', '李超杰教授', '李超杰教授'],
             ['Prof. SONG, Qun', '宋群教授', '宋群教授'],
             ['Prof. ZHU, Yue', '朱越教授', '朱越教授'],
             ['Prof. TAO, Yuechuan', '陶悦川教授', '陶悅川教授'],
@@ -202,6 +205,7 @@
             ['Xiaojing Zeng', '曾小静', '曾小靜'],
             ['Dr. JIA, Yubin', '贾玉斌博士', '賈玉斌博士'],
             ['Dr. ZHANG, Zhijun', '张智俊博士', '張智俊博士'],
+            ['Dr. HUANG, Sunhua', '黄孙华博士', '黃孫華博士'],
             ['Dr. CHENG, Yuheng', '程裕恒博士', '程裕恒博士'],
             ['Dr. LIN, Zhihao', '林志浩博士', '林志浩博士'],
             ['Dr. LIU, Boxin', '刘博欣博士', '劉博欣博士'],
@@ -627,6 +631,10 @@
             ['AI in Power Systems', '电力系统中的人工智能', '電力系統中的人工智能'],
             ['Optimal operation of power system', '电力系统优化运行', '電力系統優化運行'],
             ['energy storage system and electric vehicles', '储能系统与电动汽车', '儲能系統與電動汽車'],
+            ['Renewable Energy and Energy Storage Integration', '可再生能源与储能并网', '可再生能源與儲能併網'],
+            ['Distributed Optimisation and Control in Smart Grids', '智能电网分布式优化与控制', '智能電網分佈式優化與控制'],
+            ['Electricity Markets and Optimal Bidding', '电力市场与最优竞价', '電力市場與最優競價'],
+            ['Large Language Models and AI Agents for Power Systems', '大语言模型与人工智能体在电力系统中的应用', '大型語言模型與人工智能體在電力系統中的應用'],
             ['Power System Stability Analysis and Control', '电力系统稳定性分析与控制', '電力系統穩定性分析與控制'],
             ['Grid-Forming Control', '构网控制', '構網控制'],
             ['AC/DC Microgrid', '交直流微电网', '交直流微電網'],
@@ -823,6 +831,11 @@
                 'zh-Hans': ['李皓亮现任香港城市大学电机工程学系副教授。此前，他在南洋理工大学 Rapid-Rich Object Search Lab 担任 Wallenberg–NTU 校长博士后研究员，并取得新加坡南洋理工大学博士学位。目前担任 IEEE Transactions on Information Forensics and Security、IEEE Transactions on Circuits and Systems for Video Technology 的副编辑，以及 Transactions on Machine Learning Research 的责任编辑。他亦担任 NeurIPS、ICLR、ICML、CVPR 和 ICASSP 等会议的领域主席。'],
                 'zh-Hant': ['李皓亮現任香港城市大學電機工程學系副教授。此前，他在南洋理工大學 Rapid-Rich Object Search Lab 擔任 Wallenberg–NTU 校長博士後研究員，並取得新加坡南洋理工大學博士學位。目前擔任 IEEE Transactions on Information Forensics and Security、IEEE Transactions on Circuits and Systems for Video Technology 的副編輯，以及 Transactions on Machine Learning Research 的責任編輯。他亦擔任 NeurIPS、ICLR、ICML、CVPR 和 ICASSP 等會議的領域主席。']
             },
+            'faculty-lichaojie': {
+                fingerprint: '6d8d0e37',
+                'zh-Hans': ['李超杰博士现任助理教授，主要研究可再生能源与储能系统并网，研究方向还包括分布式优化、电力市场竞价策略及人工智能在电力系统中的应用。'],
+                'zh-Hant': ['李超杰博士現任助理教授，主要研究可再生能源與儲能系統併網，研究方向還包括分佈式優化、電力市場競價策略及人工智能在電力系統中的應用。']
+            },
             'faculty-qunsong': {
                 fingerprint: '7f2419f',
                 'zh-Hans': ['宋群现任香港城市大学电机工程学系助理教授。她取得新加坡南洋理工大学博士学位及南开大学工学学士学位。研究兴趣包括人工智能物联网（AIoT）、信息物理系统（CPS）的鲁棒性与韧性，以及自动驾驶的信息安全与运行安全。她获得2023年 MobiCom 最佳社区贡献奖、入围2022年 SenSys 最佳论文奖决选，并获得2021年 IPSN 最佳研究成果奖亚军。'],
@@ -847,6 +860,11 @@
                 fingerprint: '84927b05',
                 'zh-Hans': ['张智俊（IEEE 会员）于2022年取得南京邮电大学信息获取与控制博士学位，现任香港城市大学博士后研究员。2023至2025年间，他在新加坡南洋理工大学电气与电子工程学院担任研究员。当前研究兴趣包括电力系统优化运行、储能系统及电动汽车。'],
                 'zh-Hant': ['張智俊（IEEE 會員）於2022年取得南京郵電大學信息獲取與控制博士學位，現任香港城市大學博士後研究員。2023至2025年間，他在新加坡南洋理工大學電氣與電子工程學院擔任研究員。當前研究興趣包括電力系統優化運行、儲能系統及電動汽車。']
+            },
+            'postdoc-sunhuang': {
+                fingerprint: '3aeb1f90',
+                'zh-Hans': ['黄孙华博士主要研究电力系统稳定性分析与控制，重点关注构网控制和交直流微电网。'],
+                'zh-Hant': ['黃孫華博士主要研究電力系統穩定性分析與控制，重點關注構網控制和交直流微電網。']
             },
             'postdoc-yuheng-cheng': {
                 fingerprint: '2cabf2f1',

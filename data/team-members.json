@@ -320,6 +320,28 @@
               "last_name": "qu"
             },
             {
+              "id": "faculty-lichaojie",
+              "title": "Prof. LI, Chaojie",
+              "role": [
+                {
+                  "text": "Assistant Professor",
+                  "highlighted": true
+                }
+              ],
+              "avatar": "data/people/lichaojie.png",
+              "avatarPosition": "center 25%",
+              "socialLinks": [],
+              "interests": [
+                "Renewable Energy and Energy Storage Integration",
+                "Distributed Optimisation and Control in Smart Grids",
+                "Electricity Markets and Optimal Bidding",
+                "Large Language Models and AI Agents for Power Systems"
+              ],
+              "biography": "Chaojie Li is an assistant professor whose research focuses on integrating renewable energy and energy storage into power grids. He also studies distributed optimisation, bidding strategies in electricity markets and applications of artificial intelligence in power systems.",
+              "education": [],
+              "last_name": "li"
+            },
+            {
               "id": "faculty-qunsong",
               "title": "Prof. SONG, Qun",
               "role": [
@@ -602,6 +624,27 @@
                 }
               ],
               "last_name": "zhang"
+            },
+            {
+              "id": "postdoc-sunhuang",
+              "title": "Dr. HUANG, Sunhua",
+              "role": [
+                {
+                  "text": "Postdoctoral Fellow",
+                  "highlighted": true
+                }
+              ],
+              "avatar": "data/people/huangsunhua.jpeg",
+              "avatarPosition": "center top",
+              "socialLinks": [],
+              "interests": [
+                "Power System Stability Analysis and Control",
+                "Grid-Forming Control",
+                "AC/DC Microgrid"
+              ],
+              "biography": "Dr. Sunhua Huang studies power system stability and control, with a focus on grid-forming control and AC/DC microgrids.",
+              "education": [],
+              "last_name": "huang"
             },
             {
               "id": "postdoc-yuheng-cheng",
