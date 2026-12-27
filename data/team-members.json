@@ -1179,6 +1179,7 @@
                 }
               ],
               "avatar": "data/people/zhangyuchi.jpg",
+              "avatarPosition": "center 15%",
               "socialLinks": [
                 {
                   "type": "envelope",
