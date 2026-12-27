@@ -26,7 +26,7 @@ test('each tab carries its own language to site pages, preserving IDs, sections 
 
 test('language translation preserves exact English and safely falls back for unknown content', () => {
     const { translate } = createTranslator(content);
-    for (const text of ['  Research\n', 'A new untranslated research topic', 'mailto:name@cityu.edu.hk', 'Mr. WANG, Bo']) {
+    for (const text of ['  Research\n', 'A new untranslated research topic', 'mailto:name@cityu.edu.hk', 'WANG, Bo']) {
         assert.equal(translate(text, 'en'), text);
         assert.equal(translate(text, 'unsupported-language'), text);
     }
@@ -41,7 +41,7 @@ test('cohorts, qualifications, date ranges and profile titles switch in both Chi
     assert.equal(translate('MEng & BEng @ Central South University', 'zh-Hant'), '工學碩士及學士 · 中南大學');
     assert.equal(translate('2026 - Now', 'zh-Hans'), '2026 - 至今');
     assert.equal(translate('Accepted Papers in 2026', 'zh-Hant'), '2026年已錄用論文');
-    assert.equal(translate('Mr. WANG, Bo | JC STEM Lab of Future Energy Systems', 'zh-Hans'), '王礴先生 | 赛马会未来能源系统创科实验室');
+    assert.equal(translate('WANG, Bo | JC STEM Lab of Future Energy Systems', 'zh-Hans'), '王礴 | 赛马会未来能源系统创科实验室');
 });
 
 test('confirmed member names switch in Chinese and pending names stay in English', () => {
@@ -53,12 +53,14 @@ test('confirmed member names switch in Chinese and pending names stay in English
     ]);
     for (const member of members) {
         assert.equal(translate(member.title, 'en'), member.title);
+        assert.doesNotMatch(member.title, /^(?:Mr|Ms|Miss|Mrs)\b/);
         for (const language of ['zh-Hans', 'zh-Hant']) {
+            assert.doesNotMatch(translate(member.title, language), /先生|女士|小姐|太太/);
             if (pendingNames.has(member.id)) {
                 assert.equal(translate(member.title, language), member.title);
             } else {
-                const namePattern = /^(?:Prof|Dr|Mr|Ms)\. /.test(member.title)
-                    ? /^[\p{Script=Han}]+(教授|博士|先生|女士)$/u
+                const namePattern = /^(?:Prof|Dr)\. /.test(member.title)
+                    ? /^[\p{Script=Han}]+(教授|博士)$/u
                     : /^[\p{Script=Han}]+$/u;
                 assert.match(translate(member.title, language), namePattern, member.id);
                 assert.equal(translate(`${member.title} | JC STEM Lab of Future Energy Systems`, language),
@@ -77,16 +79,16 @@ test('owner-confirmed name spellings are exact in both Chinese variants', () => 
         ['Prof. WANG, Jian', '王健教授', '王健教授'],
         ['Dr. QU, Jiaqi', '曲佳琪博士', '曲佳琪博士'],
         ['Dr. MENG, Xiangyu', '孟祥宇博士', '孟祥宇博士'],
-        ['Mr. DUAN, Zehao', '段泽浩先生', '段澤浩先生'],
-        ['Mr. ZHANG, Tao', '张涛先生', '張濤先生'],
+        ['DUAN, Zehao', '段泽浩', '段澤浩'],
+        ['ZHANG, Tao', '张涛', '張濤'],
         ['Shelley Liu', '刘梦舒', '劉夢舒'],
         ['Dr. WANG, Tianjing', '王甜婧博士', '王甜婧博士'],
-        ['Ms. TAO, Yiying', '陶怡颖女士', '陶怡穎女士'],
+        ['TAO, Yiying', '陶怡颖', '陶怡穎'],
         ['Dr. ZHANG, Zhijun', '张智俊博士', '張智俊博士'],
         ['Dr. LIN, Zhihao', '林志浩博士', '林志浩博士'],
         ['Dr. ZHENG, Zuqing', '郑祖卿博士', '鄭祖卿博士'],
-        ['Mr. HE, Yuzhe', '何羽喆先生', '何羽喆先生'],
-        ['Mr. LEI, Jiale', '雷嘉乐先生', '雷嘉樂先生']
+        ['HE, Yuzhe', '何羽喆', '何羽喆'],
+        ['LEI, Jiale', '雷嘉乐', '雷嘉樂']
     ]) {
         assert.equal(translate(english, 'zh-Hans'), simplified);
         assert.equal(translate(english, 'zh-Hant'), traditional);
@@ -100,7 +102,7 @@ test('confirmed Chinese names match across the team list, profile title and biog
     for (const [id, short, hans, hant, suffix] of [
         ['postdoc-boxin-liu', 'Boxin Liu', '刘博欣', '劉博欣', '博士'],
         ['postdoc-qianlin-zhao', 'Qianlin Zhao', '赵倩林', '趙倩林', '博士'],
-        ['phd25-wangjialiang', 'Jialiang Wang', '王嘉良', '王嘉良', '先生']
+        ['phd25-wangjialiang', 'Jialiang Wang', '王嘉良', '王嘉良', '']
     ]) {
         const member = members.find(m => m.id === id);
         const intro = member.biography.split('\n\n')[0];
@@ -161,6 +163,11 @@ test('the section after Visiting Scholars matches Shelley Liu’s role in each l
 test('team and navigation labels use consistent academic terminology', () => {
     const { translate } = createTranslator(content);
     for (const [source, hans, hant] of [
+        ['Project', '科研项目', '科研項目'],
+        ['Advisory Panel', '顾问委员会', '顧問委員會'],
+        ['Student Awards', '学生获奖', '學生獲獎'],
+        ['Industry Partner', '产业合作伙伴', '產業合作夥伴'],
+        ['Information coming soon.', '资料待更新', '資料待更新'],
         ['Visiting Scholars', '访问学者', '訪問學者'],
         ['Visiting Fellow', '访问研究员', '訪問研究員'],
         ['Former Postdoctoral Researchers', '往届博士后', '歷屆博士後'],
@@ -188,16 +195,25 @@ test('Shelley Liu biography uses the updated funding and intellectual property w
     assert.match(translate(responsibilities, 'zh-Hant'), /知識產權管理與轉化.*等職務。$/);
 });
 
-test('Professor Dong has the Hong Kong Academy of Engineering fellowship title and biography in all three languages', () => {
+test('Professor Dong has all three fellowships on the homepage, directory and profile', () => {
     const { translate, registerProfiles } = createTranslator(content);
     registerProfiles(team);
     const member = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members))
         .find(member => member.id === 'faculty-zydong');
-    const role = 'Fellow of the Hong Kong Academy of Engineering';
-    assert.deepEqual(member.role.find(entry => entry.text === role), {text: role, highlighted: true});
+    const home = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+    const portrait = home.match(/class="director-portrait"[\s\S]*?<\/aside>/)[0];
+    for (const [text, hans, hant] of [
+        ['Fellow of the Hong Kong Academy of Engineering', '香港工程院院士', '香港工程院院士'],
+        ['Fellow IEEE', 'IEEE 会士', 'IEEE 會士'],
+        ['Fellow HKIE', '香港工程师学会资深会员', '香港工程師學會資深會員']
+    ]) {
+        assert.ok(portrait.includes(text), text);
+        assert.deepEqual(member.role.filter(entry => entry.text === text), [{text, highlighted: true}]);
+        assert.equal(translate(text, 'zh-Hans'), hans);
+        assert.equal(translate(text, 'zh-Hant'), hant);
+    }
     assert.match(member.biography, /Fellow of the Hong Kong Academy of Engineering and IEEE/);
     for (const language of ['zh-Hans', 'zh-Hant']) {
-        assert.equal(translate(role, language), '香港工程院院士');
         assert.match(translate(member.biography, language), /香港工程院院士及 IEEE [会會]士/);
     }
 });

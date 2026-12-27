@@ -59,7 +59,7 @@ function loadMemberProfile() {
     }
     
     // 加载团队数据
-    fetch('../../data/team-members.json?v=scholars-20261224')
+    fetch('../../data/team-members.json?v=titles-20261227')
         .then(response => response.json())
         .then(data => {
             const member = findMemberById(data, memberId);
@@ -217,13 +217,11 @@ function renderSocialLinks(links) {
  * @returns {string} HTML字符串
  */
 function renderEducation(education) {
-    return education.map(edu => `
-        <div class="education-item">
-            <h3>${processChinese(edu.degree)}</h3>
-            <p>${processChinese(edu.institution)}</p>
-            <p>${processChinese(edu.year)}</p>
-        </div>
-    `).join('');
+    return education.map(({degree, year, inProgress}) => {
+        const ongoing = inProgress || /\bNow$/i.test(year);
+        const status = ongoing ? ' <span>(in progress)</span>' : '';
+        return `<div class="education-item"><h3>${processChinese(degree)}${status}</h3></div>`;
+    }).join('');
 }
 
 /**

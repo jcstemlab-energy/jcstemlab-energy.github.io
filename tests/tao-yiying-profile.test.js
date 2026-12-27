@@ -14,9 +14,9 @@ function membersIn(subcategoryName) {
     return subcategory ? subcategory.members : [];
 }
 
-test('Ms. TAO, Yiying is listed once under Current PhD Students with supplied details', () => {
+test('TAO, Yiying is listed once under Current PhD Students with supplied details', () => {
     const allMembers = meetOurTeam.subcategories.flatMap(subcategory => subcategory.members);
-    const matches = allMembers.filter(member => member.title === 'Ms. TAO, Yiying');
+    const matches = allMembers.filter(member => member.title === 'TAO, Yiying');
 
     assert.equal(matches.length, 1);
     assert.ok(membersIn('Current PhD Students').includes(matches[0]));
@@ -24,7 +24,7 @@ test('Ms. TAO, Yiying is listed once under Current PhD Students with supplied de
     assert.deepEqual(matches[0].role, [
         { text: 'PhD Student @ 26 Fall', highlighted: true },
         {
-            text: 'Department of Electrical Engineering, City University of Hong Kong',
+            text: 'Department of Electrical Engineering',
             highlighted: false
         }
     ]);

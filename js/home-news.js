@@ -83,6 +83,14 @@
     }
 
     const all = document.body.classList.contains('news-archive');
+    const awards = node('section', 'student-awards');
+    awards.id = 'student-awards';
+    const heading = node(all ? 'h2' : 'h3', '', 'Student Awards');
+    heading.id = 'student-awards-title';
+    awards.setAttribute('aria-labelledby', heading.id);
+    awards.append(heading, node('p', 'section-note', 'Information coming soon.'));
+    grid.after(awards);
+
     const source = new URL('../data/news.json', document.currentScript.src);
     function load() {
         return fetch(source).then(response => {

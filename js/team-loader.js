@@ -6,13 +6,14 @@
     if (!target) return;
     const drawing = target.querySelector('.silk');
     const template = document.getElementById('group-template');
-    const pinPositions = [.64, .37, .22, .25, .47, .73, .84];
+    const pinPositions = [.64, .47, .31, .22, .25, .47, .73, .84, .76];
 
     const root = new URL('../', document.currentScript.src);
     const picker = document.getElementById('choice');
     const anchors = {
         'Lab Director': 'director',
         'Faculty': 'faculty',
+        'Advisory Panel': 'advisory-panel',
         'Postdoctoral Researchers': 'postdocs',
         'Current PhD Students': 'phd',
         'Current MPhil Students': 'mphil',
@@ -84,11 +85,13 @@
 
     function groupView(group, index) {
         const id = anchors[group.name] || group.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+        const empty = !group.members.length && node('p', 'section-note', 'Information coming soon.');
         if (!directory) {
             const details = template.content.firstElementChild.cloneNode(true);
             details.style.setProperty('--ratio', pinPositions[index] ?? .5);
             details.querySelector('strong').textContent = group.name;
             const names = details.querySelector('.members');
+            if (empty) names.append(empty);
             for (const member of group.members) {
                 const shortName = member.title.replace(/^(?:Dr|Prof|Mr|Ms)\. /, '')
                     .replace(/^([A-Z]+), (.*)$/, (_, last, first) =>
@@ -105,18 +108,18 @@
         title.append(node('h2', '', group.name));
         const people = node('div', 'members');
         for (const member of group.members) people.append(card(member, id === 'director'));
-        section.append(title, people);
+        section.append(title, empty || people);
         picker.add(new Option(group.name, id));
         return section;
     }
 
     async function load() {
         try {
-            const response = await fetch(new URL('data/team-members.json?v=scholars-20261224', root));
+            const response = await fetch(new URL('data/team-members.json?v=titles-20261227', root));
             if (!response.ok) throw Error(response.status);
             const {categories} = await response.json();
             const groups = categories.flatMap(c => c.subcategories)
-                .filter(g => g.members.length && (directory || g.name !== 'Lab Director'));
+                .filter(g => (g.members.length || g.name === 'Advisory Panel') && (directory || g.name !== 'Lab Director'));
             if (!groups.length) throw Error('No members');
             const views = groups.map(groupView);
             if (drawing) views.unshift(drawing);

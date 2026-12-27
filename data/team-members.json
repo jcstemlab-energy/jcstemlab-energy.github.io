@@ -25,6 +25,14 @@
                 {
                   "text": "Fellow of the Hong Kong Academy of Engineering",
                   "highlighted": true
+                },
+                {
+                  "text": "Fellow IEEE",
+                  "highlighted": true
+                },
+                {
+                  "text": "Fellow HKIE",
+                  "highlighted": true
                 }
               ],
               "avatar": "data/people/dongzhaoyang.jpg",
@@ -481,6 +489,10 @@
           ]
         },
         {
+          "name": "Advisory Panel",
+          "members": []
+        },
+        {
           "name": "Postdoctoral Researchers",
           "members": [
             {
@@ -544,11 +556,11 @@
                   "highlighted": true
                 },
                 {
-                  "text": "PhD @ Nanjing University of Posts and Telecommunications",
+                  "text": "PhD",
                   "highlighted": false
                 },
                 {
-                  "text": "MSc & BSc @ Wuhan University",
+                  "text": "MSc & BSc",
                   "highlighted": false
                 }
               ],
@@ -839,11 +851,11 @@
                   "highlighted": true
                 },
                 {
-                  "text": "MEng @ Southwest University",
+                  "text": "MEng",
                   "highlighted": false
                 },
                 {
-                  "text": "BEng @ Hubei Normal University",
+                  "text": "BEng",
                   "highlighted": false
                 }
               ],
@@ -902,14 +914,14 @@
           "members": [
             {
               "id": "phd24-litong",
-              "title": "Ms. LI, Tong",
+              "title": "LI, Tong",
               "role": [
                 {
                   "text": "PhD Student @ 24 Fall",
                   "highlighted": true
                 },
                 {
-                  "text": "BEng @ Southwest University",
+                  "text": "BEng",
                   "highlighted": false
                 }
               ],
@@ -951,14 +963,14 @@
             },
             {
               "id": "phd25-huangzuliang",
-              "title": "Mr. HUANG, Zuliang",
+              "title": "HUANG, Zuliang",
               "role": [
                 {
                   "text": "PhD Student @ 25 Spring",
                   "highlighted": true
                 },
                 {
-                  "text": "MEng & BEng @ Central South University",
+                  "text": "MEng & BEng",
                   "highlighted": false
                 }
               ],
@@ -1005,10 +1017,10 @@
             },
             {
               "id": "phd25-luochenxiang",
-              "title": "Mr. LUO, Chenxiang",
+              "title": "LUO, Chenxiang",
               "role": [
                 { "text": "PhD Student @ 25 Fall", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/luochenxiang.jpg",
               "avatarPosition": "center top",
@@ -1026,14 +1038,14 @@
             },
             {
               "id": "phd25-wanghaosheng",
-              "title": "Mr. WANG, Haosheng",
+              "title": "WANG, Haosheng",
               "role": [
                 {
                   "text": "PhD Student @ 25 Fall",
                   "highlighted": true
                 },
                 {
-                  "text": "BSc @ the Chinese University of Hong Kong, Shenzhen",
+                  "text": "BSc",
                   "highlighted": false
                 }
               ],
@@ -1077,10 +1089,10 @@
             },
             {
               "id": "phd25-wangjialiang",
-              "title": "Mr. WANG, Jialiang",
+              "title": "WANG, Jialiang",
               "role": [
                 { "text": "PhD Student @ 25 Fall", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/wangjialiang.jpg",
               "avatarPending": true,
@@ -1104,22 +1116,22 @@
             },
             {
               "id": "phd25-zhangyuchi",
-              "title": "Mr. ZHANG, Yuchi",
+              "title": "ZHANG, Yuchi",
               "role": [
                 {
                   "text": "PhD Student @ 25 Fall",
                   "highlighted": true
                 },
                 {
-                  "text": "MSc @ Monash University",
+                  "text": "MSc",
                   "highlighted": false
                 },
                 {
-                  "text": "MFin @ The University of Melbourne",
+                  "text": "MFin",
                   "highlighted": false
                 },
                 {
-                  "text": "BEcon @ Zhengzhou University",
+                  "text": "BEcon",
                   "highlighted": false
                 }
               ],
@@ -1165,10 +1177,10 @@
             },
             {
               "id": "phd25-zhaoyue",
-              "title": "Ms. ZHAO, Yue",
+              "title": "ZHAO, Yue",
               "role": [
                 { "text": "PhD Student @ 25 Fall", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/zhaoyue.jpg",
               "avatarPosition": "center 15%",
@@ -1188,14 +1200,14 @@
             },
             {
               "id": "phd25-zhouyujie",
-              "title": "Mr. ZHOU, Yujie",
+              "title": "ZHOU, Yujie",
               "role": [
                 {
                   "text": "PhD Student @ 25 Fall",
                   "highlighted": true
                 },
                 {
-                  "text": "BSc @ Shanghai University of Electric Power",
+                  "text": "BSc",
                   "highlighted": false
                 }
               ],
@@ -1237,14 +1249,14 @@
             },
             {
               "id": "phd26-duanjuntao",
-              "title": "Mr. DUAN, Juntao",
+              "title": "DUAN, Juntao",
               "role": [
                 {
                   "text": "PhD Student @ 26 Spring",
                   "highlighted": true
                 },
                 {
-                  "text": "MEng & BEng @ Huazhong University of Science and Technology",
+                  "text": "MEng & BEng",
                   "highlighted": false
                 }
               ],
@@ -1292,14 +1304,14 @@
             },
             {
               "id": "phd26-hujiaxiang",
-              "title": "Mr. HU, Jiaxiang",
+              "title": "HU, Jiaxiang",
               "role": [
                 {
                   "text": "PhD Student @ 26 Spring",
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -1346,14 +1358,14 @@
             },
             {
               "id": "phd26-heyuzhe",
-              "title": "Mr. HE, Yuzhe",
+              "title": "HE, Yuzhe",
               "role": [
                 {
                   "text": "PhD Student @ 26 Summer",
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -1399,14 +1411,14 @@
             },
             {
               "id": "phd26-wangbo",
-              "title": "Mr. WANG, Bo",
+              "title": "WANG, Bo",
               "role": [
                 {
                   "text": "PhD Student @ 26 Summer",
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -1436,7 +1448,8 @@
                 {
                   "degree": "PhD in Electrical Engineering",
                   "institution": "City University of Hong Kong",
-                  "year": "2026 - 2032"
+                  "year": "2026 - 2032",
+                  "inProgress": true
                 },
                 {
                   "degree": "MEng in Control Science and Engineering",
@@ -1453,14 +1466,14 @@
             },
             {
               "id": "phd26-baijiayi",
-              "title": "Ms. BAI, Jiayi",
+              "title": "BAI, Jiayi",
               "role": [
                 {
                   "text": "PhD Student @ 26 Fall",
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -1499,10 +1512,10 @@
             },
             {
               "id": "phd26-duanzehao",
-              "title": "Mr. DUAN, Zehao",
+              "title": "DUAN, Zehao",
               "role": [
                 { "text": "PhD Student @ 26 Fall", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/duanzehao.jpg",
               "avatarPosition": "center 15%",
@@ -1527,10 +1540,10 @@
             },
             {
               "id": "phd26-liuyuheng",
-              "title": "Mr. LIU, Yuheng",
+              "title": "LIU, Yuheng",
               "role": [
                 { "text": "PhD Student @ 26 Fall", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/liuyuheng.jpg",
               "socialLinks": [
@@ -1547,14 +1560,14 @@
             },
             {
               "id": "phd26-taoyiying",
-              "title": "Ms. TAO, Yiying",
+              "title": "TAO, Yiying",
               "role": [
                 {
                   "text": "PhD Student @ 26 Fall",
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -1589,11 +1602,10 @@
             },
             {
               "id": "phd26-zhangtao",
-              "title": "Mr. ZHANG, Tao",
+              "title": "ZHANG, Tao",
               "role": [
                 { "text": "PhD Student @ 26 Fall", "highlighted": true },
-                { "text": "Xi'an Jiaotong University", "highlighted": false },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/zhangtao.jpg",
               "avatarPosition": "center 18%",
@@ -1615,10 +1627,10 @@
             },
             {
               "id": "phd27-leijiale",
-              "title": "Mr. LEI, Jiale",
+              "title": "LEI, Jiale",
               "role": [
                 { "text": "PhD Student @ 27 Spring", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/leijiale.jpg",
               "socialLinks": [],
@@ -1637,10 +1649,10 @@
           "members": [
             {
               "id": "mphil-wanghaozhe",
-              "title": "Mr. WANG, Haozhe",
+              "title": "WANG, Haozhe",
               "role": [
                 { "text": "MPhil Student", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/wanghaozhe.jpg",
               "avatarPosition": "center 15%",
@@ -1782,7 +1794,7 @@
                   "highlighted": true
                 },
                 {
-                  "text": "PhD @ China Electric Power Research Institute",
+                  "text": "PhD",
                   "highlighted": false
                 }
               ],

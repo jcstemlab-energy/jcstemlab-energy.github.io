@@ -7,8 +7,8 @@
     <link rel="icon" type="image/png" href="../../assets/favicon.png">
     <link rel="stylesheet" href="../../styles.css?v=lab-v5-hover">
     <link rel="stylesheet" href="../../js/i18n.css?v=lab-v5">
-    <script defer src="../../js/i18n-content.js?v=scholars-20261224"></script>
-    <script defer src="../../js/i18n.js?v=scholars-20261224"></script>
+    <script defer src="../../js/i18n-content.js?v=titles-20261227"></script>
+    <script defer src="../../js/i18n.js?v=titles-20261227"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body {
@@ -150,7 +150,7 @@
         .education-timeline {
             display: flex;
             flex-direction: column;
-            gap: 2rem;
+            gap: 0.875rem;
         }
 
         .education-item {
@@ -174,13 +174,14 @@
             font-size: 1.125rem;
             font-weight: 600;
             color: var(--text-primary);
-            margin-bottom: 0.5rem;
+            margin: 0;
         }
 
-        .education-item p {
+        .education-item h3 span {
             font-size: 0.95rem;
+            font-weight: 400;
             color: var(--text-secondary);
-            margin: 0.25rem 0;
+            white-space: nowrap;
         }
 
         .biography-content {
@@ -313,7 +314,7 @@
         </div>
     </footer>
 
-    <script src="../../js/profile-loader.js?v=scholars-20261224"></script>
+    <script src="../../js/profile-loader.js?v=titles-20261227"></script>
     <script>
         // Set copyright year
         document.getElementById('copyright-year').textContent = new Date().getFullYear();

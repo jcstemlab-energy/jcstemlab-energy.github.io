@@ -5,6 +5,12 @@ const read = file => fs.readFileSync(require('node:path').join(__dirname, '..', 
 const home = read('index.html');
 const team = read('pages/team.html');
 
+test('project and industry partner have their own sections, without extra top-level links', () => {
+    const ids = [...home.matchAll(/<(?:section|footer)\b[^>]*\bid="([^"]+)"/g)].map(m => m[1]);
+    assert.deepEqual(ids.slice(ids.indexOf('research'), ids.indexOf('team')+1), ['research', 'project', 'team']);
+    assert.deepEqual(ids.slice(ids.indexOf('join-us')), ['join-us', 'industry-partner', 'contact']);
+});
+
 test('About precedes Research and Team in the page and both navigation menus', () => {
     const sequence = ['about','research','team','latest-news','publications','join-us','contact'];
     const ids = [...home.matchAll(/<(?:section|footer)\b[^>]*\bid="([^"]+)"/g)].map(m => m[1]);

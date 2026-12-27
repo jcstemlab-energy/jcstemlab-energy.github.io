@@ -502,3 +502,15 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
 dialog{margin:auto}
 .directory .bio{min-width:0}
 @media(max-width:670px){.directory .members .bio{padding-right:max(0px,60px - var(--pad))}}
+
+/* Unpopulated sections keep their place without a blank gallery or inactive links. */
+.folio.section-preview{padding-top:0}
+.section-preview .ruled{margin-bottom:0}
+.section-note{color:var(--secondary);font-size:clamp(1rem,1.26vw,1.2rem);line-height:1.5}
+.section-preview .section-note{order:2}
+#student-awards{display:flex;align-items:baseline;gap:1rem 2rem;margin-top:clamp(30px,3.6vw,60px);border-top:1px solid var(--navy-rule);padding-top:clamp(18px,1.9vw,32px)}
+#student-awards-title{font-size:clamp(1.4rem,2vw,2rem);color:var(--lab)}
+@media(max-width:780px){
+  .section-preview .section-note{flex-basis:100%}
+  #student-awards{flex-direction:column;gap:8px}
+}

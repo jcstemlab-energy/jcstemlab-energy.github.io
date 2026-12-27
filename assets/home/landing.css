@@ -821,6 +821,8 @@ footer#contact{background:#17285f}
 #team .director-portrait small{color:#485581;font-size:clamp(13px,1.02vw,17px);letter-spacing:.14em;line-height:1.3}
 #team .director-portrait h3{margin:.24em 0 .15em;font-size:clamp(23px,2.14vw,35px);display:block;line-height:1.25;transition:color calc(.4s * var(--hover-scale, 1))}
 #team .director-portrait p{font-size:clamp(15px,1.23vw,20px);line-height:1.4;color:#494949;text-wrap:balance;margin:0}
+#team:lang(en) .director-portrait p span+span::before{content:"· "}
+#team:lang(zh) .director-portrait p span{display:block}
 #team:lang(zh) .director-portrait aside{margin-top:clamp(-92px,-5.8vw,-38px);padding:1.3em 2em}
 #team .director-portrait:is(:hover,:focus-visible) h3{color:var(--drift)}
 #team .director-portrait:is(:hover,:focus-visible) aside{transform:translate(-3px,-5px);box-shadow:0 21px 28px -16px #17285f42,0 4px 8px #17285f12}
@@ -896,7 +898,7 @@ footer#contact{background:#17285f}
  #team .print{aspect-ratio:1.46}
  #team .director-portrait small{font-size:12px;letter-spacing:.115em}
  #team .director-portrait p{font-size:clamp(14px,3.69vw,16px)}
- #team:lang(zh) .director-portrait aside{padding:13px 19px;margin-top:-11vw;max-width:65%}
+ #team:lang(zh) .director-portrait aside{padding:13px 19px;margin-top:-11vw;max-width:max(65%,210px)}
  #team .wind-row summary{line-height:1.24;gap:.27em}
  #team .wind-row summary strong{max-width:calc(100% - 1.4em)}
  #team .wind-row summary strong{text-wrap:balance}

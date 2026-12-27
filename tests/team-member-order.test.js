@@ -18,7 +18,7 @@ test('Shelley Liu is listed once in the supervisor section immediately after Vis
     const heading = 'Lab manager';
     const groups = meetOurTeam.subcategories;
     assert.deepEqual(groups.map(group => group.name), [
-        'Lab Director', 'Faculty', 'Postdoctoral Researchers', 'Current PhD Students',
+        'Lab Director', 'Faculty', 'Advisory Panel', 'Postdoctoral Researchers', 'Current PhD Students',
         'Current MPhil Students', 'Visiting Scholars', heading, 'Research Finance Assistant',
         'Former Postdoctoral Researchers'
     ]);
@@ -55,9 +55,9 @@ test('Wang and Wong are listed only among former postdoctoral researchers', () =
     }
 });
 
-test('Mr. HUANG, Zuliang belongs to the 25 Spring cohort', () => {
+test('HUANG, Zuliang belongs to the 25 Spring cohort', () => {
     const member = membersIn('Current PhD Students').find(
-        item => item.title === 'Mr. HUANG, Zuliang'
+        item => item.title === 'HUANG, Zuliang'
     );
 
     assert.deepEqual(member.role[0], {
@@ -66,7 +66,7 @@ test('Mr. HUANG, Zuliang belongs to the 25 Spring cohort', () => {
     });
 });
 
-test('Mr. HE, Yuzhe starts in 26 Summer and Ms. BAI, Jiayi in 26 Fall', () => {
+test('HE, Yuzhe starts in 26 Summer and BAI, Jiayi in 26 Fall', () => {
     for (const [id, term] of [['phd26-heyuzhe', '26 Summer'], ['phd26-baijiayi', '26 Fall']]) {
         const member = membersIn('Current PhD Students').find(item => item.id === id);
         assert.ok(member, id);
@@ -81,24 +81,24 @@ test('current PhD students are ordered by entry cohort and then surname', () => 
     assert.deepEqual(
         membersIn('Current PhD Students').map(member => member.title),
         [
-            'Ms. LI, Tong',
-            'Mr. HUANG, Zuliang',
-            'Mr. LUO, Chenxiang',
-            'Mr. WANG, Haosheng',
-            'Mr. WANG, Jialiang',
-            'Mr. ZHANG, Yuchi',
-            'Ms. ZHAO, Yue',
-            'Mr. ZHOU, Yujie',
-            'Mr. DUAN, Juntao',
-            'Mr. HU, Jiaxiang',
-            'Mr. HE, Yuzhe',
-            'Mr. WANG, Bo',
-            'Ms. BAI, Jiayi',
-            'Mr. DUAN, Zehao',
-            'Mr. LIU, Yuheng',
-            'Ms. TAO, Yiying',
-            'Mr. ZHANG, Tao',
-            'Mr. LEI, Jiale'
+            'LI, Tong',
+            'HUANG, Zuliang',
+            'LUO, Chenxiang',
+            'WANG, Haosheng',
+            'WANG, Jialiang',
+            'ZHANG, Yuchi',
+            'ZHAO, Yue',
+            'ZHOU, Yujie',
+            'DUAN, Juntao',
+            'HU, Jiaxiang',
+            'HE, Yuzhe',
+            'WANG, Bo',
+            'BAI, Jiayi',
+            'DUAN, Zehao',
+            'LIU, Yuheng',
+            'TAO, Yiying',
+            'ZHANG, Tao',
+            'LEI, Jiale'
         ]
     );
 });
@@ -133,4 +133,19 @@ test('new profiles use their listed appointments and show only supplied portrait
 
 test('homepage preserves the approved category and member order from team data', () => {
     assert.doesNotMatch(indexHtml, /(?:members|subcategories)\.sort\s*\(/);
+});
+
+test('cards keep cohorts and degrees but not the schools granting them', () => {
+    for (const {name, members} of meetOurTeam.subcategories) {
+        for (const m of members) {
+            for (const {text} of m.role || []) {
+                if (!text.startsWith('PhD Student @ ')) assert.doesNotMatch(text, / @ /, m.id);
+                if (name.endsWith('Students')) assert.doesNotMatch(text, /University|Institute of Technology/, m.id);
+            }
+        }
+    }
+    const duan = membersIn('Current PhD Students').find(m => m.id === 'phd26-duanjuntao');
+    assert.deepEqual(duan.role.map(r => r.text), ['PhD Student @ 26 Spring', 'MEng & BEng']);
+    assert.match(duan.biography, /Huazhong University of Science and Technology/);
+    assert.ok(membersIn('Lab Director')[0].role.some(r => r.text.includes('City University of Hong Kong')));
 });
