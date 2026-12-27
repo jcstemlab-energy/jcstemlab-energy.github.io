@@ -3,7 +3,8 @@
  const captions=[
  ['City University of Hong Kong','香港城市大学','香港城市大學'],
  ['Run Run Shaw Creative Media Centre','邵逸夫创意媒体中心','邵逸夫創意媒體中心'],
- ['Yeung Kin Man Academic Building','杨建文学术楼','楊建文學術樓']];
+ ['Yeung Kin Man Academic Building','杨建文学术楼','楊建文學術樓'],
+ ['JC STEM Lab of Future Energy Systems','赛马会未来能源系统创科实验室','賽馬會未來能源系統創科實驗室']];
  const photos=[...track.children],wash=reel.querySelector('.wash');
  const still=matchMedia('(prefers-reduced-motion: reduce)');
  const soft=photos.map(el=>{const img=el.firstElementChild.cloneNode();wash.append(img);return img});

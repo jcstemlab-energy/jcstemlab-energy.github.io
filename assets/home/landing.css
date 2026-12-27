@@ -328,6 +328,7 @@ main :focus-visible,header :focus-visible{outline:3px solid #17285f;outline-offs
 .scene img{width:100%;height:100%;object-fit:cover;object-position:50% 52%}
 .scene:nth-child(2) img{object-position:50% 39%}
 .scene:nth-child(3) img{object-position:50% 54%}
+.scene:nth-child(4) img{object-position:50% 24%}
 .gallery-nav{position:absolute;inset:auto 0 0;color:#fff;background:linear-gradient(transparent,#17285fcc);padding:9% 3.4% 2.4%;display:flex;align-items:center;gap:2%;pointer-events:none}
 .slide-tools{display:flex;gap:8px;align-items:center;flex:none}
 .slide-tools button{pointer-events:auto;color:inherit;display:grid;place-items:center;width:44px;height:44px;transition:color .25s,transform .3s}
@@ -427,9 +428,14 @@ main :focus-visible,header :focus-visible{outline:3px solid #17285f;outline-offs
 #about .reel{position:relative;overflow:visible;min-height:0;width:100%;height:clamp(390px,35.6vw,570px);background:transparent;isolation:isolate}
 .wash,.window,.scene,.wash img{position:absolute;inset:0;overflow:hidden}
 .window{background:#e8eaef;isolation:isolate;box-shadow:0 8px 25px #17285f12}
-.wash{inset:-24% -60vw -31%;z-index:-1;pointer-events:none;mask-image:linear-gradient(transparent,#000 28%,#000 68%,transparent)}
-.wash img{width:max(100vw,1440px);height:100%;margin:auto;object-fit:cover;object-position:50% 50%;opacity:0;filter:grayscale(.58);transition:opacity .96s ease}
-.wash{opacity:.035}
+.wash{
+ inset:clamp(-64px,-3.5vw,-30px) calc(-3% - var(--key)) -134px -3%;
+ z-index:-1;pointer-events:none;opacity:.1;
+ mask-image:linear-gradient(transparent,#000 8%,#000 80%,transparent),
+            linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);
+ mask-composite:intersect
+}
+.wash img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .96s ease}
 .track{display:block;position:absolute;inset:0;transition:none}
 .scene{width:100%;height:100%;overflow:hidden}
 .scene img{transition:transform .36s ease}
@@ -480,7 +486,7 @@ main :focus-visible,header :focus-visible{outline:3px solid #17285f;outline-offs
  #about .note .expand{font-size:16px;margin-top:12px}
  #about .note .marks{padding-top:17px}
  #about+#research{padding-top:50px}
- .wash img{width:100vw}
+ .wash{inset:-18px -3% -42%}
 }
 @media(prefers-reduced-motion:reduce){#about .note{transform:none!important}}
 
@@ -502,7 +508,10 @@ main :focus-visible,header :focus-visible{outline:3px solid #17285f;outline-offs
 .stop:after{width:18px;height:18px;border:1px solid currentColor;opacity:0;transform:scale(.6);transition:transform .35s,opacity .35s}
 .stop[aria-current=true]:before,.stop:hover:before{background:currentColor;transform:scale(1.08)}
 .stop[aria-current=true]:after{opacity:.68;transform:none}
-#about .note.reading{width:min(880px,calc(96% - 290px))}
+#about .note.reading{width:min(880px,calc(96% - 316px))}
+@media(min-width:741px){
+ #about .note.reading{margin-top:clamp(-98px,-6vw,-48px)}
+}
 #about .note:before{
   background-image:linear-gradient(90deg,#616d920c 1px,transparent 1px),linear-gradient(#616d920c 1px,transparent 1px);
   background-size:14px 14px;mask-image:linear-gradient(109deg,#000 0%,#0005 35%,#0002 59%,#000a 96%)
@@ -510,7 +519,7 @@ main :focus-visible,header :focus-visible{outline:3px solid #17285f;outline-offs
 @media(max-width:1100px){
  #about .slide-tools{gap:4px;left:2.5%;padding-inline:5px}
  #about .slide-tools .stop{width:32px}
- #about .note.reading{width:calc(97.5% - 238px);padding:35px}
+ #about .note.reading{width:calc(97.5% - 270px);padding:35px}
 }
 @media(max-width:740px){
  #about .mount{width:100%}
@@ -803,7 +812,7 @@ footer#contact{background:#17285f}
 }
 #team .director-portrait{
  --ease:cubic-bezier(.19,.75,.15,1);
- position:relative;isolation:isolate;display:block;padding-left:4.5%;color:var(--title);
+ position:relative;isolation:isolate;display:block;padding-left:4.5%;color:var(--title);scroll-margin-top:112px;
 }
 #team .print{
  position:relative;overflow:hidden;aspect-ratio:1.37;
@@ -812,17 +821,17 @@ footer#contact{background:#17285f}
 }
 #team .print img{object-position:86% 40%;transition:transform calc(.88s * var(--hover-scale, 1)) var(--ease)}
 #team .director-portrait aside{
- position:relative;z-index:1;border:0;width:max-content;max-width:96%;
+ position:relative;z-index:1;border:0;width:max-content;max-width:105%;
  margin:clamp(-54px,-3.18vw,-25px) 0 0 -4.72%;
- background:linear-gradient(118deg,#ffffff,#fdfdfd 97%);padding:clamp(18px,1.6vw,28px) clamp(21px,2.2vw,38px);
+ background:linear-gradient(118deg,#ffffff,#fdfdfd 97%);padding:clamp(18px,1.6vw,28px) clamp(16px,1.55vw,26px);
  box-shadow:0 16px 29px -19px #17285f59,0 3px 8px #17285f10;
  transition:transform calc(.6s * var(--hover-scale, 1)) var(--ease),box-shadow calc(.6s * var(--hover-scale, 1)) var(--ease);
 }
 #team .director-portrait small{color:#485581;font-size:clamp(13px,1.02vw,17px);letter-spacing:.14em;line-height:1.3}
 #team .director-portrait h3{margin:.24em 0 .15em;font-size:clamp(23px,2.14vw,35px);display:block;line-height:1.25;transition:color calc(.4s * var(--hover-scale, 1))}
-#team .director-portrait p{font-size:clamp(15px,1.23vw,20px);line-height:1.4;color:#494949;text-wrap:balance;margin:0}
-#team:lang(en) .director-portrait p span+span::before{content:"· "}
-#team:lang(zh) .director-portrait p span{display:block}
+#team .director-portrait p{font-size:clamp(14px,1.14vw,18px);line-height:1.42;color:#494949;text-wrap:balance;margin:0}
+#team .director-portrait p+p{margin-top:.18em}
+#team .director-portrait p:nth-of-type(3){margin-top:.6em}
 #team:lang(zh) .director-portrait aside{margin-top:clamp(-92px,-5.8vw,-38px);padding:1.3em 2em}
 #team .director-portrait:is(:hover,:focus-visible) h3{color:var(--drift)}
 #team .director-portrait:is(:hover,:focus-visible) aside{transform:translate(-3px,-5px);box-shadow:0 21px 28px -16px #17285f42,0 4px 8px #17285f12}
@@ -870,6 +879,11 @@ footer#contact{background:#17285f}
  #team .director-portrait h3{font-size:clamp(21px,2.35vw,25px)}
  #team .director-portrait p{font-size:14.5px}
 }
+@media(min-width:841px) and (max-width:1199px){
+ #team:lang(en) .monograph{grid-template-columns:minmax(0,50%) minmax(0,1fr);gap:4%;padding-right:2%}
+ #team:lang(en) .director-portrait aside{max-width:105%;padding-inline:14px}
+ #team:lang(en) .director-portrait p{font-size:14px}
+}
 @media(max-width:840px){
  #team{scroll-margin-top:12px}
  #team .monograph{grid-template-columns:100%;gap:24px;padding:0 0 52px}
@@ -898,7 +912,7 @@ footer#contact{background:#17285f}
  #team .print{aspect-ratio:1.46}
  #team .director-portrait small{font-size:12px;letter-spacing:.115em}
  #team .director-portrait p{font-size:clamp(14px,3.69vw,16px)}
- #team:lang(zh) .director-portrait aside{padding:13px 19px;margin-top:-11vw;max-width:max(65%,210px)}
+ #team:lang(zh) .director-portrait aside{padding:13px 15px;margin-top:-11vw}
  #team .wind-row summary{line-height:1.24;gap:.27em}
  #team .wind-row summary strong{max-width:calc(100% - 1.4em)}
  #team .wind-row summary strong{text-wrap:balance}

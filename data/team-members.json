@@ -15,23 +15,23 @@
                   "highlighted": true
                 },
                 {
-                  "text": "Chair Professor and Head",
+                  "text": "Chair Professor of Electrical Engineering",
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
-                  "highlighted": false
-                },
-                {
-                  "text": "Fellow of the Hong Kong Academy of Engineering",
+                  "text": "Head, Department of Electrical Engineering, City University of Hong Kong",
                   "highlighted": true
                 },
                 {
-                  "text": "Fellow IEEE",
+                  "text": "Fellow of the Hong Kong Academy of Engineering (HKAE)",
                   "highlighted": true
                 },
                 {
-                  "text": "Fellow HKIE",
+                  "text": "Fellow of the Institute of Electrical and Electronics Engineers (IEEE)",
+                  "highlighted": true
+                },
+                {
+                  "text": "Fellow of the Hong Kong Institution of Engineers (HKIE)",
                   "highlighted": true
                 }
               ],

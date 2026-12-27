@@ -44,8 +44,18 @@ test('every public page shares one mirror field at 20% of the preview strength',
     assert.ok(!read('assets/home/landing.css').includes('grid-map.webp'));
 });
 
-test('home uses the campus reel, name index and four interactive research cards', () => {
-    assert.equal((home.match(/class="scene"/g)||[]).length,3);
+test('About keeps the three campus photos and adds the lab photo with its own stop and 10% backdrop', () => {
+    const reel = home.match(/<div class="reel"[\s\S]*?<article class="note">/)[0];
+    const photos = [...reel.matchAll(/class="scene"[^>]*><img[^>]*src="assets\/home\/([^"]+)"/g)].map(m => m[1]);
+    assert.deepEqual(photos, ['campus-cityu.webp', 'campus-shaw.webp', 'campus-yeung.webp', 'campus-lab.jpg']);
+    for (const photo of photos) assert.ok(fs.existsSync(path.join(__dirname, '../assets/home', photo)), photo);
+    assert.equal((reel.match(/class="stop"/g) || []).length, photos.length);
+    assert.equal((reel.match(/class="scene" aria-hidden="false"/g) || []).length, 1);
+    assert.ok(reel.includes('class="wash" aria-hidden="true"'));
+    assert.match(read('assets/home/landing.css'), /\.wash\s*\{[^}]*opacity:\s*(?:0?\.1|10%)[;}]/);
+});
+
+test('home uses the name index and four interactive research cards', () => {
     assert.equal((home.match(/class="toggle"/g)||[]).length,4);
     for (const cls of ['wind-index','gather','to-team','expand','slide-tools'])
         assert.ok(home.includes('class="' + cls + '"'), cls);

@@ -326,6 +326,8 @@ h2{font-size:1.83rem}p{font-size:1rem}.ruled{margin-bottom:25px;gap:14px}.ruled 
 :is(#director,#lab-manager,#research-finance-assistant) .bio{padding:0}
 :is(#director,#lab-manager,#research-finance-assistant) h3{font-size:clamp(1.5rem,2.2vw,2.1rem)}
 #director .director-label{display:block;font-size:.9rem;color:var(--primary);font-weight:600;text-transform:uppercase;letter-spacing:.12em;margin-bottom:13px}
+#director .bio p{text-wrap:balance}
+@media(max-width:360px){#director:lang(zh) .bio p{font-size:clamp(14px,4.4vw,16px)}}
 :is(#director,#lab-manager,#research-finance-assistant) p{font-size:1.08rem}
 :is(#director,#lab-manager,#research-finance-assistant) .addresses{padding-top:18px}
 @media(max-width:1080px){.members{grid-template-columns:repeat(3,minmax(0,1fr))}}
