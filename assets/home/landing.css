@@ -831,7 +831,6 @@ footer#contact{background:#17285f}
 #team .director-portrait h3{margin:.24em 0 .15em;font-size:clamp(23px,2.14vw,35px);display:block;line-height:1.25;transition:color calc(.4s * var(--hover-scale, 1))}
 #team .director-portrait p{font-size:clamp(14px,1.14vw,18px);line-height:1.42;color:#494949;text-wrap:balance;margin:0}
 #team .director-portrait p+p{margin-top:.18em}
-#team .director-portrait p:nth-of-type(3){margin-top:.6em}
 #team:lang(zh) .director-portrait aside{margin-top:clamp(-92px,-5.8vw,-38px);padding:1.3em 2em}
 #team .director-portrait:is(:hover,:focus-visible) h3{color:var(--drift)}
 #team .director-portrait:is(:hover,:focus-visible) aside{transform:translate(-3px,-5px);box-shadow:0 21px 28px -16px #17285f42,0 4px 8px #17285f12}

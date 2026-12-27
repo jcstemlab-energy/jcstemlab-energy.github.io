@@ -195,7 +195,7 @@ test('Shelley Liu biography uses the updated funding and intellectual property w
     assert.match(translate(responsibilities, 'zh-Hant'), /知識產權管理與轉化.*等職務。$/);
 });
 
-test('the director card lists each profile role separately, with full fellowship names and acronyms', () => {
+test('the homepage omits only the department head role and keeps the director’s full fellowships', () => {
     const { translate, registerProfiles } = createTranslator(content);
     registerProfiles(team);
     const member = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members))
@@ -204,7 +204,10 @@ test('the director card lists each profile role separately, with full fellowship
     const portrait = home.match(/class="director-portrait"[\s\S]*?<\/aside>/)[0];
     assert.ok(portrait.includes('id="member-' + member.id + '"'), 'home card is the return target from the profile');
     const lines = [...portrait.matchAll(/<(?:small|p)>([^<]+)<\/(?:small|p)>/g)].map(row => row[1]);
-    assert.deepEqual(lines, member.role.map(role => role.text));
+    const head = 'Head, Department of Electrical Engineering, City University of Hong Kong';
+    const roles = member.role.map(role => role.text);
+    assert.ok(roles.includes(head), 'the directory and profile still list the department head role');
+    assert.deepEqual(lines, roles.filter(text => text !== head));
     for (const [text, hans, hant] of [
         ['Fellow of the Hong Kong Academy of Engineering (HKAE)', '香港工程院（HKAE）院士', '香港工程院（HKAE）院士'],
         ['Fellow of the Institute of Electrical and Electronics Engineers (IEEE)', '电气与电子工程师协会（IEEE）会士', '電機及電子工程師學會（IEEE）會士'],
