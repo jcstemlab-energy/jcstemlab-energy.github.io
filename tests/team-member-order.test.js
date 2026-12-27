@@ -34,15 +34,15 @@ test('postdoctoral researchers follow the approved order', () => {
         [
             'Dr. JIA, Yubin',
             'Dr. ZHANG, Zhijun',
-            'Dr. HUANG, Sunhua',
             'Dr. CHENG, Yuheng',
+            'Dr. ZHENG, Zuqing',
             'Dr. LIN, Zhihao',
             'Dr. LIU, Boxin',
             'Dr. MENG, Xiangyu',
             'Dr. MI, Zhongjie',
             'Dr. PAN, Chunyang',
             'Dr. ZHAO, Qianlin',
-            'Dr. ZHENG, Zuqing'
+            'Dr. HUANG, Sunhua'
         ]
     );
 });
