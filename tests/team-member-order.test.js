@@ -160,6 +160,7 @@ test('cards keep cohorts and degrees but not the schools granting them', () => {
     }
     const duan = membersIn('Current PhD Students').find(m => m.id === 'phd26-duanjuntao');
     assert.deepEqual(duan.role.map(r => r.text), ['PhD Student @ 26 Spring', 'MEng & BEng']);
-    assert.match(duan.biography, /Huazhong University of Science and Technology/);
+    assert.match(duan.biography, /B\.Eng\. and M\.Eng\. degrees in 2022 and 2025/);
+    assert.match(duan.biography, /under the supervision of Prof\. Zhao Yang Dong/);
     assert.ok(membersIn('Lab Director')[0].role.some(r => r.text.includes('City University of Hong Kong')));
 });

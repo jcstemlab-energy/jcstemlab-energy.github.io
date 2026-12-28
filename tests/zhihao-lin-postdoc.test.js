@@ -33,7 +33,7 @@ test('Dr. LIN, Zhihao has the supplied postdoctoral profile details', () => {
     assert.deepEqual(member.role, [
         { text: 'Postdoctoral Fellow', highlighted: true },
         {
-            text: 'Department of Electrical Engineering, City University of Hong Kong',
+            text: 'Department of Electrical Engineering',
             highlighted: false
         }
     ]);
@@ -60,7 +60,7 @@ test('Dr. LIN, Zhihao has the supplied postdoctoral profile details', () => {
     ]);
     assert.equal(
         member.biography,
-        'Zhihao Lin received his Ph.D. degree in energy technology from Aalborg University, Aalborg, Denmark, in 2025. He is currently a postdoctoral fellow in the Department of Electrical Engineering at the City University of Hong Kong. His research focuses on topologies and control, multi-objective design optimization, condition monitoring and fault diagnosis for power electronics.'
+        'Zhihao Lin received his Ph.D. degree in energy technology in 2025. He is currently a postdoctoral fellow in the Department of Electrical Engineering. His research focuses on topologies and control, multi-objective design optimization, condition monitoring and fault diagnosis for power electronics.'
     );
     assert.equal(member.last_name, 'linzhihao');
     assert.ok(fs.existsSync(path.join(root, member.avatar)));

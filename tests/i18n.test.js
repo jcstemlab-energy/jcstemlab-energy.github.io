@@ -245,6 +245,41 @@ test('Chaojie Li and Sunhua Huang have no school details in public data or trans
     }
 });
 
+test('the director and faculty keep their university affiliations and translated biographies', () => {
+    const { translate, registerProfiles } = createTranslator(content);
+    registerProfiles(team);
+    const members = team.categories.flatMap(c => c.subcategories.flatMap(g => g.members));
+    for (const [id, en, hans, hant] of [
+        ['faculty-zydong', 'City University of Hong Kong', '香港城市大学', '香港城市大學'],
+        ['faculty-xuzhao', 'The Hong Kong Polytechnic University', '香港理工大学', '香港理工大學']
+    ]) {
+        const m = members.find(member => member.id === id);
+        assert.ok(m.role.some(r => r.text.includes(en)), id);
+        assert.ok(m.biography.includes(en), id);
+        assert.ok(translate(m.biography, 'zh-Hans').includes(hans), id);
+        assert.ok(translate(m.biography, 'zh-Hant').includes(hant), id);
+    }
+});
+
+test('non-faculty roles and biographies omit school names in all three languages', () => {
+    const { translate } = createTranslator(content);
+    const school = /\b(?:universit(?:y|ies)|college|school|institute of technology|CityU(?:HK)?|PolyU|UNSW|NTU|HKUST|Stanford|Clare Hall)\b|大[学學]|[学學]校|城大|分校/i;
+    for (const { name, members } of team.categories.flatMap(c => c.subcategories)) {
+        if (name === 'Lab Director' || name === 'Faculty') continue;
+        for (const member of members) {
+            const bio = content.biographies[member.id];
+            for (const text of [member.biography, ...bio['zh-Hans'], ...bio['zh-Hant']]) {
+                assert.doesNotMatch(text, school, member.id);
+            }
+            for (const role of member.role || []) {
+                for (const lang of ['en', 'zh-Hans', 'zh-Hant']) {
+                    assert.doesNotMatch(translate(role.text, lang), school, member.id);
+                }
+            }
+        }
+    }
+});
+
 test('every current member has complete simplified and traditional profile translations', () => {
     const { translate, registerProfiles } = createTranslator(content);
     registerProfiles(team);

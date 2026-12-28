@@ -33,7 +33,7 @@ test('Dr. JIA, Yubin has the corrected supplied profile details', () => {
     assert.deepEqual(member.role, [
         { text: 'Postdoctoral Fellow', highlighted: true },
         {
-            text: 'Department of Electrical Engineering, City University of Hong Kong',
+            text: 'Department of Electrical Engineering',
             highlighted: false
         }
     ]);

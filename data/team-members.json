@@ -547,7 +547,7 @@
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -570,7 +570,7 @@
                 "Power System Control and Optimization",
                 "AI in Power Systems"
               ],
-              "biography": "Yubin Jia received the B.Eng. and M.Eng. degrees from North China Electric Power University, Beijing, China, in 2012 and 2015, respectively, and the Ph.D. degree in Control Science and Engineering from the School of Automation, Southeast University, Nanjing, China, in December 2020.\n\nSince 2025, he has been a Postdoctoral Fellow with the Department of Electrical Engineering, City University of Hong Kong, Hong Kong SAR, China. From 2018 to 2020, he was a visiting Ph.D. student with the School of Electrical Engineering and Telecommunications, The University of New South Wales, Sydney, NSW, Australia. His research interests include model predictive control, power systems, distributed control, and data-driven control.",
+              "biography": "Yubin Jia received the B.Eng. and M.Eng. degrees in 2012 and 2015, respectively, and the Ph.D. degree in Control Science and Engineering in December 2020.\n\nSince 2025, he has been a Postdoctoral Fellow in the Department of Electrical Engineering. From 2018 to 2020, he was a visiting Ph.D. student in Australia. His research interests include model predictive control, power systems, distributed control, and data-driven control.",
               "education": [
                 {
                   "degree": "PhD in Control Science and Engineering",
@@ -626,7 +626,7 @@
                 "Optimal operation of power system",
                 "energy storage system and electric vehicles"
               ],
-              "biography": "Zhijun Zhang (Member, IEEE) received the Ph.D. degree in information acquisition and control from the Nanjing University of Posts and Telecommunications, Nanjing, China, in 2022. He is currently a postdoctoral fellow with City University of Hong Kong, Hong Kong. From 2023 to 2025, he was successively a research fellow at the school of Electrical and Electronic Engineering, Nanyang Technological University, Singapore. His current research interests include optimal operation of power system, energy storage system and electric vehicles.",
+              "biography": "Zhijun Zhang (Member, IEEE) received his Ph.D. in information acquisition and control in 2022. He is currently a postdoctoral fellow. From 2023 to 2025, he was a research fellow in electrical and electronic engineering in Singapore. His current research interests include optimal operation of power system, energy storage system and electric vehicles.",
               "education": [
                 {
                   "degree": "Ph.D. degree in Information Acquisition and Control",
@@ -655,7 +655,7 @@
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -673,7 +673,7 @@
                 "AI for Power and Energy Systems",
                 "Smart Energy Management"
               ],
-              "biography": "Dr. Yuheng Cheng is a Postdoctoral Fellow in the Department of Electrical Engineering at City University of Hong Kong. He received his Ph.D. degree in Computer Information Engineering from The Chinese University of Hong Kong, Shenzhen. He received his M.Sc. degree in Information Technology from The Hong Kong University of Science and Technology and his B.Eng. degree in Software Engineering from the University of Electronic Science and Technology of China.\n\nHis research interests include artificial intelligence for power and energy systems, power system operation and dispatch, electricity markets, smart energy management. His recent research focuses on developing LLM-based and multi-agent approaches for power dispatch, electricity market modelling and simulation, reliable AI-assisted decision-making, and intelligent energy management.\n\nBefore pursuing his Ph.D., he worked as an NLP Algorithm Engineer at Tencent FinTech and as an NLP Researcher at SenseTime.",
+              "biography": "Dr. Yuheng Cheng is a Postdoctoral Fellow in the Department of Electrical Engineering. He holds a Ph.D. in Computer Information Engineering, an M.Sc. in Information Technology and a B.Eng. in Software Engineering.\n\nHis research interests include artificial intelligence for power and energy systems, power system operation and dispatch, electricity markets, smart energy management. His recent research focuses on developing LLM-based and multi-agent approaches for power dispatch, electricity market modelling and simulation, reliable AI-assisted decision-making, and intelligent energy management.\n\nBefore pursuing his Ph.D., he worked as an NLP Algorithm Engineer at Tencent FinTech and as an NLP Researcher at SenseTime.",
               "education": [
                 {
                   "degree": "PhD in Computer Information Engineering",
@@ -737,7 +737,7 @@
                 "Distributed Optimization",
                 "Game Theory"
               ],
-              "biography": "Dr. Zuqing Zheng received his B.S. degree in Electrical Engineering and Automation from Hubei Normal University, Hubei, China, in 2018, and his M.E. degree in Signal and Information Processing from the School of Electronic and Information Engineering, Southwest University, Chongqing, China. He received his Ph.D. degree in Control Science and Engineering from the School of Automation, Central South University, in 2026. In 2026, he joined the Department of Electrical Engineering at City University of Hong Kong as a Postdoctoral Fellow. His research interests focus on microgrid modeling, energy management, distributed optimization, and game-theoretic approaches in power systems.",
+              "biography": "Dr. Zuqing Zheng received his B.S. degree in Electrical Engineering and Automation in 2018, and his M.E. degree in Signal and Information Processing. He received his Ph.D. degree in Control Science and Engineering in 2026. In 2026, he joined the Department of Electrical Engineering as a Postdoctoral Fellow. His research interests focus on microgrid modeling, energy management, distributed optimization, and game-theoretic approaches in power systems.",
               "education": [
                 {
                   "degree": "PhD in Control Science and Engineering",
@@ -767,7 +767,7 @@
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -785,7 +785,7 @@
                 "Reliability-Oriented Multi-Objective Design",
                 "Condition Monitoring and Fault Diagnosis"
               ],
-              "biography": "Zhihao Lin received his Ph.D. degree in energy technology from Aalborg University, Aalborg, Denmark, in 2025. He is currently a postdoctoral fellow in the Department of Electrical Engineering at the City University of Hong Kong. His research focuses on topologies and control, multi-objective design optimization, condition monitoring and fault diagnosis for power electronics.",
+              "biography": "Zhihao Lin received his Ph.D. degree in energy technology in 2025. He is currently a postdoctoral fellow in the Department of Electrical Engineering. His research focuses on topologies and control, multi-objective design optimization, condition monitoring and fault diagnosis for power electronics.",
               "education": [
                 {
                   "degree": "PhD in Energy Technology",
@@ -800,7 +800,7 @@
               "title": "Dr. LIU, Boxin",
               "role": [
                 { "text": "Postdoctoral Research Fellow", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/liuboxin.jpg",
               "avatarPosition": "center 15%",
@@ -817,7 +817,7 @@
                 { "degree": "PhD in Electrical Engineering", "institution": "Zhejiang University", "year": "2020-2026" },
                 { "degree": "Bachelor in Electrical Engineering", "institution": "Hefei University of Technology", "year": "2016-2020" }
               ],
-              "biography": "Boxin Liu received the B.Sc. degree in electrical engineering and automation from Hefei University of Technology, Hefei, China, in 2020, and the Ph.D. degree in electrical engineering from Zhejiang University, Hangzhou, China, in 2026. Since July 2026, Boxin Liu has been a Postdoctoral Research Fellow in the Department of Electrical Engineering, City University of Hong Kong, under the supervision of Prof. Yue Zhu. His research interests include transient analysis and control of grid-connected power electronic converters.",
+              "biography": "Boxin Liu received the B.Sc. degree in electrical engineering and automation in 2020, and the Ph.D. degree in electrical engineering in 2026. Since July 2026, Boxin Liu has been a Postdoctoral Research Fellow in the Department of Electrical Engineering, under the supervision of Prof. Yue Zhu. His research interests include transient analysis and control of grid-connected power electronic converters.",
               "last_name": "liuboxin"
             },
             {
@@ -825,7 +825,7 @@
               "title": "Dr. MENG, Xiangyu",
               "role": [
                 { "text": "Postdoctoral Research Fellow", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/mengxiangyu.png",
               "avatarPosition": "center top",
@@ -844,7 +844,7 @@
                 { "degree": "PhD in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2019 - 2025" },
                 { "degree": "BSc in Electrical Engineering", "institution": "Lanzhou Jiaotong University", "year": "2015 - 2019" }
               ],
-              "biography": "Dr. MENG Xiangyu received the Ph.D. degree in Electrical Engineering from Southwest Jiaotong University, China, in 2025. From January 2024 to January 2025, Dr. Meng was a visiting Ph.D. student at The University of Manchester, U.K. Since August 2025, Dr. Meng has been a Postdoctoral Research Fellow with the Department of Electrical Engineering, City University of Hong Kong, supervised by Prof. Yue Zhu. Research interests include converter-dominated power system stability, railway–power-grid interactions, solid-state transformer modelling and control, resilient DC microgrids, and data-driven identification and stability assessment.",
+              "biography": "Dr. MENG Xiangyu received the Ph.D. degree in Electrical Engineering in 2025. From January 2024 to January 2025, Dr. Meng was a visiting Ph.D. student in the UK. Since August 2025, Dr. Meng has been a Postdoctoral Research Fellow with the Department of Electrical Engineering, supervised by Prof. Yue Zhu. Research interests include converter-dominated power system stability, railway–power-grid interactions, solid-state transformer modelling and control, resilient DC microgrids, and data-driven identification and stability assessment.",
               "last_name": "mengxiangyu"
             },
             {
@@ -852,7 +852,7 @@
               "title": "Dr. MI, Zhongjie",
               "role": [
                 { "text": "Postdoctoral Research Fellow", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/mizhongjie.jpg",
               "avatarPosition": "center 15%",
@@ -869,7 +869,7 @@
                 { "degree": "PhD in Cyberspace Security", "institution": "Shanghai Jiao Tong University", "year": "2018-2025" },
                 { "degree": "BSc in Information Security", "institution": "Shanghai Jiao Tong University", "year": "2014-2018" }
               ],
-              "biography": "Zhongjie Mi received the Ph.D. degree in Cyberspace Security from Shanghai Jiao Tong University, Shanghai, China, in 2025. He is currently a Postdoctoral Fellow with the Department of Electrical Engineering, City University of Hong Kong, Hong Kong SAR, China. His research interests include multimedia forensics, generative models and proactive defense against identity misuse.",
+              "biography": "Zhongjie Mi received the Ph.D. degree in Cyberspace Security in 2025. He is currently a Postdoctoral Fellow with the Department of Electrical Engineering. His research interests include multimedia forensics, generative models and proactive defense against identity misuse.",
               "last_name": "mizhongjie"
             },
             {
@@ -881,7 +881,7 @@
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -906,7 +906,7 @@
                 "Renewable Energy System",
                 "Artificial Intelligence"
               ],
-              "biography": "Chunyang Pan received the B.E. degree in electrical engineering from the Huazhong University of Science and Technology, Hubei, China, in 2019, and the M.S. degree in electrical and computer engineering from the State University of New York at Binghamton, Binghamton, NY, USA, in 2020. In 2026, he received the Ph.D. degree in electrical engineering with the School of Electronic Information and Electrical Engineering, Shanghai Jiao Tong University, Shanghai, China. His research interests include power system planning and operation, renewable energy system, and artificial intelligence.",
+              "biography": "Chunyang Pan received the B.E. degree in electrical engineering in 2019, and the M.S. degree in electrical and computer engineering in 2020. In 2026, he received the Ph.D. degree in electrical engineering. His research interests include power system planning and operation, renewable energy system, and artificial intelligence.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -931,7 +931,7 @@
               "title": "Dr. ZHAO, Qianlin",
               "role": [
                 { "text": "Postdoctoral Research Fellow", "highlighted": true },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/zhaoqianlin.jpg",
               "avatarPosition": "center 15%",
@@ -947,7 +947,7 @@
                 { "degree": "PhD in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2020-2026" },
                 { "degree": "Bachelor in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2016-2020" }
               ],
-              "biography": "Qianlin Zhao received the B.S. and Ph.D. degrees from Southwest Jiaotong University, Chengdu, China, in 2020 and 2026, respectively. From July 2025 to January 2026, she was a visiting Ph.D. student at Nanyang Technological University. Since September 2026, Qianlin Zhao has been a Postdoctoral Research Fellow in the Department of Electrical Engineering, City University of Hong Kong, under the supervision of Prof. Yue Zhu. Her research interests include frequency response control of variable speed pumped storage, and the stability of converter-dominated power systems.",
+              "biography": "Qianlin Zhao received the B.S. and Ph.D. degrees in 2020 and 2026, respectively. From July 2025 to January 2026, she undertook a research visit as a Ph.D. student. Since September 2026, Qianlin Zhao has been a Postdoctoral Research Fellow in the Department of Electrical Engineering, under the supervision of Prof. Yue Zhu. Her research interests include frequency response control of variable speed pumped storage, and the stability of converter-dominated power systems.",
               "last_name": "zhaoqianlin"
             }
           ]
@@ -988,7 +988,7 @@
                 "Electricity market",
                 "AI-driven solutions for power systems"
               ],
-              "biography": "Ms. LI Tong is currently pursuing the Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong, Hong Kong SAR, China. She received the B.Eng. degree in Electrical Engineering and Automation from Southwest University, Chongqing, China, in 2024. Her research interests include multi-energy system optimization, electricity market, and AI-driven solutions for power systems.",
+              "biography": "Ms. LI Tong is currently pursuing the Ph.D. degree in the Department of Electrical Engineering. She received the B.Eng. degree in Electrical Engineering and Automation in 2024. Her research interests include multi-energy system optimization, electricity market, and AI-driven solutions for power systems.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1037,7 +1037,7 @@
                 "Electricity market",
                 "Microgrid"
               ],
-              "biography": "Mr. HUANG Zuliang received the B.Eng. and M.Eng. degrees in electrical engineering from Central South University, Changsha, China, in 2021 and 2024, respectively. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering at the City University of Hong Kong. His research interests include optimization of virtual power plants, the electricity market, and distributed control of microgrids.",
+              "biography": "Mr. HUANG Zuliang received the B.Eng. and M.Eng. degrees in electrical engineering in 2021 and 2024, respectively. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering. His research interests include optimization of virtual power plants, the electricity market, and distributed control of microgrids.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1114,7 +1114,7 @@
                 "Renewable Energy Forecasting",
                 "Uncertainty Quantification in Power Systems"
               ],
-              "biography": "Mr. Haosheng WANG received the B.Sc. degree in New Energy Science and Engineering from The Chinese University of Hong Kong, Shenzhen, China, in 2025. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong, where he conducts research at the JC STEM Lab of Future Energy Systems under the supervision of Prof. Zhao Yang Dong.\n\nHis research focuses on data-driven forecasting and intelligent operation of power systems, with particular emphasis on electric vehicle (EV) charging demand forecasting. He investigates personalized federated learning and transfer learning methods to address spatial heterogeneity and data scarcity across charging networks. His recent work explores short-term charging demand forecasting in newly monitored regions with limited historical observations, as well as online prediction of the onset, duration, and energy requirements of regional charging peaks.\n\nHis broader research interests include renewable energy forecasting, uncertainty quantification, and the integration of electric vehicles into smart grids.",
+              "biography": "Mr. Haosheng WANG received the B.Sc. degree in New Energy Science and Engineering in 2025. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering and conducts research at the JC STEM Lab of Future Energy Systems under the supervision of Prof. Zhao Yang Dong.\n\nHis research focuses on data-driven forecasting and intelligent operation of power systems, with particular emphasis on electric vehicle (EV) charging demand forecasting. He investigates personalized federated learning and transfer learning methods to address spatial heterogeneity and data scarcity across charging networks. His recent work explores short-term charging demand forecasting in newly monitored regions with limited historical observations, as well as online prediction of the onset, duration, and energy requirements of regional charging peaks.\n\nHis broader research interests include renewable energy forecasting, uncertainty quantification, and the integration of electric vehicles into smart grids.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1154,7 +1154,7 @@
                 { "degree": "PhD in Computer Science and Technology", "institution": "Harbin Institute of Technology", "year": "2023 - Now" },
                 { "degree": "BEng in Software Engineering", "institution": "Dalian University of Technology", "year": "2019 - 2023" }
               ],
-              "biography": "Jialiang Wang is a joint Ph.D. student in the Department of Electrical Engineering at City University of Hong Kong and the Faculty of Computing at Harbin Institute of Technology, advised by Prof. Haoliang Li and Prof. Xianming Liu. He received his B.Eng. degree in Software Engineering from Dalian University of Technology in 2023. His research interests focus on trustworthy machine learning, particularly learning with imperfect data, learning with noisy labels, self-supervised learning, and LLM post-training.",
+              "biography": "Jialiang Wang is a joint Ph.D. student supervised by Prof. Haoliang Li and Prof. Xianming Liu. He received his B.Eng. in Software Engineering in 2023. His research interests focus on trustworthy machine learning, particularly learning with imperfect data, learning with noisy labels, self-supervised learning, and LLM post-training.",
               "last_name": "wangjialiang"
             },
             {
@@ -1193,7 +1193,7 @@
                 "Power System Economics",
                 "Electricity and Carbon Markets"
               ],
-              "biography": "Mr. ZHANG Yuchi is currently a Ph.D. student in the Department of Electrical Engineering at City University of Hong Kong. He received his Bachelor of Economics degree in Finance from Zhengzhou University in 2019, the Master of Finance degree from the University of Melbourne in 2021, and the Master of Applied Econometrics degree from Monash University in 2024. His current research interests include energy systems modeling, power system economics, and electricity and carbon market mechanisms.",
+              "biography": "Mr. ZHANG Yuchi is currently a Ph.D. student in the Department of Electrical Engineering. He received his Bachelor of Economics degree in Finance in 2019, the Master of Finance degree in 2021, and the Master of Applied Econometrics degree in 2024. His current research interests include energy systems modeling, power system economics, and electricity and carbon market mechanisms.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1239,7 +1239,7 @@
                 { "degree": "MSc in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2017-2020" },
                 { "degree": "B.Eng in Electrical Engineering", "institution": "Southwest Jiaotong University", "year": "2013-2017" }
               ],
-              "biography": "Yue Zhao received the B.S. and M.S. degrees in electrical engineering from Southwest Jiaotong University, Chengdu, China, in 2017 and 2020, respectively. From 2020 to 2025, she was an engineer with the Inner Mongolia Electric Power Research Institute Co., LTD. Currently, she is pursuing the Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong, Hong Kong SAR, China. Her research interest includes the stability of renewable energy-dominated power system.",
+              "biography": "Yue Zhao received the B.S. and M.S. degrees in electrical engineering in 2017 and 2020, respectively. From 2020 to 2025, she was an engineer with the Inner Mongolia Electric Power Research Institute Co., LTD. Currently, she is pursuing the Ph.D. degree in the Department of Electrical Engineering. Her research interest includes the stability of renewable energy-dominated power system.",
               "last_name": "zhaoyue"
             },
             {
@@ -1275,7 +1275,7 @@
                 "New Power System",
                 "Energy Economy"
               ],
-              "biography": "Mr. ZHOU Yujie recieved the B.S.c degree in Electrical Engineering & Automation from Shanghai University of Electric Power in 2025 with a focus on power systems and green energy research. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering at the City University of Hong Kong.Boasted 4 published papers (3 first-author) in core journals/international conferences and 2 accepted first-inventor patents, covering \"Double Carbon\" energy economy, power system operation, and distribution network monitoring.\n\nHis research interests include Power System Resilience optimization ,New Power System and Energy Economy.",
+              "biography": "Mr. ZHOU Yujie received his B.Sc. degree in Electrical Engineering & Automation in 2025 with a focus on power systems and green energy research. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering. He has published four papers in journals and conference proceedings, three as first author, and is the first inventor on two patent applications accepted for review. His work covers \"Double Carbon\" energy economy, power system operation, and distribution network monitoring.\n\nHis research interests include power system resilience optimisation, new power systems and energy economics.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1325,7 +1325,7 @@
                 "Electric Vehicle Charging Scheduling",
                 "Learning to Optimize (L2O) for AI Data Centers"
               ],
-              "biography": "Mr. Juntao DUAN received the B.Eng. and M.Eng. degrees from the School of Artificial Intelligence and Automation, Huazhong University of Science and Technology, Wuhan, China, in 2022 and 2025, respectively. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong, where he conducts research at the JC STEM Lab of Future Energy Systems under the supervision of Prof. Zhao Yang Dong. He has published eight papers in international journals and conference proceedings, including three as first author. He also serves as a reviewer for several international journals, including the European Journal of Operational Research and IEEE Transactions on Industry Applications.\n\nHis research focuses on the optimal operation of power systems with renewable energy integration, with particular emphasis on learning-based approaches to the coordinated operation of data centers and power grids, as well as electric vehicle charging scheduling. He is currently particularly interested in developing learning-to-optimize (L2O) frameworks to enhance the operational efficiency of AI data centers.",
+              "biography": "Mr. Juntao DUAN received the B.Eng. and M.Eng. degrees in 2022 and 2025, respectively. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering and conducts research at the JC STEM Lab of Future Energy Systems under the supervision of Prof. Zhao Yang Dong. He has published eight papers in international journals and conference proceedings, including three as first author. He also serves as a reviewer for several international journals, including the European Journal of Operational Research and IEEE Transactions on Industry Applications.\n\nHis research focuses on the optimal operation of power systems with renewable energy integration, with particular emphasis on learning-based approaches to the coordinated operation of data centers and power grids, as well as electric vehicle charging scheduling. He is currently particularly interested in developing learning-to-optimize (L2O) frameworks to enhance the operational efficiency of AI data centers.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1380,7 +1380,7 @@
                 "Machine learning",
                 "Power system"
               ],
-              "biography": "Jiaxiang Hu received the B.Eng. and M.E. degrees from the University of Electronic Science and Technology of China, Chengdu, China, in 2021 and 2024, respectively. He is currently pursuing the Ph.D. degree with City University of Hong Kong. His research interests include distribution system state estimation, wind power prediction, and machine learning.",
+              "biography": "Jiaxiang Hu received the B.Eng. and M.E. degrees in 2021 and 2024, respectively. He is currently pursuing the Ph.D. degree. His research interests include distribution system state estimation, wind power prediction, and machine learning.",
               "education": [
                 {
                   "degree": "PhD in Electrical and Electronic Engineering",
@@ -1433,7 +1433,7 @@
                 "AI Infra",
                 "Embodied Intelligence"
               ],
-              "biography": "Yuzhe He received the Bachelor of Computing degree from Queen’s University, Kingston, Canada, and the Master of Data Science and Artificial Intelligence degree from the University of Waterloo, Waterloo, Canada. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering at the City University of Hong Kong.\n\nHis research interests include AI for Industry, power system control, AI infra and multimodal machine learning.",
+              "biography": "Yuzhe He received the Bachelor of Computing degree and the Master of Data Science and Artificial Intelligence degree. He is currently pursuing a Ph.D. degree in the Department of Electrical Engineering.\n\nHis research interests include AI for Industry, power system control, AI infra and multimodal machine learning.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1487,7 +1487,7 @@
                 "Industrial Automation",
                 "Industrial Internet"
               ],
-              "biography": "My research focuses on motion control, embedded real-time control, industrial fieldbus and intelligent controllers. I led the R&D of CPAC and PAC product lines widely used in robotics, processing, packaging, textiles and intelligent greenhouses, filling domestic technical gaps.\n I have presided over key national, provincial and ministerial projects including the 863 Program and MIIT Major Project, with total funding over 40 million RMB. I built China’s first special robot intelligent factory, generating direct revenue of 21 million RMB and driving an industrial output of 400 million RMB. I hold 2 invention patents and 3 utility model patents, and received the Guangdong Science and Technology Progress Second Prize.\n I serve as IEEE Senior Member, Member of National Standardization Committee TC159, external expert at CAS Shenzhen Institutes of Advanced Technology, and postgraduate supervisor at Shenzhen University.\n Also I am Chair of IEEE P3979 Working Group (IES). I lead the development of the international standard for discrete logistics equipment control and safety framework, approved in Feb 2026.\n Currently, I am the PhD candidate in Department of Electrical Engineering, City University of Hong Kong.",
+              "biography": "My research focuses on motion control, embedded real-time control, industrial fieldbus and intelligent controllers. I led the R&D of CPAC and PAC product lines widely used in robotics, processing, packaging, textiles and intelligent greenhouses, filling domestic technical gaps.\n I have presided over key national, provincial and ministerial projects including the 863 Program and MIIT Major Project, with total funding over 40 million RMB. I built China’s first special robot intelligent factory, generating direct revenue of 21 million RMB and driving an industrial output of 400 million RMB. I hold 2 invention patents and 3 utility model patents, and received the Guangdong Science and Technology Progress Second Prize.\n I serve as IEEE Senior Member, Member of National Standardization Committee TC159, external expert at CAS Shenzhen Institutes of Advanced Technology, and postgraduate supervisor.\n Also I am Chair of IEEE P3979 Working Group (IES). I lead the development of the international standard for discrete logistics equipment control and safety framework, approved in Feb 2026.\n Currently, I am a Ph.D. candidate in the Department of Electrical Engineering.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1534,7 +1534,7 @@
                 "Smart Grid",
                 "Condition Monitoring"
               ],
-              "biography": "Ms. BAI Jiayi is currently pursuing the Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong. She received her Bachelor of Engineering in Digital Media Technology from Anhui University in 2024, and her Master of Science in Multimedia Information Technology from City University of Hong Kong in 2025.",
+              "biography": "Ms. BAI Jiayi is currently pursuing the Ph.D. degree in the Department of Electrical Engineering. She received her Bachelor of Engineering in Digital Media Technology in 2024, and her Master of Science in Multimedia Information Technology in 2025.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1579,7 +1579,7 @@
                 { "degree": "MSc in IC Design Engineering", "institution": "The Hong Kong University of Science and Technology", "year": "2022 - 2024" },
                 { "degree": "BEng in Electrical Engineering", "institution": "University of New South Wales", "year": "2017 - 2021" }
               ],
-              "biography": "Zehao Duan was born in October 1997 in Linfen, Shanxi, China. He attended St John’s Grammar School in Adelaide, South Australia, Australia.\n\nIn June 2021, he received a Bachelor of Engineering in Electrical Engineering with Honours Class 1 from the University of New South Wales (UNSW), Sydney, New South Wales, Australia. His undergraduate thesis was supervised by Professor Torsten Lehmann. During his undergraduate study, he also worked as a teaching assistant for several courses spanning years 1 to 4 of the electrical engineering undergraduate programme. In 2020, he received the Faculty of Engineering Dean’s Award for best performance in year 1, 2 or 3 of the Bachelor of Engineering programme at UNSW. In June 2021, he was awarded the highly competitive Australian Government Research Training Program (RTP) Scholarship for PhD study at UNSW, with Professor Lehmann as his supervisor. Owing to visa issues, he did not take up the UNSW PhD programme at that time.\n\nIn July 2024, he received a Master of Science in IC Design Engineering from the Hong Kong University of Science and Technology (HKUST), Hong Kong SAR, China. During the first half of the degree, he ranked first in grades among his cohort. From November 2024 to May 2026, he worked at China Academy of Machinery Science and Technology Group Shanxi Electromechanical Research Institute Company Limited in Taiyuan, Shanxi, China, on permanent magnet synchronous motor drives (power electronics).\n\nSince September 2026, he has been pursuing a Doctor of Philosophy in the Department of Electrical Engineering at City University of Hong Kong (CityUHK), Hong Kong SAR, China, supported by the Top University Studentship Scheme, under the supervision of Professor Yue Zhu. His research focuses on power systems.",
+              "biography": "Zehao Duan was born in October 1997 in Linfen, Shanxi, China. He studied in Adelaide, South Australia.\n\nIn June 2021, he received a Bachelor of Engineering in Electrical Engineering with Honours Class 1. His undergraduate thesis was supervised by Professor Torsten Lehmann. During his undergraduate study, he also worked as a teaching assistant for several courses spanning years 1 to 4 of the electrical engineering undergraduate programme. In 2020, he received the Dean’s Award in Engineering for best performance in year 1, 2 or 3 of the Bachelor of Engineering programme. In June 2021, he was awarded the highly competitive Australian Government Research Training Program (RTP) Scholarship for PhD study, with Professor Lehmann as his supervisor. Owing to visa issues, he did not take up the PhD programme at that time.\n\nIn July 2024, he received a Master of Science in IC Design Engineering. During the first half of the degree, he ranked first in grades among his cohort. From November 2024 to May 2026, he worked at China Academy of Machinery Science and Technology Group Shanxi Electromechanical Research Institute Company Limited in Taiyuan, Shanxi, China, on permanent magnet synchronous motor drives (power electronics).\n\nSince September 2026, he has been pursuing a Ph.D. in the Department of Electrical Engineering under the supervision of Professor Yue Zhu, with support from a doctoral studentship. His research focuses on power systems.",
               "last_name": "duanzehao"
             },
             {
@@ -1629,7 +1629,7 @@
                 "Smart Grid",
                 "Renewable Energy Integration"
               ],
-              "biography": "Ms. TAO Yiying is currently pursuing the Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong, Hong Kong SAR, China. She received the B.Sc. degree in Computer Science and Technology from Beijing Normal-Hong Kong Baptist University in 2026. Her research interests include AI data center–power system integration, smart grids, and renewable energy integration.",
+              "biography": "Ms. TAO Yiying is currently pursuing the Ph.D. degree in the Department of Electrical Engineering. She received the B.Sc. degree in Computer Science and Technology in 2026. Her research interests include AI data center–power system integration, smart grids, and renewable energy integration.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1666,7 +1666,7 @@
                 { "degree": "PhD in Energy Storage Science and Technology", "institution": "Xi'an Jiaotong University", "year": "2023 - Now" },
                 { "degree": "BEng in Energy and Power Engineering", "institution": "North China Electric Power University", "year": "2019 - 2023" }
               ],
-              "biography": "Mr. Tao Zhang is currently a joint Ph.D. student in the Department of Electrical Engineering at City University of Hong Kong, Hong Kong, China, and a Ph.D. student in Energy Storage Science and Technology at Xi'an Jiaotong University, China. He received his B.Eng. degree in Energy and Power Engineering from North China Electric Power University, China, in 2023. His research interests include battery management systems, computing–electricity synergy in data centres, and energy management and optimisation.",
+              "biography": "Mr. Tao Zhang is a Ph.D. student in Energy Storage Science and Technology and is undertaking joint doctoral training in the Department of Electrical Engineering. He received his B.Eng. degree in Energy and Power Engineering in 2023. His research interests include battery management systems, computing–electricity synergy in data centres, and energy management and optimisation.",
               "last_name": "zhangtao"
             },
             {
@@ -1683,7 +1683,7 @@
                 { "degree": "PhD in Electrical Engineering", "institution": "City University of Hong Kong", "year": "2027 - Now" },
                 { "degree": "BSc in Electrical Engineering", "institution": "University of California, Davis", "year": "2021-2026" }
               ],
-              "biography": "Mr. LEI Jiale is currently pursuing the Ph.D. degree in the Department of Electrical Engineering at City University of Hong Kong, Hong Kong, China. He received his Bachelor of Science with a major in Electrical Engineering from the University of California, Davis, USA, in 2026.",
+              "biography": "Mr. LEI Jiale is currently pursuing the Ph.D. degree in the Department of Electrical Engineering. He received his Bachelor of Science with a major in Electrical Engineering in 2026.",
               "last_name": "lei"
             }
           ]
@@ -1722,8 +1722,7 @@
               "title": "Dr. DAI, Peipei",
               "role": [
                 { "text": "Visiting Fellow", "highlighted": true },
-                { "text": "Shandong University of Technology", "highlighted": false },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/daipeipei.jpg",
               "avatarPosition": "center 12%",
@@ -1741,7 +1740,7 @@
                 { "degree": "MEng in Communication and Information Systems", "institution": "University of Chinese Academy of Sciences", "year": "2017 - 2020" },
                 { "degree": "BEng in Communication Engineering", "institution": "Shandong University of Technology", "year": "2013 - 2017" }
               ],
-              "biography": "Dr. Peipei Dai is currently an Associate Professor in the School of Electrical and Electronic Engineering at Shandong University of Technology, China. She received the Ph.D. degree in Circuits and Systems from Shandong University in 2024, the M.E. degree in Communication and Information Systems from the University of Chinese Academy of Sciences in 2020, and the B.E. degree in Communication Engineering from Shandong University of Technology in 2017. Her research interests include GNSS precise positioning and timing, multi-source fusion positioning, and anti-interference and intelligent navigation for low-altitude aircraft in complex environments.",
+              "biography": "Dr. Peipei Dai is currently an Associate Professor in electrical and electronic engineering. She received the Ph.D. degree in Circuits and Systems in 2024, the M.E. degree in Communication and Information Systems in 2020, and the B.E. degree in Communication Engineering in 2017. Her research interests include GNSS precise positioning and timing, multi-source fusion positioning, and anti-interference and intelligent navigation for low-altitude aircraft in complex environments.",
               "last_name": "daipeipei"
             },
             {
@@ -1749,8 +1748,7 @@
               "title": "Dr. ZHANG, Zhenyu",
               "role": [
                 { "text": "Visiting Fellow", "highlighted": true },
-                { "text": "Beijing Institute of Technology, Zhuhai", "highlighted": false },
-                { "text": "Department of Electrical Engineering, City University of Hong Kong", "highlighted": false }
+                { "text": "Department of Electrical Engineering", "highlighted": false }
               ],
               "avatar": "data/people/zhangzhenyu.png",
               "avatarPosition": "center top",
@@ -1765,7 +1763,7 @@
                 { "degree": "MEng in Transportation Engineering", "institution": "Beijing Jiaotong University", "year": "2013-2016" },
                 { "degree": "BEng in Transportation Engineering", "institution": "Beijing Jiaotong University", "year": "2009-2013" }
               ],
-              "biography": "Dr. ZHANG Zhenyu received the B.E. and M.E. degrees from Beijing Jiaotong University in 2013 and 2016, respectively, and the Ph.D. degree from Tongji University, in 2020. He is currently an Associate Professor with Beijing Institute of Technology, China. His research interests include autonomous driving, fault diagnosis, energy management, and intelligent transportation systems.",
+              "biography": "Dr. ZHANG Zhenyu received the B.E. and M.E. degrees in 2013 and 2016, respectively, and the Ph.D. degree in 2020. He is currently an Associate Professor. His research interests include autonomous driving, fault diagnosis, energy management, and intelligent transportation systems.",
               "last_name": "zhang"
             }
           ]
@@ -1794,7 +1792,7 @@
                   "label": "3442 7718"
                 }
               ],
-              "biography": "Shelley Liu serves as Lab Manager and Industry-Academia-Research Manager at the JC STEM Lab of Future Energy Systems, City University of Hong Kong.\n\nShe holds a bachelor's degree and master's degrees in economics and sociology from Newcastle University in the UK and The Chinese University of Hong Kong. She has over a decade of experience in government and industry and more than ten years in research project management. She has contributed to over 100 research projects and managed cumulative project funding of over a hundred million yuan.\n\nHer primary responsibilities include managing investor and stakeholder relations, overseeing the lab’s finances and procurement, preparing project reports, managing intellectual property and facilitating its commercialization, and coordinating the administrative work for PhD admissions and postdoctoral recruitment, among other duties."
+              "biography": "Shelley Liu serves as Lab Manager and Industry-Academia-Research Manager at the JC STEM Lab of Future Energy Systems.\n\nShe holds a bachelor's degree and master's degrees in economics and sociology. She has over a decade of experience in government and industry and more than ten years in research project management. She has contributed to over 100 research projects and managed cumulative project funding of over a hundred million yuan.\n\nHer primary responsibilities include managing investor and stakeholder relations, overseeing the lab’s finances and procurement, preparing project reports, managing intellectual property and facilitating its commercialization, and coordinating the administrative work for PhD admissions and postdoctoral recruitment, among other duties."
             }
           ]
         },
@@ -1861,7 +1859,7 @@
               "interests": [
                 "Physics-guided AI for energy storage and power system"
               ],
-              "biography": "Tianjing Wang (Member, IEEE) received her PhD from the China Electric Power Research Institute in Beijing in 2022. She was a postdoctoral research fellow in the Department of Electrical Engineering at City University of Hong Kong. From 2021 to 2024, she was an exchange student and subsequently a research fellow at the School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore. Her research focuses on physics-guided machine learning for energy forecasting, power system control, battery health estimation and energy storage control.",
+              "biography": "Tianjing Wang (Member, IEEE) received her PhD in 2022. She was a postdoctoral research fellow in the Department of Electrical Engineering. From 2021 to 2024, she was an exchange student and subsequently a research fellow in Singapore. Her research focuses on physics-guided machine learning for energy forecasting, power system control, battery health estimation and energy storage control.",
               "education": [
                 {
                   "degree": "PhD in Electrical Engineering",
@@ -1880,7 +1878,7 @@
                   "highlighted": true
                 },
                 {
-                  "text": "Department of Electrical Engineering, City University of Hong Kong",
+                  "text": "Department of Electrical Engineering",
                   "highlighted": false
                 }
               ],
@@ -1893,7 +1891,7 @@
                   "title": "Email"
                 }
               ],
-              "biography": "Dr. Yuk Sum Wong was a postdoctoral researcher in the Department of Electrical Engineering at City University of Hong Kong.",
+              "biography": "Dr. Yuk Sum Wong was a postdoctoral researcher in the Department of Electrical Engineering.",
               "last_name": "wong"
             }
           ]
