@@ -83,7 +83,7 @@
     "year": "2026",
     "issue": "",
     "area": "renewable-integration",
-    "featured": 5
+    "featured": 7
   },
   {
     "doi": "10.1109/tie.2026.3690734",
@@ -93,7 +93,7 @@
     "year": "2026",
     "issue": "73(11), 16097–16109",
     "area": "renewable-integration",
-    "featured": 8
+    "featured": 10
   },
   {
     "doi": "10.1016/j.apenergy.2026.129024",
@@ -103,7 +103,17 @@
     "year": "2026",
     "issue": "",
     "area": "renewable-integration",
-    "featured": 10
+    "featured": 12
+  },
+  {
+    "doi": "10.1109/jestpe.2026.3667480",
+    "title": "Quantitative Parameter Design for Transient Synchronization Stability of Parallel VSGs",
+    "authors": "Liang Yuan, Yifan Guo, Mingxin Hu, Yaran Li, Zhangjie Liu, Mei Su, Zhao Yang Dong",
+    "venue": "IEEE Journal of Emerging and Selected Topics in Power Electronics",
+    "year": "2026",
+    "issue": "14(5), 6376–6388",
+    "area": "renewable-integration",
+    "featured": 13
   },
   {
     "doi": "10.1109/tsg.2026.3673095",
@@ -113,7 +123,7 @@
     "year": "2026",
     "issue": "17(5), 4035–4052",
     "area": "renewable-integration",
-    "featured": 14
+    "featured": 18
   },
   {
     "doi": "10.1016/j.apenergy.2026.128041",
@@ -171,8 +181,7 @@
     "issue": "15(3), 3333–3336",
     "area": "smart-grid",
     "citations": 126,
-    "citedAt": "https://openalex.org/W4392543779",
-    "featured": 19
+    "citedAt": "https://openalex.org/W4392543779"
   },
   {
     "doi": "10.1109/tii.2012.2206396",
@@ -203,7 +212,7 @@
     "year": "2026",
     "issue": "22(11), 9835–9846",
     "area": "smart-grid",
-    "featured": 6
+    "featured": 8
   },
   {
     "doi": "10.1109/tii.2026.3651250",
@@ -212,8 +221,7 @@
     "venue": "IEEE Transactions on Industrial Informatics",
     "year": "2026",
     "issue": "22(5), 3681–3692",
-    "area": "smart-grid",
-    "featured": 17
+    "area": "smart-grid"
   },
   {
     "doi": "10.1109/tste.2025.3581180",
@@ -222,8 +230,7 @@
     "venue": "IEEE Transactions on Sustainable Energy",
     "year": "2026",
     "issue": "17(1), 498–512",
-    "area": "smart-grid",
-    "featured": 18
+    "area": "smart-grid"
   },
   {
     "doi": "10.1109/tii.2018.2871159",
@@ -244,7 +251,7 @@
     "year": "2026",
     "issue": "17(6), 6103–6115",
     "area": "smart-cities",
-    "featured": 7
+    "featured": 9
   },
   {
     "doi": "10.1109/tte.2026.3751026",
@@ -254,7 +261,17 @@
     "year": "2026",
     "issue": "",
     "area": "smart-cities",
-    "featured": 9
+    "featured": 11
+  },
+  {
+    "doi": "10.1109/tits.2026.3712866",
+    "title": "Federated Graph Learning for EV Charging Demand Forecasting With Personalization Against Cyberattacks",
+    "authors": "Yi Li, Renyou Xie, Chaojie Li, Yi Wang, Zhaoyang Dong",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems",
+    "year": "2026",
+    "issue": "27(10), 12718–12736",
+    "area": "smart-cities",
+    "featured": 5
   },
   {
     "doi": "10.1109/tte.2026.3696508",
@@ -264,7 +281,7 @@
     "year": "2026",
     "issue": "12(5), 8273–8287",
     "area": "smart-cities",
-    "featured": 11
+    "featured": 15
   },
   {
     "doi": "10.1109/tte.2026.3740025",
@@ -283,7 +300,7 @@
     "year": "2026",
     "issue": "27(9), 11400–11414",
     "area": "smart-cities",
-    "featured": 12
+    "featured": 16
   },
   {
     "doi": "10.1109/tits.2026.3670971",
@@ -312,8 +329,7 @@
     "issue": "34(5), 4097–4108",
     "area": "power-system-methods",
     "citations": 377,
-    "citedAt": "https://openalex.org/W2897451807",
-    "featured": 20
+    "citedAt": "https://openalex.org/W2897451807"
   },
   {
     "doi": "10.1109/tsg.2013.2274465",
@@ -380,6 +396,26 @@
     "featured": 3
   },
   {
+    "doi": "10.1109/tase.2026.3740512",
+    "title": "Large Language Model-Assisted Autonomous Bidding for Battery Energy Storage Systems: An Agentic Approach for Smart Power Industrial Decision-Making",
+    "authors": "Chaojie Li, Borui Zhang, Guo Chen, Jian Huang, Zhaoyang Dong",
+    "venue": "IEEE Transactions on Automation Science and Engineering",
+    "year": "2026",
+    "issue": "23, 18290–18304",
+    "area": "power-system-methods",
+    "featured": 6
+  },
+  {
+    "doi": "10.1016/j.ijepes.2026.111930",
+    "title": "Robust benefit optimization for virtual power plants with incentive compatible control rights transfer for user-side storage",
+    "authors": "Jingjie Huang, Lucao Dai, Liang Yuan, Yongxi Zhang, Hongming Yang, Zhao Yang Dong",
+    "venue": "International Journal of Electrical Power & Energy Systems",
+    "year": "2026",
+    "issue": "182, 111930",
+    "area": "power-system-methods",
+    "featured": 14
+  },
+  {
     "doi": "10.1109/tsg.2026.3687884",
     "title": "Dynamic Programming-Based Non-Anticipative Approach for Multi-Stage Coordinated Optimal Dispatch of Electricity and Transportation Nexus",
     "authors": "Houbo Xiong, Mohammad Shahidehpour, Jianfeng Wen, Ke Zhang, Tianjing Wang, Zhao Yang Dong, Chuangxin Guo",
@@ -387,7 +423,7 @@
     "year": "2026",
     "issue": "17(5), 4482–4499",
     "area": "power-system-methods",
-    "featured": 13
+    "featured": 17
   },
   {
     "doi": "10.1016/j.rser.2026.117061",
@@ -406,7 +442,7 @@
     "year": "2026",
     "issue": "",
     "area": "power-system-methods",
-    "featured": 15
+    "featured": 19
   },
   {
     "doi": "10.1109/tsg.2026.3725044",
@@ -416,7 +452,7 @@
     "year": "2026",
     "issue": "",
     "area": "power-system-methods",
-    "featured": 16
+    "featured": 20
   },
   {
     "doi": "10.1109/tii.2026.3653787",

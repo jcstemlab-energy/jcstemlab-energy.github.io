@@ -291,7 +291,7 @@ async function loadPublications() {
     if (!container) return;
 
     try {
-        const response = await fetch('../data/publications.json?v=20261226');
+        const response = await fetch('../data/publications.json?v=20261228');
         if (!response.ok) throw new Error('Publications: ' + response.status);
         const papers = await response.json();
         const list = document.createDocumentFragment();
