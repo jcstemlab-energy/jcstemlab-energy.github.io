@@ -520,12 +520,8 @@
               "avatar": "data/people/huangsunhua.jpeg",
               "avatarPosition": "center top",
               "socialLinks": [],
-              "interests": [
-                "Power System Stability Analysis and Control",
-                "Grid-Forming Control",
-                "AC/DC Microgrid"
-              ],
-              "biography": "Prof. Sunhua Huang studies power system stability and control, with a focus on grid-forming control and AC/DC microgrids.",
+              "interests": [],
+              "biography": "",
               "education": [],
               "last_name": "huang"
             }

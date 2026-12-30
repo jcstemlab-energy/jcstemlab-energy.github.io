@@ -101,7 +101,6 @@ test('confirmed Chinese names match across the team list, profile title and biog
     const members = team.categories.flatMap(c => c.subcategories.flatMap(g => g.members));
     for (const [id, short, hans, hant, suffix] of [
         ['faculty-lichaojie', 'Chaojie Li', '李超杰', '李超杰', '教授'],
-        ['faculty-huangsunhua', 'Sunhua Huang', '黄孙华', '黃孫華', '教授'],
         ['postdoc-boxin-liu', 'Boxin Liu', '刘博欣', '劉博欣', '博士'],
         ['postdoc-qianlin-zhao', 'Qianlin Zhao', '赵倩林', '趙倩林', '博士'],
         ['phd25-wangjialiang', 'Jialiang Wang', '王嘉良', '王嘉良', '']
@@ -115,6 +114,20 @@ test('confirmed Chinese names match across the team list, profile title and biog
             assert.equal(translate(member.title, lang), name + suffix);
             assert.ok(translate(intro, lang).startsWith(name), id);
         }
+    }
+});
+
+test('Sunhua Huang keeps his translated profile name without a biography or research interests', () => {
+    const { translate } = createTranslator(content);
+    const huang = team.categories.flatMap(c => c.subcategories.flatMap(g => g.members))
+        .find(m => m.id === 'faculty-huangsunhua');
+    assert.equal(huang.biography, '');
+    assert.deepEqual(huang.interests, []);
+    assert.equal(translate('Sunhua Huang', 'en'), 'Sunhua Huang');
+    for (const [lang, name] of [['zh-Hans', '黄孙华'], ['zh-Hant', '黃孫華']]) {
+        assert.deepEqual(content.biographies[huang.id][lang], []);
+        assert.equal(translate('Sunhua Huang', lang), name);
+        assert.equal(translate(huang.title, lang), name + '教授');
     }
 });
 
