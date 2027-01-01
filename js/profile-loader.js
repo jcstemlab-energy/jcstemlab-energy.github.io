@@ -60,7 +60,7 @@ function loadMemberProfile() {
     }
     
     // 加载团队数据
-    fetch('../../data/team-members.json?v=profile-bios-20261230')
+    fetch('../../data/team-members.json?v=faculty-xuyan-20270101')
         .then(response => response.json())
         .then(data => {
             const member = findMemberById(data, memberId);

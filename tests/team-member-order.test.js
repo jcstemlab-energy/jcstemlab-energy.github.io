@@ -123,6 +123,7 @@ test('new profiles use their listed appointments and show only supplied portrait
         ['faculty-qujiaqi', 'Faculty', 'Hong Kong Scholar, Associate Professor'],
         ['faculty-lichaojie', 'Faculty', 'Assistant Professor'],
         ['faculty-huangsunhua', 'Faculty', 'Research Assistant Professor'],
+        ['faculty-xuyan', 'Faculty', 'Cham Tao Soon Professor in Engineering', true],
         ['postdoc-qianlin-zhao', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['postdoc-xiangyu-meng', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],
         ['postdoc-boxin-liu', 'Postdoctoral Researchers', 'Postdoctoral Research Fellow'],

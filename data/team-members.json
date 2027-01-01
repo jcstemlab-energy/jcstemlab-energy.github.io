@@ -524,6 +524,33 @@
               "biography": "",
               "education": [],
               "last_name": "huang"
+            },
+            {
+              "id": "faculty-xuyan",
+              "title": "Prof. XU, Yan",
+              "role": [
+                { "text": "Cham Tao Soon Professor in Engineering", "highlighted": true },
+                { "text": "School of Electrical and Electronic Engineering, Nanyang Technological University (NTU), Singapore", "highlighted": false }
+              ],
+              "avatar": "data/people/xuyan.jpg",
+              "avatarPending": true,
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:xuyan@ntu.edu.sg", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.com/citations?user=ZAhePQ4AAAAJ&hl=en", "icon": "fas fa-graduation-cap", "title": "Google Scholar" },
+                { "type": "home", "url": "https://eexuyan.github.io/soda/index.html", "icon": "fas fa-home", "title": "Homepage" }
+              ],
+              "interests": [
+                "Stability and control of renewable energy power systems",
+                "Microgrids and distributed energy resource (DER) integration",
+                "Data analytics and AI for smart grid applications"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "University of Newcastle, Australia", "year": "2011-2013" },
+                { "degree": "MEng in Electrical Engineering", "institution": "South China University of Technology", "year": "2008-2011" },
+                { "degree": "BEng in Electrical Engineering", "institution": "South China University of Technology", "year": "2004-2008" }
+              ],
+              "biography": "",
+              "last_name": "xu"
             }
           ]
         },

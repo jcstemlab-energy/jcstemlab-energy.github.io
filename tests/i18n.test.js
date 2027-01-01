@@ -47,7 +47,7 @@ test('cohorts, qualifications, date ranges and profile titles switch in both Chi
 test('confirmed member names switch in Chinese and pending names stay in English', () => {
     const { translate } = createTranslator(content);
     const members = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members));
-    assert.equal(members.length, 48);
+    assert.equal(members.length, 49);
     const pendingNames = new Set([
         'postdoc-yuk-sum-wong', 'postdoc-zhongjie-mi', 'mphil-wanghaozhe', 'phd25-zhaoyue'
     ]);
@@ -114,6 +114,27 @@ test('confirmed Chinese names match across the team list, profile title and biog
             assert.equal(translate(member.title, lang), name + suffix);
             assert.ok(translate(intro, lang).startsWith(name), id);
         }
+    }
+});
+
+test('Yan Xu and Zhao Xu have distinct Faculty entries and Chinese names', () => {
+    const { translate } = createTranslator(content);
+    const faculty = team.categories.flatMap(c => c.subcategories).find(g => g.name === 'Faculty').members;
+    const yan = faculty.find(m => m.id === 'faculty-xuyan');
+    const zhao = faculty.find(m => m.id === 'faculty-xuzhao');
+    assert.ok(yan && zhao);
+    assert.equal(yan.title, 'Prof. XU, Yan');
+    assert.deepEqual(yan.socialLinks.map(link => link.url), [
+        'mailto:xuyan@ntu.edu.sg',
+        'https://scholar.google.com/citations?user=ZAhePQ4AAAAJ&hl=en',
+        'https://eexuyan.github.io/soda/index.html'
+    ]);
+    assert.equal(yan.interests.length, 3);
+    assert.equal(yan.education.length, 3);
+    for (const [lang, name] of [['zh-Hans', '许昭'], ['zh-Hant', '許昭']]) {
+        assert.equal(translate('Yan Xu', lang), '徐岩');
+        assert.equal(translate(yan.title, lang), '徐岩教授');
+        assert.equal(translate(zhao.title, lang), name + '教授');
     }
 });
 
