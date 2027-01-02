@@ -39,6 +39,8 @@
             ["Chenxiang Luo","罗沉香","羅沉香"],
             ["Haosheng Wang","王昊生","王昊生"],
             ["Jialiang Wang","王嘉良","王嘉良"],
+            ["Yibo Wang","王一博","王一博"],
+            ["Keyang Zhang","张可扬","張可揚"],
             ["Yuchi Zhang","张钰弛","張鈺弛"],
             ["Yujie Zhou","周宇杰","周宇傑"],
             ["Juntao Duan","段钧韬","段鈞韜"],
@@ -218,6 +220,8 @@
             ['HUANG, Zuliang', '黄祖梁', '黃祖梁'],
             ['WANG, Haosheng', '王昊生', '王昊生'],
             ['WANG, Jialiang', '王嘉良', '王嘉良'],
+            ['WANG, Yibo', '王一博', '王一博'],
+            ['ZHANG, Keyang', '张可扬', '張可揚'],
             ['ZHANG, Yuchi', '张钰弛', '張鈺弛'],
             ['ZHOU, Yujie', '周宇杰', '周宇傑'],
             ['DUAN, Juntao', '段钧韬', '段鈞韜'],
@@ -589,6 +593,10 @@
             ['PhD in Control Science and Engineering', '控制科学与工程博士', '控制科學與工程博士'],
             ['MEng in Control Theory and Control Engineering', '控制理论与控制工程工学硕士', '控制理論與控制工程工學碩士'],
             ['BEng in Automation', '自动化工学学士', '自動化工學學士'],
+            ['Bachelor’s degree in Automation', '自动化学士', '自動化學士'],
+            ['Bachelor’s degree in Electrical Engineering', '电气工程学士', '電氣工程學士'],
+            ['MEng in Biomedical Engineering', '生物医学工程工学硕士', '生物醫學工程工學碩士'],
+            ['BEng in Biomedical Engineering', '生物医学工程工学学士', '生物醫學工程工學學士'],
             ['Ph.D. degree in Information Acquisition and Control', '信息获取与控制博士', '信息獲取與控制博士'],
             ['M. Eng in Control theory and control engineering', '控制理论与控制工程工学硕士', '控制理論與控制工程工學碩士'],
             ['B. Eng in Automation', '自动化工学学士', '自動化工學學士'],
@@ -646,6 +654,16 @@
             ['Electricity Markets and Optimal Bidding', '电力市场与最优竞价', '電力市場與最優競價'],
             ['Large Language Models and AI Agents for Power Systems', '大语言模型与人工智能体在电力系统中的应用', '大型語言模型與人工智能體在電力系統中的應用'],
             ['Power System Stability Analysis and Control', '电力系统稳定性分析与控制', '電力系統穩定性分析與控制'],
+            ['Power electronics-based power systems', '电力电子化电力系统', '電力電子化電力系統'],
+            ['Power system stability analysis', '电力系统稳定性分析', '電力系統穩定性分析'],
+            ['Data-driven identification of whole-system impedance models', '数据驱动的全网阻抗模型辨识', '數據驅動的全網阻抗模型辨識'],
+            ['Multimedia forensics and provenance analysis', '多媒体取证与溯源分析', '多媒體取證與溯源分析'],
+            ['Efficient vision-language models', '高效视觉语言模型', '高效視覺語言模型'],
+            ['Edge–cloud collaborative intelligence', '边云协同智能', '邊雲協同智能'],
+            ['Computer graphics', '计算机图形学', '電腦圖學'],
+            ['Medical image analysis', '医学图像分析', '醫學影像分析'],
+            ['Computer vision', '计算机视觉', '電腦視覺'],
+            ['3D reconstruction', '三维重建', '三維重建'],
             ['Grid-Forming Control', '构网控制', '構網控制'],
             ['AC/DC Microgrid', '交直流微电网', '交直流微電網'],
             ['AI for Power and Energy Systems', '电力与能源系统中的人工智能', '電力與能源系統中的人工智能'],
@@ -768,6 +786,27 @@
                 fingerprint: 'c12ea1fd',
                 'zh-Hans': ['曲佳琪博士现任河北工业大学电气工程学院副教授，是该校元光学者，入选2026年「香江学者计划」。她主要研究新能源发电功率与电力负荷预测、光储微电网运行状态监测与优化，以及人工智能在电力系统中的应用。她以第一作者身份在 Applied Energy、Energy 和 IEEE Transactions on Industrial Informatics 等期刊发表论文7篇，其中多篇入选 ESI 高被引论文。'],
                 'zh-Hant': ['曲佳琪博士現任河北工業大學電氣工程學院副教授，是該校元光學者，入選2026年「香江學者計劃」。她主要研究新能源發電功率與電力負荷預測、光儲微電網運行狀態監測與優化，以及人工智能在電力系統中的應用。她以第一作者身分在 Applied Energy、Energy 和 IEEE Transactions on Industrial Informatics 等期刊發表論文7篇，其中多篇入選 ESI 高被引論文。']
+            },
+            'phd24-zhangkeyang': {
+                fingerprint: 'c19772ab',
+                'zh-Hans': ['张可扬于2023年获得电气工程学士学位，现正攻读电气工程博士学位。他的研究方向包括信息取证、大语言模型应用和可信人工智能。'],
+                'zh-Hant': ['張可揚於2023年取得電氣工程學士學位，現正攻讀電氣工程博士學位。他的研究方向包括資訊取證、大型語言模型應用及可信人工智能。']
+            },
+            'phd25-wangyibo': {
+                fingerprint: '71c92bef',
+                'zh-Hans': [
+                    '王一博是电气工程全日制博士生，师从李皓亮教授，获香港博士研究生奖学金计划（HKPFS）资助。他分别于2022年和2025年获得生物医学工程学士和硕士学位。此前，他主要研究超声引导下的机器人介入操作、基于视觉的力感知和医学图像分析。',
+                    '他目前的研究涵盖可信人工智能、计算机视觉、迁移学习和三维场景理解，重点研究基于高斯泼溅的三维重建，以及医学成像和自动驾驶中的三维感知。他致力于开发能适应不同工程场景、具有良好鲁棒性和泛化能力的学习方法。'
+                ],
+                'zh-Hant': [
+                    '王一博是電氣工程全日制博士生，師從李皓亮教授，獲香港博士研究生獎學金計劃（HKPFS）資助。他分別於2022年及2025年取得生物醫學工程學士及碩士學位。此前，他主要研究超聲波引導下的機械人介入操作、基於視覺的力感知及醫學影像分析。',
+                    '他目前的研究涵蓋可信人工智能、電腦視覺、遷移學習及三維場景理解，重點研究基於高斯潑濺的三維重建，以及醫學成像和自動駕駛中的三維感知。他致力於開發能適應不同工程場景、具有良好穩健性和泛化能力的學習方法。'
+                ]
+            },
+            'phd26-chenhanxi': {
+                fingerprint: '8c248f27',
+                'zh-Hans': ['Hanxi Chen 获得自动化学士学位后，继续攻读电气工程博士学位。他主要研究电力电子化电力系统的建模与稳定性分析。'],
+                'zh-Hant': ['Hanxi Chen 取得自動化學士學位後，繼續攻讀電氣工程博士學位。他主要研究電力電子化電力系統的建模與穩定性分析。']
             },
             'phd25-wangjialiang': {
                 fingerprint: 'db824568',

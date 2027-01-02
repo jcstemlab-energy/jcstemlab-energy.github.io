@@ -47,9 +47,10 @@ test('cohorts, qualifications, date ranges and profile titles switch in both Chi
 test('confirmed member names switch in Chinese and pending names stay in English', () => {
     const { translate } = createTranslator(content);
     const members = team.categories.flatMap(category => category.subcategories.flatMap(group => group.members));
-    assert.equal(members.length, 49);
+    assert.equal(members.length, 52);
     const pendingNames = new Set([
-        'postdoc-yuk-sum-wong', 'postdoc-zhongjie-mi', 'mphil-wanghaozhe', 'phd25-zhaoyue'
+        'postdoc-yuk-sum-wong', 'postdoc-zhongjie-mi', 'mphil-wanghaozhe', 'phd25-zhaoyue',
+        'phd26-chenhanxi'
     ]);
     for (const member of members) {
         assert.equal(translate(member.title, 'en'), member.title);
@@ -103,9 +104,12 @@ test('confirmed Chinese names match across the team list, profile title and biog
         ['faculty-lichaojie', 'Chaojie Li', '李超杰', '李超杰', '教授'],
         ['postdoc-boxin-liu', 'Boxin Liu', '刘博欣', '劉博欣', '博士'],
         ['postdoc-qianlin-zhao', 'Qianlin Zhao', '赵倩林', '趙倩林', '博士'],
-        ['phd25-wangjialiang', 'Jialiang Wang', '王嘉良', '王嘉良', '']
+        ['phd25-wangjialiang', 'Jialiang Wang', '王嘉良', '王嘉良', ''],
+        ['phd24-zhangkeyang', 'Keyang Zhang', '张可扬', '張可揚', ''],
+        ['phd25-wangyibo', 'Yibo Wang', '王一博', '王一博', '']
     ]) {
         const member = members.find(m => m.id === id);
+        assert.ok(member, id);
         const intro = member.biography.split('\n\n')[0];
         assert.equal(translate(short, 'en'), short);
         assert.equal(translate(intro, 'en'), intro);

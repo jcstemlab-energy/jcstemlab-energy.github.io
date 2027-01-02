@@ -1028,6 +1028,32 @@
               "last_name": "litong"
             },
             {
+              "id": "phd24-zhangkeyang",
+              "title": "ZHANG, Keyang",
+              "role": [
+                { "text": "PhD Student @ 24 Fall", "highlighted": true },
+                { "text": "Department of Electrical Engineering", "highlighted": false }
+              ],
+              "avatar": "data/people/zhangkeyang.png",
+              "avatarPosition": "center 14%",
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:keyazhang4-c@my.cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.com/citations?user=bH2oK3EAAAAJ&hl=zh-CN", "icon": "fas fa-graduation-cap", "title": "Google Scholar" },
+                { "type": "github", "url": "https://github.com/JacksonZKY", "icon": "fab fa-github", "title": "GitHub" }
+              ],
+              "interests": [
+                "Multimedia forensics and provenance analysis",
+                "Efficient vision-language models",
+                "Edge–cloud collaborative intelligence"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "City University of Hong Kong", "year": "2023 - Now" },
+                { "degree": "Bachelor’s degree in Electrical Engineering", "institution": "City University of Hong Kong", "year": "2019 - 2023" }
+              ],
+              "biography": "Keyang Zhang received his bachelor’s degree in electrical engineering in 2023 and is pursuing a Ph.D. in the same field. His research focuses on information forensics, applications of large language models, and trustworthy AI.",
+              "last_name": "zhangkeyang"
+            },
+            {
               "id": "phd25-huangzuliang",
               "title": "HUANG, Zuliang",
               "role": [
@@ -1179,6 +1205,32 @@
               ],
               "biography": "Jialiang Wang is a joint Ph.D. student supervised by Prof. Haoliang Li and Prof. Xianming Liu. He received his B.Eng. in Software Engineering in 2023. His research interests focus on trustworthy machine learning, particularly learning with imperfect data, learning with noisy labels, self-supervised learning, and LLM post-training.",
               "last_name": "wangjialiang"
+            },
+            {
+              "id": "phd25-wangyibo",
+              "title": "WANG, Yibo",
+              "role": [
+                { "text": "PhD Student @ 25 Fall", "highlighted": true },
+                { "text": "Department of Electrical Engineering", "highlighted": false }
+              ],
+              "avatar": "data/people/wangyibo.jpg",
+              "avatarPending": true,
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:boywang25-c@my.cityu.hk", "icon": "fas fa-envelope", "title": "Email" }
+              ],
+              "interests": [
+                "Computer graphics",
+                "Medical image analysis",
+                "Computer vision",
+                "3D reconstruction"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "City University of Hong Kong", "year": "2025 - Now" },
+                { "degree": "MEng in Biomedical Engineering", "institution": "Huazhong University of Science and Technology", "year": "2022 - 2025" },
+                { "degree": "BEng in Biomedical Engineering", "institution": "Huazhong University of Science and Technology", "year": "2018 - 2022" }
+              ],
+              "biography": "Yibo Wang is a full-time Ph.D. student in electrical engineering under the supervision of Professor Haoliang Li and holds a fellowship under the Hong Kong PhD Fellowship Scheme (HKPFS). He received his bachelor’s and master’s degrees in biomedical engineering in 2022 and 2025, respectively. His earlier research focused on ultrasound-guided robotic interventions, vision-based force sensing, and medical image analysis.\n\nHis current research spans trustworthy AI, computer vision, transfer learning, and 3D scene understanding. He focuses on 3D reconstruction using Gaussian splatting and on 3D perception for medical imaging and autonomous driving. His goal is to develop robust learning methods that generalize across engineering applications.",
+              "last_name": "wangyibo"
             },
             {
               "id": "phd25-zhangyuchi",
@@ -1576,6 +1628,31 @@
                 }
               ],
               "last_name": "baijiayi"
+            },
+            {
+              "id": "phd26-chenhanxi",
+              "title": "CHEN, Hanxi",
+              "role": [
+                { "text": "PhD Student @ 26 Fall", "highlighted": true },
+                { "text": "Department of Electrical Engineering", "highlighted": false }
+              ],
+              "avatar": "data/people/chenhanxi.jpg",
+              "avatarPosition": "center top",
+              "socialLinks": [
+                { "type": "envelope", "url": "mailto:hanxichen5-c@my.cityu.edu.hk", "icon": "fas fa-envelope", "title": "Email" },
+                { "type": "google-scholar", "url": "https://scholar.google.co.uk/citations?user=u7Tf7OMAAAAJ&hl=zh-CN&oi=sra", "icon": "fas fa-graduation-cap", "title": "Google Scholar" }
+              ],
+              "interests": [
+                "Power electronics-based power systems",
+                "Power system stability analysis",
+                "Data-driven identification of whole-system impedance models"
+              ],
+              "education": [
+                { "degree": "PhD in Electrical Engineering", "institution": "City University of Hong Kong", "year": "2026 - Now" },
+                { "degree": "Bachelor’s degree in Automation", "institution": "Sichuan University", "year": "2022-2026" }
+              ],
+              "biography": "Hanxi Chen received his bachelor’s degree in automation and is pursuing a Ph.D. in electrical engineering. His research focuses on the modeling and stability analysis of power electronics-based power systems.",
+              "last_name": "chenhanxi"
             },
             {
               "id": "phd26-duanzehao",
